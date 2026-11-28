@@ -195,7 +195,7 @@ def plan(items, date, texts, comments, env, today):
     if batch_runs_today(comments, today) >= 1:
         raise o.Stop("STOPPED: the daily-batch route already used its one live batch slot for this UTC day.")
     if o.runs_today(comments, today, "live") >= o.day_cap(env, "live"):
-        raise o.Stop("STOPPED: the shared one paid run per UTC day is already used by a paid route.")
+        raise o.Stop("STOPPED: the shared paid-run ceiling for this UTC day has been reached.")
     month = today[:7]
     if o.overruns(comments, month):
         raise o.Stop("STOPPED: an earlier run this month cost more than its reservation.")
