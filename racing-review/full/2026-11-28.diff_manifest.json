@@ -579,5 +579,10 @@
  "approval_note": "approved_by in the trimmed JSON is the coordinator session relaying Alex's 11:15 UTC tap on the \"Send trimmed variant\" card; no card export is published, so treat it as a relayed claim, not independent evidence. No size cap was changed.",
  "prices_note": "prices_file racing-review/sources/2026-11-28/d0_midday.csv (sha256 2475e36b..., captured 11:07:59Z) now published at that path; it was committed late. d0_1006.csv (10:06:22Z) is also published.",
  "trimmed_bytes": 58821,
- "revision": "28 Nov 14:0x UTC: only change = last notes[] entry reworded for the trimmed variant (full file unchanged)"
+ "revision": "28 Nov 14:0x UTC: only change = last notes[] entry reworded for the trimmed variant (full file unchanged)",
+ "decision_card_export": {
+  "path": "racing-review/full/2026-11-28.decision_card_export.md",
+  "sha256": "abd1d609fd85e2942e96f0270f88f2646e4f68fee007ec34ed986b54c404f460",
+  "note": "transcription by the coordinator session, not a platform export file"
+ }
 }
