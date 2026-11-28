@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ZANS compact DAILY BATCH review. DRAFT: inactive until the owner merges it and sets ZANS_ORCH_ENABLED=true.
+"""ZANS compact DAILY BATCH review. The scheduled workflow is gated by ZANS_BATCH_SCHEDULE=true and ZANS_ORCH_ENABLED=true on main; UK-time, manifest, actor and budget checks still apply.
 
 At most ONE live daily-batch invocation per UTC day, hard cap <= $0.30 (worst case derived from the caps), no retries,
 no Claude paid call (Claude's check is the free local self-check recorded in the manifest). Shares the orchestrator's
