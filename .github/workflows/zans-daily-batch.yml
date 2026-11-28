@@ -1,4 +1,4 @@
-# ZANS compact DAILY BATCH review (DRAFT, inactive). At most ONE live batch per UTC day, <= $0.30, no retries.
+# ZANS compact DAILY BATCH review. Schedule gates, UK-time, manifest, actor and budget checks apply. At most ONE live batch per UTC day, <= $0.30, no retries.
 # Same kill switch, actor allowlist, budget ledger and concurrency group as all paid routes.
 # This route has its own trusted one-batch/day reservation marker; all routes also share MAX_LIVE_RUNS_PER_DAY.
 # mode=mock is free (no keys). mode=live also needs vars.ZANS_ORCH_ENABLED == 'true' and a run from main.
