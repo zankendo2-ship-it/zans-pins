@@ -9,6 +9,6 @@ Hashtags: #christmasbaubles #horseracinggifts #personalisedbauble #racingsilks #
 ## 2. Ascot Flat Beginner guide (2-ascot-guide-4x5.jpg)
 Source: LIVE Etsy main photo for Ascot Flat Beginner (image 8968149183, Layout C, 2700x2025), cropped centre to 4:5, its own copper strips kept top and bottom. No page count on the image or in the caption.
 Caption: Ascot made simple. Our Ascot Flat Beginner guide explains the course map, which starting stalls do best, every type of ground and the trainers and jockeys to know. Instant PDF download, colour and print versions. Search ZANS Racing on Etsy. Which course should we cover next?
-Hashtags: #horseracing #ascot #racingguide #horseracingtips #racingforbeginners
+Hashtags: #horseracing #ascot #racingguide #racingforbeginners
 
 Suggested slots: item 1 tonight 17:00 if booked by then, item 2 tomorrow 12:30.

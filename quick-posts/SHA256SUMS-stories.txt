@@ -1,0 +1,4 @@
+be0ae477d6d28ada08b868ef6856e0bf43a3c10c3a5b437a7bf14bfd50be1a42  stories/santa-end-card-4x5.jpg
+51b1eb33f2dfb42078a72f3b5cd5a062282a92da2787e4bf65b45cf5dcd38811  stories/story-ascot-1080x1920.jpg
+e12fd9299f2f5bb0992050a051011bbd9cbe877437a6535b637ad07922a39ce8  stories/story-bauble-1080x1920.jpg
+f294c0d54a64c9a43b6c2bbb475b88237d4dcabc55e56ecb1e86c09b27603e54  captions-and-notes.md
