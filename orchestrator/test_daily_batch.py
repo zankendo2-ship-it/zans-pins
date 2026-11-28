@@ -141,6 +141,7 @@ def test_e2e_mocked_reserve_first_one_call_internal_summary_and_settle(monkeypat
     (outcome, h, reserve), posted, calls = e2e(ENV, [], caller, [i], data)
     assert calls == [1] and "a=PASS" in outcome
     assert o.SLOT in posted[0] and b.attempt_marker(i) in posted[0]
+    assert b.batch_slot_tag(TODAY, h, reserve) in posted[0]
     assert "reviewed" in posted[1] and "never the owner's approval" in posted[1]
     assert o.MARKER not in posted[1] and b.item_marker(i) not in posted[1]
     assert reserve == b.worst_case_usd() <= 0.30
@@ -167,15 +168,25 @@ def test_e2e_provider_failure_keeps_full_reservation_and_does_not_retry():
     assert calls == [1] and outcome.startswith("CALL FAILED") and o.RUN_COST["complete"] is False
 
 
-def test_second_batch_same_day_makes_zero_calls():
+def test_second_batch_same_day_makes_zero_calls_even_when_shared_setup_cap_is_six():
     i, data = art("a")
-    _, posted, _ = e2e(ENV, [], lambda e, p: (good([i]), "stop"), [i], data)
+    env = {**ENV, "ZANS_ORCH_MAX_RUNS_PER_DAY": "20"}  # code hard-clamps the shared setup ceiling to six
+    assert o.day_cap(env, "live") == 6
+    _, posted, _ = e2e(env, [], lambda e, p: (good([i]), "stop"), [i], data)
     comments = [{"user": BOT, "body": posted[0]}, {"user": BOT, "body": posted[1]}]
     j, data2 = art("b")
-    with pytest.raises(o.Stop, match="already used"):
-        e2e(ENV, comments, lambda e, p: pytest.fail("called"), [j], data2)
+    with pytest.raises(o.Stop, match="daily-batch route already used"):
+        e2e(env, comments, lambda e, p: pytest.fail("called"), [j], data2)
     with pytest.raises(b.Skip):                 # the same set again is a duplicate: no paid re-review
-        e2e(ENV, comments, lambda e, p: pytest.fail("called"), [i], data)
+        e2e(env, comments, lambda e, p: pytest.fail("called"), [i], data)
+
+
+def test_batch_daily_marker_is_trusted_and_utc_date_scoped():
+    marker = b.batch_slot_tag(TODAY, "f" * 64, 0.30)
+    assert b.batch_runs_today([{"user": BOT, "body": marker}], TODAY) == 1
+    assert b.batch_runs_today([{"user": {"login": "alex"}, "body": marker}], TODAY) == 0
+    assert b.batch_runs_today([{"user": BOT, "body": marker}], "2026-11-28") == 0
+    assert b.batch_runs_today([{"user": BOT, "body": marker + "\\n" + marker}], TODAY) == 1
 
 
 def test_mock_mode_reserves_nothing_and_never_calls_provider(monkeypatch):
