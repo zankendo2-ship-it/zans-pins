@@ -4,7 +4,7 @@
  "accent": "#F5D130",
  "frames": {
   "1": {
-   "html": "<div style='position:absolute;left:150px;right:150px;top:470px;height:4px;background:ACC'></div><div class='k' style='top:510px;font-size:56px;letter-spacing:14px;color:ACC'>LOSSIEMOUTH</div><div class='t' style='top:610px;font-size:118px;white-space:nowrap'>2 CHAMPION<br>HURDLES</div><div class='t' style='top:860px;font-size:104px;white-space:nowrap;color:ACC'>IN 2026</div><div style='position:absolute;left:150px;right:150px;top:1050px;height:4px;background:ACC'></div>",
+   "html": "<div style='position:absolute;left:150px;right:150px;top:470px;height:4px;background:ACC'></div><div class='k' style='top:510px;font-size:56px;letter-spacing:14px;color:ACC'>LOSSIEMOUTH</div><div class='t' style='top:610px;font-size:112px;white-space:nowrap'>TWO CHAMPION<br>HURDLES</div><div class='t' style='top:850px;font-size:104px;white-space:nowrap;color:ACC'>IN 2026</div><div style='position:absolute;left:150px;right:150px;top:1040px;height:4px;background:ACC'></div>",
    "pos": "top"
   },
   "2": {
@@ -12,7 +12,7 @@
    "pos": "top"
   },
   "3": {
-   "html": "<div style='position:absolute;left:150px;right:150px;top:470px;height:4px;background:ACC'></div><div class='k' style='top:510px;font-size:38px;letter-spacing:7px;color:ACC'>YOUR FAVOURITE JUMPS MARE?</div><div class='t' style='top:610px;font-size:84px;white-space:nowrap'>HONEYSUCKLE<br>or LOSSIEMOUTH?</div><div class='t' style='top:850px;font-size:54px;white-space:nowrap;color:ACC'>TELL US IN THE COMMENTS</div><div style='position:absolute;left:150px;right:150px;top:980px;height:4px;background:ACC'></div>",
+   "html": "<div style='position:absolute;left:150px;right:150px;top:470px;height:4px;background:ACC'></div><div class='k' style='top:510px;font-size:38px;letter-spacing:7px;color:ACC'>HONEYSUCKLE OR LOSSIEMOUTH</div><div class='t' style='top:610px;font-size:84px;white-space:nowrap'>WHICH MARE IS<br>YOUR FAVOURITE?</div><div class='t' style='top:830px;font-size:54px;white-space:nowrap;color:ACC'>TELL US IN THE COMMENTS</div><div style='position:absolute;left:150px;right:150px;top:960px;height:4px;background:ACC'></div>",
    "pos": "top"
   },
   "4": {

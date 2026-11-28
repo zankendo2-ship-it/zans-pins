@@ -1,44 +1,8 @@
-# REVIEW REQUEST - Jonbon story TikTok, Fri 27 Nov 2026 17:00 UK (task c52f943), DRAFT
-
-**Video:** `JONBON-Shloer-TikTok-Fri-1700-music-A/B/C-v2-DRAFT.mp4` (three music versions, 1080x1920, about 27 s, H.264 + AAC 48 kHz, whole mix -14.7 LUFS, peak -1.4 dBFS, metal strips top and bottom). Pinned link below.
-**Booking:** TikTok only, Fri 27 Nov 17:00 UK. Nothing booked. AI label OFF. Commercial content: own brand ON (merch). Needs Alex's approval of this finished video first.
-
-## What it says (voice = Aoede, locked style; every clip transcribed)
-| Card | Words on screen | Voice |
-|---|---|---|
-| 1 (0 s, hook in the first frame) | JONBON / THREE SHLOER CHASE VICTORIES / AT CHELTENHAM | "Jonbon. Three Shlower Chase victories at Cheltenham!" (spelt phonetically so it is said right; card keeps Shloer) |
-| 2 | THE SHLOER CHASE VICTORIES: 2023 · 2024 · 2026 | "Twenty twenty-three. Twenty twenty-four. And twenty twenty-six!" |
-| 3 | THE HOME OF JUMP RACING / YOUR FAVOURITE JONBON MOMENT? / TELL US IN THE COMMENTS | "Three times at Cheltenham, the home of jump racing. What's your favourite Jonbon moment? Tell us in the comments!" |
-| 4 end card (the only product shot) | DESIGN YOURS WITH ANY NAME / SEARCH ZANS RACING ON ETSY / WISHING YOU A MERRY CHRISTMAS | "Want a silks bauble with any name on it? Design yours, and search ZANS Racing on Etsy." then "Wishing you a Merry Christmas!" |
-Transcript check: clips 1 to 3 match their lines (clip 1 heard "Jonbon three Shloer Chase wins at Cheltenham"); clip 4 heard "silk bauble ... search for Zans racing on Etsy" (a small transcriber slip, not what was recorded).
-
-## TikTok caption (5 tags, no link in bio, no price)
-> Jonbon: three Shloer Chase victories at Cheltenham, in 2023, 2024 and 2026. 🏇 What's your favourite Jonbon moment? Tell us in the comments 👇
->
-> Want a silks bauble with any name on it? Search ZANS Racing on Etsy.
->
-> Wishing you a Merry Christmas 🎅
->
-> #horseracing #Jonbon #christmasbaubles #horseracinggifts #personalisedbauble
-
-Title (TikTok): "Jonbon: three Shloer Chase victories at Cheltenham 🏇" (56 characters).
-
-## Facts and sources (web search 26 Nov; working notes only, no site named in the post)
-- Won the Shloer Chase 2023: The Jockey Club press release Nov 2023; RTE Sport 19 Nov 2023.
-- 2024: RTE Sport 15 Nov 2024; Sky Sports ("back-to-back Shloer Chase victories").
-- 2026: Sporting Life ("claims third Shloer Chase win"); Express & Star ("Shloer Chase hat-trick").
-- NOT used anywhere: "in a row" (he was second in 2025, one source), his age, and any 2025 claim.
-- Grade 2 / "home of jump racing" are descriptions, not claims about results. The video never names the trainer, rider or owner, and shows no horse or silks: only the product bauble on the end card.
-
-## Rules checklist
-- [x] Spelt Jonbon everywhere (artwork `jonbon-bauble.png` reads JONBON).
-- [x] Hook and the number are on card 1 from frame 0.
-- [x] #horseracing + #Jonbon, 5 tags.
-- [x] No race times, odds, "can he win", or prices. No "link in bio", no 18+.
-- [x] Product on the end card only. AI scenes labelled "Illustration - not race footage" (kept per amendment 2d3614c; no AI box, no v3-alt).
-- [x] Safe zone: all words inside y 340 to 1600, x 60 to 920.
-- [x] Music: three versions, all our own code-made beds (`batch/2026-11-21/conny-kempton/music/race-bed-A/B/C.mp3`), 0.30 gain under the voice; Alex picks one.
-Fixed per ADVICE 673917d: the word "wins" is gone (card 2, voice, caption, title now say "victories"); three music versions made. Remaining flag: Alex's yes to this cut came via the growth thread, not typed to me.
-
-## v2 (27 Nov 2026) - ChatGPT REVISE (task a5d65ce)
-Card 1 now reads THREE SHLOER CHASE VICTORIES (100 px, all inside the safe zone), matching the voice. All three cuts re-listened: clip 1 says "victories" and "Shloer" is pronounced right in every cut. Per-cut transcripts and sha256 are in `transcripts-and-sha256.json`.
+# REVIEW REQUEST - Jonbon TikTok v11 (music + on-screen text only), DRAFT, nothing booked
+**Videos:** `JONBON-Shloer-TikTok-Fri-1700-music-A/B/C-v11-DRAFT.mp4` (1080x1920, 25.9 s, music beds only, NO speech; -13.9 LUFS, peaks -1.5 / -1.7 / -1.7 dBFS). Cards: 1 JONBON / THREE SHLOER CHASE VICTORIES / AT CHELTENHAM; 2 THE SHLOER CHASE VICTORIES 2023 · 2024 · 2026; 3 WHICH SHLOER CHASE VICTORY WAS YOUR FAVOURITE? 2023, 2024 OR 2026? TELL US IN THE COMMENTS; 4 our Jonbon bauble, DESIGN YOURS WITH ANY NAME / SEARCH ZANS RACING ON ETSY / WISHING YOU A MERRY CHRISTMAS.
+Changes after ChatGPT's REVISE: (1) Gemini speech dropped; voice clips, voice script and the voiced videos are deleted from the folder. (2) Card 3 question as asked, but I wrote 'victory' not 'win' because 'win/winning' is a TikTok Strike Shield word; caption and title match. (3) Music licence below. (4) No horse appears (see below).
+**Music licence:** the beds are our own code-made tracks, `batch/2026-11-21/conny-kempton/music/race-bed-A/B/C.mp3`, generated with `templates/music_race.py` (its docstring: 'made note by note in code, no samples, no existing tune'; it only synthesises with numpy and writes a wav). No third-party sample or commercial library. sha256 A be30d637238ce872eb0f6801f798bc7877220a15ec774e8e4da93c2a16841dba, B c6916bbb3820453d5c5a3aace0cb7ec1006a615cd6d78cbfca28ce0ab71d572e, C c6512b7e0fc5b2da0f425f5d7e28beca84f9ef787c7f5905b5db39523a5ab5e4. Limit: the exact command and parameters used for each of A/B/C are not stored in the repo (the 21 Nov storyboard says they were made with that script), so I can show the script and files but not the per-bed run.
+**Caption:** Jonbon: three Shloer Chase victories at Cheltenham, in 2023, 2024 and 2026. 🏇 Which Shloer Chase victory was your favourite: 2023, 2024 or 2026? Tell us in the comments 👇 / Want a silks bauble with any name on it? Search ZANS Racing on Etsy. / Wishing you a Merry Christmas 🎅 / #horseracing #Jonbon #christmasbaubles #horseracinggifts #personalisedbauble. Title: "Jonbon: three Shloer Chase victories at Cheltenham 🏇".
+**Facts:** Shloer Chase victories 2023, 2024, 2026: sources as on file from 26 Nov (Jockey Club + RTE 2023; RTE + Sky Sports 2024; Sporting Life + Express & Star 2026), NOT re-read today. 2025 was second, not claimed.
+**Silks/cap:** silks green with yellow hoops VERIFIED (Sporting Life, The Jockey Club, Horse & Hound). Cap white: NOT VERIFIED, second source searched again 28 Nov, none found.
+**Horse:** no horse appears: AI and cartoon horses are ruled out; the only routes left are Alex's own photo or a licensed photo with the licence on file, neither built until Alex chooses.

@@ -1,0 +1,20 @@
+{
+ "speech": "none (music + on-screen text only)",
+ "cards_start_s": [
+  0,
+  5.5,
+  11,
+  18.5
+ ],
+ "total_s": 25.9,
+ "sha256": {
+  "A": "10d53b364eb772602bf77777ecf428618ef32f7a288a6aef879452eb685d40fd",
+  "B": "a5cc3e33c0371710ba911c56146c75037f513e3ecac3fbe6cddf453453a34918",
+  "C": "928e2a0f62b3414140f9d7161362b75087f2e13b701346deb988c792dcf57c04"
+ },
+ "music_beds_sha256": {
+  "A": "be30d637238ce872eb0f6801f798bc7877220a15ec774e8e4da93c2a16841dba",
+  "B": "c6916bbb3820453d5c5a3aace0cb7ec1006a615cd6d78cbfca28ce0ab71d572e",
+  "C": "c6512b7e0fc5b2da0f425f5d7e28beca84f9ef787c7f5905b5db39523a5ab5e4"
+ }
+}

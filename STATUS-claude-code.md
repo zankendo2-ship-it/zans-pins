@@ -553,3 +553,26 @@ Loudness (ffmpeg ebur128): Jonbon v10b A/B/C -13.9 LUFS, peak -1.4 dBFS; Lossiem
 - Lossiemouth v2.8b A: `batch/2026-11-28/lossiemouth-tiktok/LOSSIEMOUTH-TikTok-Sat-1230-music-A-v2.8b-DRAFT.mp4` sha256 `a86cda2e7be56bf0a13f686eebab3e491181c47061b93567ffc5d41a74065e58`
 - Lossiemouth v2.8b B: `batch/2026-11-28/lossiemouth-tiktok/LOSSIEMOUTH-TikTok-Sat-1230-music-B-v2.8b-DRAFT.mp4` sha256 `309d97e5ee6afbafd8e524fbd72bb5f2ad5ab7e5225291adff2875567b5aabf0`
 - Lossiemouth v2.8b C: `batch/2026-11-28/lossiemouth-tiktok/LOSSIEMOUTH-TikTok-Sat-1230-music-C-v2.8b-DRAFT.mp4` sha256 `ddf837322b0d974af362f618fdf6d8e219ac3161e14db7d4ffca8a65716def21`
+
+## FIXES DONE - Jonbon v11 + Lossiemouth v2.9 (task e703828, ChatGPT REVISE), 28 Nov
+
+1 VOICE dropped: both videos are music + on-screen text only (builder `templates/mkvid_textonly.py`); voice clips/script/old voiced cuts deleted. 2 MUSIC licence line + script + sha256s in each review file (limit: per-bed run command not stored). 3 Jonbon card 3 = 'WHICH SHLOER CHASE VICTORY WAS YOUR FAVOURITE? 2023, 2024 OR 2026?' (used 'victory', not 'win', because win is a Strike Shield word; caption/title updated). 4 Lossiemouth wording unified, both 2026 Champion Hurdles re-read with 2 named sources each (Irish Times + Jockey Club for Cheltenham 10 Mar 2026; Sporting Life + Racing Post + RTE for Punchestown 1 May 2026). 5 Caps still NOT VERIFIED after a fresh search (Jonbon white, Lossiemouth pink). 6 No horse: not built (Alex's own photo or licensed photo only).
+Fixed overlay on both: gold metal strip top/bottom, cap band 126 px, silks band bottom. Loudness -13.9 LUFS (Jonbon A/B/C -13.9/-13.9/-13.8; Lossiemouth the same), peaks -1.5/-1.7/-1.7 dBFS. Decoded-frame pixel check of music A at steady times (card windows 0-5.5, 5.5-11, 11-18.5, 18.5-25.9 s):
+- Jonbon t=3s top strip (254, 243, 199), white cap band 126 px, silks px [(13, 105, 58), (13, 105, 58)], bottom strip (254, 243, 199)
+- Jonbon t=8.5s top strip (253, 242, 198), white cap band 126 px, silks px [(13, 105, 58), (13, 105, 58)], bottom strip (254, 243, 199)
+- Jonbon t=15s top strip (253, 242, 198), white cap band 126 px, silks px [(13, 105, 58), (13, 105, 58)], bottom strip (254, 243, 199)
+- Jonbon t=22s top strip (253, 242, 198), white cap band 126 px, silks px [(13, 105, 58), (13, 105, 58)], bottom strip (254, 243, 199)
+- Lossiemouth t=3s top strip (254, 243, 199), pink cap band 126 px, silks px [(107, 192, 73), (242, 179, 201)], bottom strip (254, 243, 199)
+- Lossiemouth t=8.5s top strip (253, 242, 198), pink cap band 126 px, silks px [(107, 192, 73), (242, 179, 201)], bottom strip (254, 243, 199)
+- Lossiemouth t=15s top strip (253, 242, 198), pink cap band 126 px, silks px [(107, 192, 73), (242, 179, 201)], bottom strip (254, 243, 199)
+- Lossiemouth t=22s top strip (253, 242, 198), pink cap band 126 px, silks px [(107, 192, 73), (242, 179, 201)], bottom strip (254, 243, 199)
+Stills (with overlay): `stills/Jonbon-card-{1..4}-v11.jpg`, `stills/Lossiemouth-card-{1..4}-v2.9.jpg` + contact sheets. sha256 Jonbon stills: 1 e0561700372cfae7d1454931714f6d0f04d3f46079b2da693baf8d1efdc0b5a2; 2 6c360c269a50812d605237cb8c7a598d3d8ac550f499af77b284bf65c8f35a7d; 3 a22b32a8eb1f2983a1e94d2dc5e9824f1066fd2ee2eee80227c03ab55a7fd105; 4 d340a3fb58f0f7cc16fb244198957cc26671de35bc9c4b3d0176a598b0d77488; Lossiemouth: 1 510c67a4c18aec996e2f3854920b42182b398108c1b35083a00ec9d81ebd5f0d; 2 eb5b37312fb58effb9948bd73c9ebd171dbd633c956a992ee3856f45615f6898; 3 41f8728bad4f313755b7b9b02809666733c1b2f9c56017a00c2d35a8762e4236; 4 d733857629a1c53da9547d1cac6af9bb1e91ad39e8023f072595ea5fe1101eed.
+
+- Jonbon v11 A: `batch/2026-11-27/jonbon-tiktok/JONBON-Shloer-TikTok-Fri-1700-music-A-v11-DRAFT.mp4` sha256 `10d53b364eb772602bf77777ecf428618ef32f7a288a6aef879452eb685d40fd`
+- Jonbon v11 B: `batch/2026-11-27/jonbon-tiktok/JONBON-Shloer-TikTok-Fri-1700-music-B-v11-DRAFT.mp4` sha256 `a5cc3e33c0371710ba911c56146c75037f513e3ecac3fbe6cddf453453a34918`
+- Jonbon v11 C: `batch/2026-11-27/jonbon-tiktok/JONBON-Shloer-TikTok-Fri-1700-music-C-v11-DRAFT.mp4` sha256 `928e2a0f62b3414140f9d7161362b75087f2e13b701346deb988c792dcf57c04`
+- Lossiemouth v2.9 A: `batch/2026-11-28/lossiemouth-tiktok/LOSSIEMOUTH-TikTok-Sat-1230-music-A-v2.9-DRAFT.mp4` sha256 `4ba41a887faf68ee1e7cfbb5275c3291202bc6459093a3fad1bc66e5b23eb5c7`
+- Lossiemouth v2.9 B: `batch/2026-11-28/lossiemouth-tiktok/LOSSIEMOUTH-TikTok-Sat-1230-music-B-v2.9-DRAFT.mp4` sha256 `fd2cb21e2ba5deb248ee61bf11bd728b320cb23823d81bcb18841bf2b9a933dd`
+- Lossiemouth v2.9 C: `batch/2026-11-28/lossiemouth-tiktok/LOSSIEMOUTH-TikTok-Sat-1230-music-C-v2.9-DRAFT.mp4` sha256 `f980a82539abbf4f7f9ee57fded308cde6ccb9b7868340ce89b9a142a46b5ea4`
+
+Not done: independent TikTok checker (my scan only). Nothing booked; Alex has not approved either video.
