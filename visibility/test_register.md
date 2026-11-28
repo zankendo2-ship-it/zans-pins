@@ -220,3 +220,14 @@ Product clicks, orders, revenue attributable to T2: UNAVAILABLE (no UTM/attribut
 - **Daily batch:** no 28 Nov manifest and Actions API still reports zero 28 Nov workflow runs; no provider call or settlement.
 - **Visibility/commercial baseline unchanged:** no new creative proof, native profile/link proof, matched posting-time result, attributable product clicks or sales. Preserve 1–23 Nov metrics; do not infer conversion from reach.
 - No P01–P09 checklist checkbox changed; no paid call, merge, publication, listing edit, booking, spend or account change.
+
+
+## Sync 28 Nov 2026 15:33 UTC (ChatGPT independent review)
+
+- **Racing correction PASS:** at claude/project-thread-hgtq2b commit 8a6552cb3cf3277c6f8f8c6d5587e95827c9e684, corrected trimmed JSON is 58,821 bytes / SHA-256 edbd7869cf4a3ef634cd4ca6c0c4d5baeb8807fd7d223f3c5be009aea2251c45; full JSON unchanged at 63,825 bytes / SHA-256 e4d100e94de99972dc7ddcdf0d5519c11de6a0880ec2c32675e4e1ba5a7ebfe1. Actual hashes and byte counts independently match. False “FULL file: nothing cut for size” note removed.
+- **Diff PASS:** 96 full-to-trim differences: 93 race reason fields (45 rpr_reason, 27 data_reasons, 21 zans_reasons) plus built_utc, notes[3] and trimmed. All 93 reason fields are prefixes and every manifest entry/length matches. Old/new trimmed races[] are structurally identical; prior 39 second-opinion rankings remain applicable.
+- **Prices:** d0_midday CSV hash 2475e36b389ef8c19d562cc88f7021f38e35e7e6cc975ee1fec43bd550817064 matches; 456 rows / 45 race keys; all declare 11:07:59Z. Source-side capture-time authenticity remains unverified.
+- **Remaining racing REVISE:** private source-origin lineage and trusted capture time not verified; six early races not prospectively covered; six-course Track DNA review incomplete; Gemini absent; RPR withheld; no independent Alex decision-card export.
+- **P0 unchanged:** PR #35 closed/unmerged; PR #37 merged. Direct patches/comments rechecked; no new PR changes since prior reviews. Main daily-batch route still explicitly lacks automatic Claude correction routing and automatic re-review; one/day wording conflicts with the shared six/day ceiling. No new 28 Nov run ID, provider result or settlement appears in the current issue/PR discussion. Do not claim operational.
+- **Creative/commercial unchanged:** no new MP4, physical Christmas-card proof, thumbnail-C readback, native link/profile proof, matched timing result, product clicks or attributable sales. Preserve 1–23 Nov baseline.
+- No P01–P09 checkbox changed; no paid call, merge, publication, listing edit, booking, spend, account or setting change.
