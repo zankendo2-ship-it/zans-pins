@@ -321,3 +321,11 @@ Product clicks, orders, revenue attributable to T2: UNAVAILABLE (no UTM/attribut
 - **No main/runtime change:** no provider logic, caps, budgets, variables, secrets, schedules, kill switches, activation or paid calls changed. PR #35 remains CLOSED / UNMERGED; PR #37 remains MERGED; PR #64 remains OPEN / DRAFT / UNMERGED and its separate batch marker is not deployed.
 - **P0 remains NOT OPERATIONAL end-to-end.** The four 29 Nov schedule jobs passed tests but skipped outside the UK-time gate; no provider call/result/settlement. Automatic correction routing to the owning Claude thread, authenticated receipt, independent re-review and settlement-gated PASS/PASS remain unproven. The 30 Nov racing/manifest artifacts remain NOT FOUND at the last preflight; no dedicated 30 Nov predictions issue surfaced.
 - **Checklist:** P01–P09 and W1–W5 unchanged; F01–F03 remain checked. No owner approval, publication, Etsy edit, booking, spend or account/setting change.
+
+
+## Sync 29 Nov 2026 21:46 UTC — PR #63 exact-head CI verified
+
+- [PR #63](https://github.com/zankendo2-ship-it/zans-pins/pull/63) current head 40781aed7691c0bc51584989e6449a98aa6bdde6 now has exact-head Actions [run 46313789998](https://github.com/zankendo2-ship-it/zans-pins/actions/runs/46313789998), job 141505913570, SUCCESS; opened job log confirms 257 tests passed. This supersedes the earlier pending-CI note for the three documentation clarifications.
+- Scoped verdict: PASS for the shared-cap wording, per-invocation batch description, non-deployed batch-only marker note, out-of-window diagnostic wording, conditional correction re-review/rejection semantics, operator messages and tests. PR #63 remains OPEN / DRAFT / UNMERGED pending Claude's acknowledgement and Alex's separate merge approval; this does not make main operational.
+- PR #66 remains CLOSED / UNMERGED as duplicate of #63. No changes reached main. PR #35 remains CLOSED / UNMERGED; PR #37 remains MERGED; PR #64 remains OPEN / DRAFT / UNMERGED.
+- P0 remains NOT OPERATIONAL end-to-end: no intended-window paid review, automatic correction routing, authenticated fix receipt, independent re-review and settlement-gated PASS/PASS chain has been demonstrated. No provider call, paid run, merge, cap/variable/secret/schedule change or owner-consent action.
