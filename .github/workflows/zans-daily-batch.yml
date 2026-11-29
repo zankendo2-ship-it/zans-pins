@@ -1,13 +1,13 @@
-# ZANS compact DAILY BATCH review (DRAFT, inactive). ONE OpenAI call, <= $0.30, no retries.
-# Same kill switch, actor allowlist, caps, ledger (issue #26 slot/settle comments) and concurrency group as the
-# every paid route (manual, products, racing and retro) shares at most ONE paid run a day.
+# ZANS compact DAILY BATCH review. ONE OpenAI call per invocation, <= $0.30, no retries.
+# Shares the orchestrator's all-route daily paid-run ceiling (main hard cap six/day; repository variable may lower it).
+# A separate daily-batch-only once-per-UTC-day marker is not deployed on main; the scheduled route remains opt-in.
 # mode=mock is free (no keys). mode=live also needs vars.ZANS_ORCH_ENABLED == 'true' and a run from main.
 name: ZANS daily batch review (pilot)
 
 on:
   schedule:
-    - cron: "10 8 * * *"   # 09:10 UK in summer (BST), after the racing review so racing takes the day's one paid run first; opt-in: LIVE only if vars.ZANS_BATCH_SCHEDULE == 'true'
-    - cron: "10 9 * * *"   # 09:10 UK in winter (GMT); a UK-time gate (UK_WINDOW in daily_batch.py) lets only the right one run
+    - cron: "10 8 * * *"   # 09:10 UK in summer (BST), after the intended racing window; both routes share the all-route daily ceiling; opt-in: LIVE only if vars.ZANS_BATCH_SCHEDULE == 'true'
+    - cron: "10 9 * * *"   # 09:10 UK in winter (GMT); UK_WINDOW in daily_batch.py rejects delayed/out-of-window schedule events
   workflow_dispatch:
     inputs:
       issue:
