@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""ZANS compact DAILY BATCH review. DRAFT: inactive until the owner merges it and sets ZANS_ORCH_ENABLED=true.
+"""ZANS compact DAILY BATCH review.
 
-ONE OpenAI call per UTC day, hard cap <= $0.30 (worst case derived from the caps), no retries, no Claude paid call
+ONE OpenAI call per invocation, hard cap <= $0.30 (worst case derived from the caps), no retries, no Claude paid call
 (Claude's check is the free local self-check recorded in the manifest). Shares the orchestrator's ledger and
-concurrency group: the one-paid-run-a-day cap counts ALL paid routes.
+concurrency group and the shared all-route daily paid-run ceiling (main hard cap: six/day; the repository variable
+may lower it). A separate daily-batch-only once-per-UTC-day marker is not deployed on main.
 
 Manifest (a text JSON file pinned to a 40-char commit, owner allowlisted):
   {"date": "YYYY-MM-DD", "items": [{"id": "mugb-v3", "title": "...", "url": "<pinned text artifact>",
