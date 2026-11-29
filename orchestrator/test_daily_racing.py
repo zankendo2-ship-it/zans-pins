@@ -89,7 +89,7 @@ def test_global_paid_slot_blocks_products_and_racing_cross_route():
     with pytest.raises(o.Stop, match="shared one paid run"):
         r.plan(file_bytes(frozen_at_utc=TODAY + "T08:46:00Z"), [racing_slot], ONE, TODAY)
     import orchestrator.daily_batch as b
-    with pytest.raises(o.Stop, match="shared one paid run"):
+    with pytest.raises(o.Stop, match="shared daily paid-run ceiling has already been reached"):
         b.plan([{"id": "a", "url": "u", "sha256": "f" * 64}], TODAY, {"a": "x"}, [racing_slot], ONE, TODAY)
     with pytest.raises(o.Stop, match="MONTH"):
         r.plan(data, [], {**ONE, "ZANS_ORCH_MAX_USD_PER_MONTH": "0.5"}, TODAY)
