@@ -1,0 +1,3 @@
+9d30671515c3a10d29c8b8b4250de4012d592e7bb41296f8a5fc16e75e3cc8b8  TEST-ombudsman-setA-blue-cap-galloping-FAIL.webp
+c623be9388a7aafc269420939a7e4a2313c5e76d80087129e88be5c8ce683c6f  TEST-ombudsman-setB-white-cap-walking-FAIL.webp
+b6c2f80bf6ef2bafd18b99be6ee83956d72eea2828a4b171547288f5ee6d43a7  TEST-ombudsman-standing-jockey-beside-FAIL.webp
