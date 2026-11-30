@@ -1,0 +1,1124 @@
+{
+ "published_utc": "2026-11-30T07:33:13Z",
+ "course": "kempton",
+ "picks": [
+  {
+   "exact_rpr_pick": "Seapearl",
+   "exact_rpr": 59,
+   "exact_rpr_run": "RPR 59 at Kempton (AW) 2026-01-28, standard to slow 7f (finished 9); carried 8-10 then, 9-4 today (8lb heavier)",
+   "exact_weight_change": 8,
+   "exact_confirmed": false,
+   "time": "14:12",
+   "race": "Try Unibet's New Racing Bet Builder Handicap",
+   "distance": "7f",
+   "field": [
+    {
+     "name": "Based",
+     "chance": 0.2944,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Telling Time",
+     "chance": 0.1217,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Superstorm",
+     "chance": 0.1108,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Amazing Anita",
+     "chance": 0.0861,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Its A Mugs Game",
+     "chance": 0.0722,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Northern Tempest",
+     "chance": 0.0663,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Leia Antilles",
+     "chance": 0.0465,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Aplaceinthesun",
+     "chance": 0.0416,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Seapearl",
+     "chance": 0.0376,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Savvi Row",
+     "chance": 0.0336,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Miss Ayala",
+     "chance": 0.0287,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Anorah Unleashed",
+     "chance": 0.0247,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Dusk Damsel",
+     "chance": 0.0228,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Wild Act",
+     "chance": 0.0129,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard To Slow",
+   "runners": 14,
+   "handicap": true,
+   "class": "6",
+   "win": "Based",
+   "price": "3.00",
+   "chance": 0.29436681049839664,
+   "fair": "3.40",
+   "confidence": 5,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Based",
+   "data_pick": "Based",
+   "data_chance": 0.2572,
+   "data_conf": 5,
+   "data_price": "3.00",
+   "data_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.25,
+   "evidence_price": "3.00",
+   "short_fav_caution": false,
+   "win_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "win_caution": [],
+   "move": "2.63 -> 3.00 (drifted)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Telling Time 6.00 (12%)",
+   "rpr_pick": "Based",
+   "rpr_reason": "RPR 70; distance 1/11, going 0/3 (wins/runs); weight +2lb vs last run - fine",
+   "anchor": "Wild Act (RPR 70 at trip/going) = shortlist (our chance 1%)",
+   "longshot": "Aplaceinthesun 17.00 STRONG (ranked 3rd by us)",
+   "watchlist": [],
+   "pace": "Lone front-runner - Miss Ayala could get an easy lead",
+   "changed": false,
+   "model_pick": "Based"
+  },
+  {
+   "exact_rpr_pick": "Usaylah",
+   "exact_rpr": 62,
+   "exact_rpr_run": "RPR 62 at Kempton (AW) 2026-10-07, standard to slow 7f (finished 3); carried 9-2 then, 9-2 today (same weight)",
+   "exact_weight_change": 0,
+   "exact_confirmed": true,
+   "time": "14:42",
+   "race": "Set Your Limits With Unibet EBF Fillies' Novice Stakes (GBB Race)",
+   "distance": "7f",
+   "field": [
+    {
+     "name": "Usaylah",
+     "chance": 0.4165,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "La Felicita",
+     "chance": 0.183,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Perpetually",
+     "chance": 0.0827,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Persian Touch",
+     "chance": 0.062,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Fortis Fortuna",
+     "chance": 0.0531,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Drink Free",
+     "chance": 0.0472,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "East Mouse",
+     "chance": 0.0305,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Verve",
+     "chance": 0.0295,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Starlight Music",
+     "chance": 0.0285,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Zo Zaal",
+     "chance": 0.0276,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Dalanijujo Clan",
+     "chance": 0.0226,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Marzad",
+     "chance": 0.0069,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Coulin Rouge",
+     "chance": 0.0049,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Wise Times",
+     "chance": 0.0049,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard To Slow",
+   "runners": 14,
+   "handicap": false,
+   "class": "3",
+   "win": "Usaylah",
+   "price": "2.00",
+   "chance": 0.4164993899319086,
+   "fair": "2.41",
+   "confidence": 7,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Usaylah",
+   "data_pick": "Usaylah",
+   "data_chance": 0.5063,
+   "data_conf": 9,
+   "data_price": "2.00",
+   "data_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.496,
+   "evidence_price": "2.00",
+   "short_fav_caution": false,
+   "win_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "win_caution": [],
+   "move": "3.00 -> 2.00 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "La Felicita 4.00 (18%)",
+   "rpr_pick": "Usaylah",
+   "rpr_reason": "RPR 74; distance 0/1, going 0/1 (wins/runs); weight +0lb vs last run - fine",
+   "anchor": "Usaylah (RPR 62 at trip/going) = WIN PICK",
+   "longshot": "Starlight Music 21.00 SPECULATIVE (ranked 6th by us)",
+   "watchlist": [],
+   "pace": "Pace unclear - too few runners with readable running styles",
+   "changed": false,
+   "model_pick": "Usaylah"
+  },
+  {
+   "exact_rpr_pick": "Ivory Seraph",
+   "exact_rpr": 71,
+   "exact_rpr_run": "RPR 71 at Kempton (AW) 2026-11-18, standard to slow 8f (finished 3); carried 9-7 then, 9-7 today (same weight)",
+   "exact_weight_change": 0,
+   "exact_confirmed": true,
+   "time": "15:12",
+   "race": "Unibet Interactive \"Confined\" Restricted Maiden Stakes (B-D) (2 Runs Or Less) (GBB/GBBPlus) (Div I)",
+   "distance": "1m",
+   "field": [
+    {
+     "name": "Ivory Seraph",
+     "chance": 0.5103,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Imperial Soldier",
+     "chance": 0.1567,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Mr Rocco",
+     "chance": 0.1479,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "The Sergeon",
+     "chance": 0.0607,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Watchem",
+     "chance": 0.0519,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "St Jude Of Galilee",
+     "chance": 0.0245,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Carry You Home",
+     "chance": 0.0196,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Black Magician",
+     "chance": 0.0186,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Jeffs On A Mission",
+     "chance": 0.0098,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard To Slow",
+   "runners": 9,
+   "handicap": false,
+   "class": "3",
+   "win": "Ivory Seraph",
+   "price": "1.73",
+   "chance": 0.5103032202460236,
+   "fair": "1.96",
+   "confidence": 9,
+   "verdict": "BET",
+   "old_rule_bet": true,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Ivory Seraph",
+   "data_pick": "Ivory Seraph",
+   "data_chance": 0.4723,
+   "data_conf": 8,
+   "data_price": "1.73",
+   "data_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.463,
+   "evidence_price": "1.73",
+   "short_fav_caution": false,
+   "win_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "win_caution": [],
+   "move": "2.50 -> 1.73 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Imperial Soldier 5.00 (16%)",
+   "rpr_pick": "Ivory Seraph",
+   "rpr_reason": "RPR 78; distance 0/1, going 0/1 (wins/runs); weight +0lb vs last run - fine",
+   "anchor": "Ivory Seraph (RPR 71 at trip/going) = WIN PICK",
+   "longshot": "Black Magician 34.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Pace unclear - too few runners with readable running styles",
+   "changed": false,
+   "model_pick": "Ivory Seraph"
+  },
+  {
+   "exact_rpr_pick": "Cracksdown",
+   "exact_rpr": 47,
+   "exact_rpr_run": "RPR 47 at Kempton (AW) 2026-11-04, standard to slow 8f (finished 13); carried 9-7 then, 9-7 today (same weight)",
+   "exact_weight_change": 0,
+   "exact_confirmed": false,
+   "time": "15:42",
+   "race": "Unibet Interactive \"Confined\" Restricted Maiden Stakes (B-D) (2 Runs Or Less) (GBB/GBBPlus) (Div II)",
+   "distance": "1m",
+   "field": [
+    {
+     "name": "Zeuster",
+     "chance": 0.4065,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "No Nay Forever",
+     "chance": 0.3499,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Perfect Pairs",
+     "chance": 0.1125,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Final Impact",
+     "chance": 0.0533,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Southbound Again",
+     "chance": 0.0375,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Onesmallstepforman",
+     "chance": 0.0148,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Rock Show",
+     "chance": 0.0148,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Cracksdown",
+     "chance": 0.0079,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Perfect Echo",
+     "chance": 0.003,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard To Slow",
+   "runners": 9,
+   "handicap": false,
+   "class": "3",
+   "win": "Zeuster",
+   "price": "1.80",
+   "chance": 0.40645594096523424,
+   "fair": "2.47",
+   "confidence": 7,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Zeuster",
+   "data_pick": "Zeuster",
+   "data_chance": 0.2344,
+   "data_conf": 4,
+   "data_price": "1.80",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.236,
+   "evidence_price": "1.80",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "2.50 -> 1.80 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "No Nay Forever 2.75 (35%)",
+   "rpr_pick": "Cracksdown",
+   "rpr_reason": "RPR 54; distance 0/1, going 0/1 (wins/runs); passed over: Zeuster (69) not run at the trip; weight +0lb vs last run - fine",
+   "anchor": "Zeuster (RPR 59 at trip/going) = WIN PICK",
+   "longshot": "Cracksdown 67.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Pace unclear - too few runners with readable running styles",
+   "changed": false,
+   "model_pick": "Zeuster"
+  },
+  {
+   "exact_rpr_pick": "Strike Force Max",
+   "exact_rpr": 66,
+   "exact_rpr_run": "RPR 66 at Kempton (AW) 2026-10-21, standard to slow 8f (finished 2); carried 9-7 then, 9-7 today (same weight)",
+   "exact_weight_change": 0,
+   "exact_confirmed": false,
+   "time": "16:15",
+   "race": "Bet \u00a320 Get \u00a320 With Unibet EBF Novice Stakes (GBB/GBBPlus Race)",
+   "distance": "1m",
+   "field": [
+    {
+     "name": "Age Of Reason",
+     "chance": 0.5219,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Abrouq",
+     "chance": 0.109,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Spirit Of Gold",
+     "chance": 0.0978,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Strike Force Max",
+     "chance": 0.0499,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Sultan Of Swat",
+     "chance": 0.0419,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Ever Since",
+     "chance": 0.0389,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Haunting",
+     "chance": 0.0319,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Highland Knight",
+     "chance": 0.0259,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Synchronistic",
+     "chance": 0.0229,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "To A Skylark",
+     "chance": 0.017,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Albion Beauty",
+     "chance": 0.016,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Champagne Poetry",
+     "chance": 0.013,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Berkshire Tango",
+     "chance": 0.009,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Michaeleen",
+     "chance": 0.005,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard To Slow",
+   "runners": 14,
+   "handicap": false,
+   "class": "3",
+   "win": "Age Of Reason",
+   "price": "1.53",
+   "chance": 0.5218519257633206,
+   "fair": "1.92",
+   "confidence": 9,
+   "verdict": "BET",
+   "old_rule_bet": true,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Age Of Reason",
+   "data_pick": "Age Of Reason",
+   "data_chance": 0.4427,
+   "data_conf": 8,
+   "data_price": "1.53",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.445,
+   "evidence_price": "1.53",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "3.75 -> 1.53 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Abrouq 7.00 (11%)",
+   "rpr_pick": "Strike Force Max",
+   "rpr_reason": "RPR 73; distance 0/1, going 0/1 (wins/runs); passed over: Abrouq (78) not run on the going, Age Of Reason (75) not run on the going; weight +0lb vs last run - fine",
+   "anchor": "Abrouq (RPR 73 at trip/going) = shortlist (our chance 11%)",
+   "longshot": "Sultan Of Swat 15.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Pace unclear - too few runners with readable running styles",
+   "changed": false,
+   "model_pick": "Age Of Reason"
+  },
+  {
+   "exact_rpr_pick": "Advancing",
+   "exact_rpr": 94,
+   "exact_rpr_run": "RPR 94 at Kempton (AW) 2026-03-04, standard to slow 8f (finished 1); carried 9-8 then, 10-2 today (8lb heavier)",
+   "exact_weight_change": 8,
+   "exact_confirmed": false,
+   "time": "16:45",
+   "race": "Unibet's New VAR Goal Guarantee Handicap (London Mile Series Qualifier)",
+   "distance": "1m",
+   "field": [
+    {
+     "name": "Crossbar",
+     "chance": 0.2639,
+     "angles": [
+      "improver (last RPR a new best): Kempton A/E 1.10 (3,581; 1.11 / 1.09)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Havana Touch",
+     "chance": 0.1818,
+     "angles": [
+      "improver (last RPR a new best): Kempton A/E 1.10 (3,581; 1.11 / 1.09)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Advancing",
+     "chance": 0.1702,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Tilted Kilt",
+     "chance": 0.0909,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Dhahabi",
+     "chance": 0.0879,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": [
+      "age 6+: Kempton A/E 0.90 (5,080; 0.90 / 0.90)"
+     ]
+    },
+    {
+     "name": "Adamlyi",
+     "chance": 0.0565,
+     "angles": [
+      "improver (last RPR a new best): Kempton A/E 1.10 (3,581; 1.11 / 1.09)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Silca Bay",
+     "chance": 0.043,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Metal Merchant",
+     "chance": 0.0344,
+     "angles": [],
+     "cautions": [
+      "age 6+: Kempton A/E 0.90 (5,080; 0.90 / 0.90)"
+     ]
+    },
+    {
+     "name": "Thunderhoof",
+     "chance": 0.0318,
+     "angles": [
+      "improver (last RPR a new best): Kempton A/E 1.10 (3,581; 1.11 / 1.09)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Gincident",
+     "chance": 0.0279,
+     "angles": [],
+     "cautions": [
+      "age 6+: Kempton A/E 0.90 (5,080; 0.90 / 0.90)"
+     ]
+    },
+    {
+     "name": "Uniting",
+     "chance": 0.0117,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard To Slow",
+   "runners": 11,
+   "handicap": true,
+   "class": "4",
+   "win": "Crossbar",
+   "price": "3.00",
+   "chance": 0.2638970112208795,
+   "fair": "3.79",
+   "confidence": 5,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Crossbar",
+   "data_pick": "Crossbar",
+   "data_chance": 0.2669,
+   "data_conf": 5,
+   "data_price": "3.00",
+   "data_angles": [
+    "improver (last RPR a new best): Kempton A/E 1.10 (3,581; 1.11 / 1.09)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.26,
+   "evidence_price": "3.00",
+   "short_fav_caution": false,
+   "win_angles": [
+    "improver (last RPR a new best): Kempton A/E 1.10 (3,581; 1.11 / 1.09)"
+   ],
+   "win_caution": [],
+   "move": "5.00 -> 3.00 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Havana Touch 4.50 (18%)",
+   "rpr_pick": "Crossbar",
+   "rpr_reason": "RPR 92; distance 0/1, going 1/3 (wins/runs); weight +3lb vs last run - fine",
+   "anchor": "Advancing (RPR 94 at trip/going) = shortlist (our chance 17%)",
+   "longshot": "Silca Bay 15.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Crossbar"
+  },
+  {
+   "exact_rpr_pick": "",
+   "exact_rpr": null,
+   "exact_rpr_run": "no runner has run on this exact going over this trip",
+   "exact_weight_change": null,
+   "exact_confirmed": false,
+   "time": "17:15",
+   "race": "Unibet More Extra Place Races Maiden Fillies' Stakes (GBB/GBBPlus Race)",
+   "distance": "1m3f",
+   "field": [
+    {
+     "name": "Tempestra",
+     "chance": 0.4121,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Maneuver",
+     "chance": 0.3714,
+     "angles": [
+      "improver (last RPR a new best): Kempton A/E 1.10 (3,581; 1.11 / 1.09)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Bintnaseefa",
+     "chance": 0.115,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Sister Cecilia",
+     "chance": 0.0551,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Abbey Bartlet",
+     "chance": 0.029,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Tutts Clump",
+     "chance": 0.0174,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard To Slow",
+   "runners": 6,
+   "handicap": false,
+   "class": "3",
+   "win": "Tempestra",
+   "price": "2.20",
+   "chance": 0.4121001256402822,
+   "fair": "2.43",
+   "confidence": 7,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Tempestra",
+   "data_pick": "Tempestra",
+   "data_chance": 0.4624,
+   "data_conf": 8,
+   "data_price": "2.20",
+   "data_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.459,
+   "evidence_price": "2.20",
+   "short_fav_caution": false,
+   "win_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "win_caution": [],
+   "move": "2.63 -> 2.20 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Maneuver 2.25 (37%)",
+   "rpr_pick": "Tempestra",
+   "rpr_reason": "RPR 87; distance 0/1, going 0/0 (wins/runs); nobody higher had run at both trip and going; passed over: Tempestra (87) not run on the going, Maneuver (82) not run at the trip, Bintnaseefa (82) not run at the trip; weight +0lb vs last run - fine",
+   "anchor": "Tempestra (RPR 79 at trip/going) = WIN PICK",
+   "longshot": "Abbey Bartlet 23.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Lone front-runner - Maneuver could get an easy lead",
+   "changed": false,
+   "model_pick": "Tempestra"
+  },
+  {
+   "exact_rpr_pick": "Amazonian Dream",
+   "exact_rpr": 98,
+   "exact_rpr_run": "RPR 98 at Kempton (AW) 2024-12-18, standard to slow 6f (finished 1); carried 9-2 then, 9-2 today (same weight)",
+   "exact_weight_change": 0,
+   "exact_confirmed": false,
+   "time": "17:45",
+   "race": "Try Unibet's New Smartview Racecards Handicap",
+   "distance": "6f",
+   "field": [
+    {
+     "name": "Kiniro",
+     "chance": 0.2494,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Marlborough Place",
+     "chance": 0.1648,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Amazonian Dream",
+     "chance": 0.1053,
+     "angles": [],
+     "cautions": [
+      "age 6+: Kempton A/E 0.90 (5,080; 0.90 / 0.90)"
+     ]
+    },
+    {
+     "name": "Serenity Dream",
+     "chance": 0.0989,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Shihoku",
+     "chance": 0.0959,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Star Chorus",
+     "chance": 0.0679,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Distant Rumble",
+     "chance": 0.0569,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Em Four",
+     "chance": 0.047,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Twilight Fun",
+     "chance": 0.0342,
+     "angles": [],
+     "cautions": [
+      "age 6+: Kempton A/E 0.90 (5,080; 0.90 / 0.90)"
+     ]
+    },
+    {
+     "name": "From The Hip",
+     "chance": 0.034,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Tyger Bay",
+     "chance": 0.0247,
+     "angles": [],
+     "cautions": [
+      "age 6+: Kempton A/E 0.90 (5,080; 0.90 / 0.90)"
+     ]
+    },
+    {
+     "name": "Back To Me",
+     "chance": 0.021,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard To Slow",
+   "runners": 12,
+   "handicap": true,
+   "class": "4",
+   "win": "Kiniro",
+   "price": "3.50",
+   "chance": 0.24936310505020223,
+   "fair": "4.02",
+   "confidence": 4,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Kiniro",
+   "data_pick": "Kiniro",
+   "data_chance": 0.2603,
+   "data_conf": 5,
+   "data_price": "3.50",
+   "data_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.251,
+   "evidence_price": "3.50",
+   "short_fav_caution": false,
+   "win_angles": [
+    "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+   ],
+   "win_caution": [],
+   "move": "7.50 -> 3.50 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Marlborough Place 4.50 (16%)",
+   "rpr_pick": "Kiniro",
+   "rpr_reason": "RPR 92; distance 3/16, going 2/7 (wins/runs); up 5lb on last run BUT has finished top-3 5x carrying 133lb+ before - can cope",
+   "anchor": "Amazonian Dream (RPR 98 at trip/going) = shortlist (our chance 11%)",
+   "longshot": "Twilight Fun 17.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Even pace likely - two habitual front-runners",
+   "changed": false,
+   "model_pick": "Kiniro"
+  },
+  {
+   "exact_rpr_pick": "Iconic Times",
+   "exact_rpr": 79,
+   "exact_rpr_run": "RPR 79 at Kempton (AW) 2025-07-03, standard to slow 6f (finished 1); carried 9-9 then, 9-8 today (1lb lighter)",
+   "exact_weight_change": -1,
+   "exact_confirmed": true,
+   "time": "18:15",
+   "race": "Try Unibet's New Improved Acca Boosts Handicap",
+   "distance": "6f",
+   "field": [
+    {
+     "name": "Pedros Dream",
+     "chance": 0.2355,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Generous Rascal",
+     "chance": 0.1898,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Macarone",
+     "chance": 0.1013,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Tactical Plan",
+     "chance": 0.0825,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Staniel Cay",
+     "chance": 0.0825,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Early Release",
+     "chance": 0.0815,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Iconic Times",
+     "chance": 0.0744,
+     "angles": [
+      "top recent RPR: Kempton A/E 1.05 (3,802; 1.05 / 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Preferred",
+     "chance": 0.0596,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Gelato",
+     "chance": 0.0566,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Fresh Fade",
+     "chance": 0.0278,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Royal Jet",
+     "chance": 0.0085,
+     "angles": [],
+     "cautions": [
+      "age 6+: Kempton A/E 0.90 (5,080; 0.90 / 0.90)"
+     ]
+    }
+   ],
+   "going": "Standard To Slow",
+   "runners": 11,
+   "handicap": true,
+   "class": "6",
+   "win": "Pedros Dream",
+   "price": "3.50",
+   "chance": 0.23550454613206137,
+   "fair": "4.25",
+   "confidence": 4,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Pedros Dream",
+   "data_pick": "Pedros Dream",
+   "data_chance": 0.2248,
+   "data_conf": 4,
+   "data_price": "3.50",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.226,
+   "evidence_price": "3.50",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "4.00 -> 3.50 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Generous Rascal 4.50 (19%)",
+   "rpr_pick": "Pedros Dream",
+   "rpr_reason": "RPR 77; distance 0/1, going 0/2 (wins/runs); up 8lb on last run BUT has finished top-3 1x carrying 130lb+ before - can cope",
+   "anchor": "Iconic Times (RPR 79 at trip/going) = shortlist (our chance 7%)",
+   "longshot": "Fresh Fade 23.00 SPECULATIVE (ranked 10th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Pedros Dream"
+  }
+ ]
+}

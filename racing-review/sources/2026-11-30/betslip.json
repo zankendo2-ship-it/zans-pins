@@ -1,0 +1,235 @@
+[
+ {
+  "section": "Singles",
+  "name": "Win single",
+  "legs": [
+   {
+    "course": "Ayr",
+    "time": "14:00",
+    "horse": "Minella Marathon",
+    "price": 2.0,
+    "chance": 0.4958998793480706,
+    "why": "8/10 confidence",
+    "backed": false,
+    "heavy": ""
+   }
+  ],
+  "lines": 1,
+  "unit": 1000,
+  "total": 1000,
+  "note": "8/10 confidence - 09:30 price, claim Best Odds Guaranteed",
+  "odds": null
+ },
+ {
+  "section": "Singles",
+  "name": "Win single",
+  "legs": [
+   {
+    "course": "Kempton",
+    "time": "14:42",
+    "horse": "Usaylah",
+    "price": 2.0,
+    "chance": 0.4164993899319086,
+    "why": "7/10 confidence",
+    "backed": true,
+    "heavy": ""
+   }
+  ],
+  "lines": 1,
+  "unit": 1000,
+  "total": 1000,
+  "note": "7/10 confidence - 09:30 price, claim Best Odds Guaranteed",
+  "odds": null
+ },
+ {
+  "section": "Singles",
+  "name": "Win single",
+  "legs": [
+   {
+    "course": "Kempton",
+    "time": "17:15",
+    "horse": "Tempestra",
+    "price": 2.2,
+    "chance": 0.4121001256402822,
+    "why": "7/10 confidence",
+    "backed": true,
+    "heavy": ""
+   }
+  ],
+  "lines": 1,
+  "unit": 1000,
+  "total": 1000,
+  "note": "7/10 confidence - 09:30 price, claim Best Odds Guaranteed",
+  "odds": null
+ },
+ {
+  "section": "Singles",
+  "name": "Win single",
+  "legs": [
+   {
+    "course": "Wolverhampton",
+    "time": "17:30",
+    "horse": "Terry O",
+    "price": 2.0,
+    "chance": 0.45686090958733133,
+    "why": "8/10 confidence",
+    "backed": false,
+    "heavy": ""
+   }
+  ],
+  "lines": 1,
+  "unit": 1000,
+  "total": 1000,
+  "note": "8/10 confidence - 09:30 price, claim Best Odds Guaranteed",
+  "odds": null
+ },
+ {
+  "section": "Singles",
+  "name": "Win single",
+  "legs": [
+   {
+    "course": "Wolverhampton",
+    "time": "19:00",
+    "horse": "Hello Friend",
+    "price": 2.38,
+    "chance": 0.3594323090756461,
+    "why": "7/10 confidence",
+    "backed": true,
+    "heavy": ""
+   }
+  ],
+  "lines": 1,
+  "unit": 1000,
+  "total": 1000,
+  "note": "7/10 confidence - 09:30 price, claim Best Odds Guaranteed",
+  "odds": null
+ },
+ {
+  "section": "Multiples",
+  "name": "Double",
+  "legs": [
+   {
+    "course": "Kempton",
+    "time": "15:12",
+    "horse": "Ivory Seraph",
+    "price": 1.73,
+    "chance": 0.5103032202460236,
+    "why": "9/10 confidence - PRICE MIX short leg (best value in its price band)",
+    "backed": true,
+    "heavy": "",
+    "band": "SHORT"
+   },
+   {
+    "course": "Ayr",
+    "time": "14:00",
+    "horse": "Minella Marathon",
+    "price": 2.0,
+    "chance": 0.4958998793480706,
+    "why": "8/10 confidence - PRICE MIX middle leg (best value in its price band)",
+    "backed": false,
+    "heavy": "",
+    "band": "MIDDLE"
+   }
+  ],
+  "lines": 1,
+  "unit": 1000,
+  "total": 1000,
+  "note": "PRICE MIX double - the short + middle legs (best value in each price band, TRIAL) - 09:30 price, claim Best Odds Guaranteed",
+  "odds": 3.46
+ },
+ {
+  "section": "Multiples",
+  "name": "Treble",
+  "legs": [
+   {
+    "course": "Kempton",
+    "time": "15:12",
+    "horse": "Ivory Seraph",
+    "price": 1.73,
+    "chance": 0.5103032202460236,
+    "why": "9/10 confidence - PRICE MIX short leg (best value in its price band)",
+    "backed": true,
+    "heavy": "",
+    "band": "SHORT"
+   },
+   {
+    "course": "Ayr",
+    "time": "14:00",
+    "horse": "Minella Marathon",
+    "price": 2.0,
+    "chance": 0.4958998793480706,
+    "why": "8/10 confidence - PRICE MIX middle leg (best value in its price band)",
+    "backed": false,
+    "heavy": "",
+    "band": "MIDDLE"
+   },
+   {
+    "course": "Plumpton",
+    "time": "14:50",
+    "horse": "Walk In The West",
+    "price": 3.5,
+    "chance": 0.3265800367278714,
+    "why": "5/10 confidence - PRICE MIX bigger leg (best value in its price band)",
+    "backed": false,
+    "heavy": "",
+    "band": "BIGGER"
+   }
+  ],
+  "lines": 1,
+  "unit": 1000,
+  "total": 1000,
+  "note": "PRICE MIX treble - short, middle and bigger price (best value in each band, TRIAL) - 09:30 price, claim Best Odds Guaranteed",
+  "odds": 12.11
+ },
+ {
+  "section": "Multiples",
+  "name": "Lucky 15",
+  "legs": [
+   {
+    "course": "Ayr",
+    "time": "14:00",
+    "horse": "Minella Marathon",
+    "price": 2.0,
+    "chance": 0.4958998793480706,
+    "why": "8/10 confidence",
+    "backed": false,
+    "heavy": ""
+   },
+   {
+    "course": "Wolverhampton",
+    "time": "17:30",
+    "horse": "Terry O",
+    "price": 2.0,
+    "chance": 0.45686090958733133,
+    "why": "8/10 confidence",
+    "backed": false,
+    "heavy": ""
+   },
+   {
+    "course": "Kempton",
+    "time": "17:15",
+    "horse": "Tempestra",
+    "price": 2.2,
+    "chance": 0.4121001256402822,
+    "why": "7/10 confidence",
+    "backed": true,
+    "heavy": ""
+   },
+   {
+    "course": "Wolverhampton",
+    "time": "19:00",
+    "horse": "Hello Friend",
+    "price": 2.38,
+    "chance": 0.3594323090756461,
+    "why": "7/10 confidence",
+    "backed": true,
+    "heavy": ""
+   }
+  ],
+  "lines": 15,
+  "unit": 66,
+  "total": 990,
+  "note": "4 singles, 6 doubles, 4 trebles, 1 four-fold - our 4 best-value win picks priced 2.00+ - 09:30 price, claim Best Odds Guaranteed",
+  "odds": null
+ }
+]

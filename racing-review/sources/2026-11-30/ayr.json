@@ -1,0 +1,1024 @@
+{
+ "published_utc": "2026-11-30T07:33:05Z",
+ "course": "ayr",
+ "picks": [
+  {
+   "exact_rpr_pick": "Monochromix",
+   "exact_rpr": 113,
+   "exact_rpr_run": "RPR 113 at Ayr 2025-01-06, soft 24f (finished 2); carried 11-11 then, 11-8 today (3lb lighter)",
+   "exact_weight_change": -3,
+   "exact_confirmed": true,
+   "time": "12:00",
+   "race": "2027 Ayr Racecourse Memberships Now Available Novices' Handicap Chase (Qualifier)",
+   "distance": "3m",
+   "field": [
+    {
+     "name": "Stay Hopeful",
+     "chance": 0.3273,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Burning It Up",
+     "chance": 0.1254,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "The Grey Venture",
+     "chance": 0.1224,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Jet Light",
+     "chance": 0.1192,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Monochromix",
+     "chance": 0.1038,
+     "angles": [
+      "top recent RPR: Ayr jumps A/E 1.08 (656; 2019-21 ~1.13 / 2022-26 1.05)"
+     ],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Malayalam",
+     "chance": 0.0852,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Midnight Moonshine",
+     "chance": 0.0417,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Jo Arengeot Bey AA",
+     "chance": 0.0387,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Reliance Kid",
+     "chance": 0.0203,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Wherearethejudges",
+     "chance": 0.016,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)",
+      "never run within 1f of this trip: A/E 0.94 (759; ~0.95 / 0.93)"
+     ]
+    }
+   ],
+   "going": "Soft",
+   "runners": 10,
+   "handicap": true,
+   "class": "5",
+   "win": "Stay Hopeful",
+   "price": "3.00",
+   "chance": 0.3273240645899093,
+   "fair": "3.06",
+   "confidence": 5,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Burning It Up",
+   "data_pick": "Burning It Up",
+   "data_chance": 0.201,
+   "data_conf": 3,
+   "data_price": "8.00",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.197,
+   "evidence_price": "8.00",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "3.25 -> 3.00 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Burning It Up 8.00 (13%)",
+   "rpr_pick": "Burning It Up",
+   "rpr_reason": "RPR 111; distance 1/3, going 0/6 (wins/runs); weight +0lb vs last run - fine",
+   "anchor": "Monochromix (RPR 113 at trip/going) = shortlist (our chance 10%)",
+   "longshot": "Midnight Moonshine 19.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Stay Hopeful"
+  },
+  {
+   "exact_rpr_pick": "Brecharnon",
+   "exact_rpr": 112,
+   "exact_rpr_run": "RPR 112 at Southwell 2026-02-18, soft 16f (finished 4); carried 11-9 then, 11-0 today (9lb lighter)",
+   "exact_weight_change": -9,
+   "exact_confirmed": false,
+   "time": "12:30",
+   "race": "Racing To School Celebrates 25 Years Novices' Hurdle (Go North Night Nurse Qualifier) (GBB) (Div I)",
+   "distance": "2m",
+   "field": [
+    {
+     "name": "Brecharnon",
+     "chance": 0.5213,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Pride Hill",
+     "chance": 0.2032,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Majordomo",
+     "chance": 0.166,
+     "angles": [
+      "won on today's going, only 1-2 in field have: A/E 1.09 (287; ~1.09 / 1.09)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Tyson Fury",
+     "chance": 0.0639,
+     "angles": [
+      "top recent RPR: Ayr jumps A/E 1.08 (656; 2019-21 ~1.13 / 2022-26 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Veer",
+     "chance": 0.0149,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Lonely Dancer",
+     "chance": 0.0139,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Abbey Farmer",
+     "chance": 0.0099,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Bondi Road",
+     "chance": 0.003,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Effortless",
+     "chance": 0.002,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Hackley Bay",
+     "chance": 0.002,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Soft",
+   "runners": 10,
+   "handicap": false,
+   "class": "4",
+   "win": "Brecharnon",
+   "price": "1.73",
+   "chance": 0.5213495619077827,
+   "fair": "1.92",
+   "confidence": 9,
+   "verdict": "BET",
+   "old_rule_bet": true,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Brecharnon",
+   "data_pick": "Brecharnon",
+   "data_chance": 0.4481,
+   "data_conf": 8,
+   "data_price": "1.73",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.453,
+   "evidence_price": "1.73",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "2.00 -> 1.73 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Pride Hill 3.75 (20%)",
+   "rpr_pick": "Brecharnon",
+   "rpr_reason": "RPR 126; distance 1/3, going 0/1 (wins/runs); weight +0lb vs last run - fine",
+   "anchor": "Tyson Fury (RPR 113 at trip/going) = shortlist (our chance 6%)",
+   "longshot": "Veer 51.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Brecharnon"
+  },
+  {
+   "exact_rpr_pick": "",
+   "exact_rpr": null,
+   "exact_rpr_run": "no runner has run on this exact going over this trip",
+   "exact_weight_change": null,
+   "exact_confirmed": false,
+   "time": "13:00",
+   "race": "Racing To School Celebrates 25 Years Novices' Hurdle (Go North Night Nurse Qualifier) (GBB) (Div II)",
+   "distance": "2m",
+   "field": [
+    {
+     "name": "A Sight To Sea",
+     "chance": 0.599,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Seanchai",
+     "chance": 0.249,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Camden Bard",
+     "chance": 0.079,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Step Inside Love",
+     "chance": 0.021,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Cool Off",
+     "chance": 0.015,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Jackson Court",
+     "chance": 0.013,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Dotinthedistance",
+     "chance": 0.013,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Saint Cunning",
+     "chance": 0.004,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Laser Des Mottes",
+     "chance": 0.004,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Vienna Blue",
+     "chance": 0.003,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Soft",
+   "runners": 10,
+   "handicap": false,
+   "class": "4",
+   "win": "A Sight To Sea",
+   "price": "1.50",
+   "chance": 0.599,
+   "fair": "1.67",
+   "confidence": 9,
+   "verdict": "BET",
+   "old_rule_bet": true,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "A Sight To Sea",
+   "data_pick": "A Sight To Sea",
+   "data_chance": 0.694,
+   "data_conf": 10,
+   "data_price": "1.50",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.694,
+   "evidence_price": "1.50",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "1.20 -> 1.50 (drifted)",
+   "drift_switch": "",
+   "drift_warning": "A Sight To Sea drifted 1.20 -> 1.50 overnight - still our pick on the evidence, kept out of the multiples",
+   "drift_alt": "Seanchai",
+   "second": "Seanchai 3.25 (25%)",
+   "rpr_pick": "A Sight To Sea",
+   "rpr_reason": "RPR 130; distance 1/1, going 0/0 (wins/runs); nobody higher had run at both trip and going; passed over: A Sight To Sea (130) not run on the going, Cool Off (109) not run on the going, Saint Cunning (102) not run on the going; weight +3lb vs last run - fine",
+   "anchor": "A Sight To Sea (RPR 123 at trip/going) = WIN PICK",
+   "longshot": "Step Inside Love 29.00 STRONG (ranked 2nd by us)",
+   "watchlist": [],
+   "pace": "Pace unclear - too few runners with readable running styles",
+   "changed": false,
+   "model_pick": "A Sight To Sea"
+  },
+  {
+   "exact_rpr_pick": "Half Track",
+   "exact_rpr": 118,
+   "exact_rpr_run": "RPR 118 at Doncaster 2022-02-23, soft 24.5f (finished 3); carried 11-3 then, 11-7 today (4lb heavier)",
+   "exact_weight_change": 4,
+   "exact_confirmed": false,
+   "time": "13:30",
+   "race": "Racing To School Celebrates 25 Years Handicap Hurdle (Go North Brindisi Breeze Series Qualifier)",
+   "distance": "3m\u00bdf",
+   "field": [
+    {
+     "name": "Le Grand Vert",
+     "chance": 0.1756,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)",
+      "course & distance winner over-bet here: A/E 0.94 (497; ~0.89 / 0.96)"
+     ]
+    },
+    {
+     "name": "Mickthesoldier",
+     "chance": 0.1083,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)",
+      "never run within 1f of this trip: A/E 0.94 (759; ~0.95 / 0.93)"
+     ]
+    },
+    {
+     "name": "Coylton King",
+     "chance": 0.1082,
+     "angles": [
+      "top recent RPR: Ayr jumps A/E 1.08 (656; 2019-21 ~1.13 / 2022-26 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Half Track",
+     "chance": 0.088,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Bollin Matilda",
+     "chance": 0.0822,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Junior Des Mottes",
+     "chance": 0.0645,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Lewa House",
+     "chance": 0.0623,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Jet Noir",
+     "chance": 0.0551,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Secret Secret",
+     "chance": 0.0544,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Cuillin Ridge",
+     "chance": 0.0489,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Guernesey",
+     "chance": 0.0445,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Maura Jeanne",
+     "chance": 0.0408,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)",
+      "course & distance winner over-bet here: A/E 0.94 (497; ~0.89 / 0.96)"
+     ]
+    },
+    {
+     "name": "Raceview Road",
+     "chance": 0.0366,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Strathcatcha",
+     "chance": 0.0198,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Bray Dale",
+     "chance": 0.0109,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    }
+   ],
+   "going": "Soft",
+   "runners": 15,
+   "handicap": true,
+   "class": "5",
+   "win": "Le Grand Vert",
+   "price": "4.33",
+   "chance": 0.1755551520681993,
+   "fair": "5.70",
+   "confidence": 3,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Half Track",
+   "data_pick": "Half Track",
+   "data_chance": 0.1034,
+   "data_conf": 2,
+   "data_price": "8.00",
+   "data_angles": [],
+   "data_cautions": [
+    "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+   ],
+   "evidence_chance": 0.105,
+   "evidence_price": "8.00",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [
+    "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)",
+    "course & distance winner over-bet here: A/E 0.94 (497; ~0.89 / 0.96)"
+   ],
+   "move": "7.50 -> 4.33 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Mickthesoldier 7.50 (11%)",
+   "rpr_pick": "Coylton King",
+   "rpr_reason": "RPR 99; distance 0/3, going 0/7 (wins/runs); up 9lb on last run BUT has finished top-3 1x carrying 162lb+ before - can cope",
+   "anchor": "Half Track (RPR 118 at trip/going) = shortlist (our chance 9%)",
+   "longshot": "Cuillin Ridge 15.00 SPECULATIVE (ranked 4th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Le Grand Vert"
+  },
+  {
+   "exact_rpr_pick": "Netywell",
+   "exact_rpr": 132,
+   "exact_rpr_run": "RPR 132 at Ayr 2024-02-13, soft 16.5f (finished 1); carried 11-11 then, 11-10 today (1lb lighter)",
+   "exact_weight_change": -1,
+   "exact_confirmed": false,
+   "time": "14:00",
+   "race": "Nairns's Oatcakes Handicap Chase (Go North One Man Series Qualifier) (GBB Race)",
+   "distance": "2m\u00bdf",
+   "field": [
+    {
+     "name": "Minella Marathon",
+     "chance": 0.4959,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Platin Moon",
+     "chance": 0.1463,
+     "angles": [],
+     "cautions": [
+      "course & distance winner over-bet here: A/E 0.94 (497; ~0.89 / 0.96)"
+     ]
+    },
+    {
+     "name": "Great Pepper",
+     "chance": 0.134,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Netywell",
+     "chance": 0.0905,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)",
+      "course & distance winner over-bet here: A/E 0.94 (497; ~0.89 / 0.96)"
+     ]
+    },
+    {
+     "name": "Cossack Chach",
+     "chance": 0.0687,
+     "angles": [
+      "top recent RPR: Ayr jumps A/E 1.08 (656; 2019-21 ~1.13 / 2022-26 1.05)"
+     ],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "From The Clouds",
+     "chance": 0.0647,
+     "angles": [
+      "top recent RPR: Ayr jumps A/E 1.08 (656; 2019-21 ~1.13 / 2022-26 1.05)"
+     ],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    }
+   ],
+   "going": "Soft",
+   "runners": 6,
+   "handicap": true,
+   "class": "4",
+   "win": "Minella Marathon",
+   "price": "2.00",
+   "chance": 0.4958998793480706,
+   "fair": "2.02",
+   "confidence": 8,
+   "verdict": "BET",
+   "old_rule_bet": true,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Minella Marathon",
+   "data_pick": "Minella Marathon",
+   "data_chance": 0.4685,
+   "data_conf": 8,
+   "data_price": "2.00",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.459,
+   "evidence_price": "2.00",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "1.91 -> 2.00 (drifted)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Platin Moon 5.50 (15%)",
+   "rpr_pick": "From The Clouds",
+   "rpr_reason": "RPR 126; distance 2/8, going 0/3 (wins/runs); WARNING up 19lb on last run and never placed carrying this much",
+   "anchor": "Netywell (RPR 132 at trip/going) = shortlist (our chance 9%)",
+   "longshot": "no longshot",
+   "watchlist": [],
+   "pace": "Even pace likely - two habitual front-runners",
+   "changed": false,
+   "model_pick": "Minella Marathon"
+  },
+  {
+   "exact_rpr_pick": "Heritier",
+   "exact_rpr": 105,
+   "exact_rpr_run": "RPR 105 at Carlisle 2024-12-01, soft 19.5f (finished 1); carried 11-3 then, 10-8 today (9lb lighter)",
+   "exact_weight_change": -9,
+   "exact_confirmed": false,
+   "time": "14:30",
+   "race": "Festive Dining At Western House Hotel Handicap Hurdle",
+   "distance": "2m3\u00bdf",
+   "field": [
+    {
+     "name": "The Jewellers Pet",
+     "chance": 0.2068,
+     "angles": [],
+     "cautions": [
+      "course & distance winner over-bet here: A/E 0.94 (497; ~0.89 / 0.96)"
+     ]
+    },
+    {
+     "name": "Westin Pimpernel",
+     "chance": 0.1845,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "So Many Roads",
+     "chance": 0.0732,
+     "angles": [],
+     "cautions": [
+      "course & distance winner over-bet here: A/E 0.94 (497; ~0.89 / 0.96)"
+     ]
+    },
+    {
+     "name": "Galahad Threepwood",
+     "chance": 0.0695,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Karma De Cotte",
+     "chance": 0.0685,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Heritier",
+     "chance": 0.0685,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Largy Meadow",
+     "chance": 0.0608,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Big Jon",
+     "chance": 0.056,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)",
+      "never run within 1f of this trip: A/E 0.94 (759; ~0.95 / 0.93)"
+     ]
+    },
+    {
+     "name": "Kinbara Firstdraft",
+     "chance": 0.0406,
+     "angles": [],
+     "cautions": [
+      "course & distance winner over-bet here: A/E 0.94 (497; ~0.89 / 0.96)"
+     ]
+    },
+    {
+     "name": "Lunar Contact",
+     "chance": 0.0397,
+     "angles": [
+      "top recent RPR: Ayr jumps A/E 1.08 (656; 2019-21 ~1.13 / 2022-26 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Velvet Vulcan",
+     "chance": 0.0353,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Norahs Legacy",
+     "chance": 0.035,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "El Jefe",
+     "chance": 0.0264,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Jonquilla",
+     "chance": 0.018,
+     "angles": [
+      "lone front-runner: A/E 1.10 (197; ~1.22 / 1.04)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Blazing Echo",
+     "chance": 0.017,
+     "angles": [],
+     "cautions": [
+      "never run within 1f of this trip: A/E 0.94 (759; ~0.95 / 0.93)"
+     ]
+    }
+   ],
+   "going": "Soft",
+   "runners": 15,
+   "handicap": true,
+   "class": "5",
+   "win": "The Jewellers Pet",
+   "price": "4.33",
+   "chance": 0.20680517239691049,
+   "fair": "4.84",
+   "confidence": 4,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Westin Pimpernel",
+   "data_pick": "Westin Pimpernel",
+   "data_chance": 0.2208,
+   "data_conf": 4,
+   "data_price": "4.33",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.217,
+   "evidence_price": "4.33",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [
+    "course & distance winner over-bet here: A/E 0.94 (497; ~0.89 / 0.96)"
+   ],
+   "move": "6.50 -> 4.33 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Westin Pimpernel 4.33 (18%)",
+   "rpr_pick": "The Jewellers Pet",
+   "rpr_reason": "RPR 103; distance 2/13, going 1/7 (wins/runs); up 11lb on last run BUT has finished top-3 1x carrying 163lb+ before - can cope",
+   "anchor": "Heritier (RPR 113 at trip/going) = shortlist (our chance 7%)",
+   "longshot": "Lunar Contact 23.00 STRONG (ranked 2nd by us)",
+   "watchlist": [],
+   "pace": "Lone front-runner - Jonquilla could get an easy lead",
+   "changed": false,
+   "model_pick": "The Jewellers Pet"
+  },
+  {
+   "exact_rpr_pick": "Kap Boy",
+   "exact_rpr": 124,
+   "exact_rpr_run": "RPR 124 at Perth 2025-10-21, soft 20f (finished 1); carried 11-13 then, 12-0 today (1lb heavier)",
+   "exact_weight_change": 1,
+   "exact_confirmed": false,
+   "time": "15:00",
+   "race": "Hogmanay Ball At Western House Novices' Handicap Chase (GBB Race)",
+   "distance": "2m4\u00bdf",
+   "field": [
+    {
+     "name": "Kap Boy",
+     "chance": 0.2101,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Jehol De Thaix",
+     "chance": 0.1794,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Irish Champ",
+     "chance": 0.1484,
+     "angles": [
+      "top recent RPR: Ayr jumps A/E 1.08 (656; 2019-21 ~1.13 / 2022-26 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "My Kiwi Girl",
+     "chance": 0.1396,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Rock On Jet",
+     "chance": 0.1067,
+     "angles": [
+      "lone front-runner: A/E 1.10 (197; ~1.22 / 1.04)"
+     ],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+     ]
+    },
+    {
+     "name": "Lance Les Des",
+     "chance": 0.0989,
+     "angles": [],
+     "cautions": [
+      "never run within 1f of this trip: A/E 0.94 (759; ~0.95 / 0.93)"
+     ]
+    },
+    {
+     "name": "Buzz Iceclear",
+     "chance": 0.0883,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)",
+      "never run within 1f of this trip: A/E 0.94 (759; ~0.95 / 0.93)"
+     ]
+    },
+    {
+     "name": "Le Coup dEnvoi",
+     "chance": 0.0285,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Soft",
+   "runners": 8,
+   "handicap": true,
+   "class": "4",
+   "win": "Kap Boy",
+   "price": "4.33",
+   "chance": 0.21012761060494634,
+   "fair": "4.76",
+   "confidence": 3,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Lance Les Des",
+   "data_pick": "Lance Les Des",
+   "data_chance": 0.1678,
+   "data_conf": 3,
+   "data_price": "9.00",
+   "data_angles": [],
+   "data_cautions": [
+    "never run within 1f of this trip: A/E 0.94 (759; ~0.95 / 0.93)"
+   ],
+   "evidence_chance": 0.17,
+   "evidence_price": "9.00",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [
+    "age 6+ with no win/2nd in last 3: A/E 0.88 (1,798; ~0.88 / 0.88)"
+   ],
+   "move": "3.25 -> 4.33 (drifted)",
+   "drift_switch": "",
+   "drift_warning": "Kap Boy drifted 3.25 -> 4.33 overnight - still our pick on the evidence, kept out of the multiples",
+   "drift_alt": "Jehol De Thaix",
+   "second": "Jehol De Thaix 5.50 (18%)",
+   "rpr_pick": "Rock On Jet",
+   "rpr_reason": "RPR 121; distance 0/1, going 1/3 (wins/runs); weight -1lb vs last run - fine",
+   "anchor": "Kap Boy (RPR 124 at trip/going) = WIN PICK",
+   "longshot": "Le Coup dEnvoi 21.00 SPECULATIVE (ranked 8th by us)",
+   "watchlist": [],
+   "pace": "Lone front-runner - Rock On Jet could get an easy lead",
+   "changed": false,
+   "model_pick": "Kap Boy"
+  },
+  {
+   "exact_rpr_pick": "",
+   "exact_rpr": null,
+   "exact_rpr_run": "no runner has run on this exact going over this trip",
+   "exact_weight_change": null,
+   "exact_confirmed": false,
+   "time": "15:30",
+   "race": "Ayr Racecourse Gift Vouchers For Christmas Open National Hunt Flat Race (Cat' 1 Elimination) (GBB)",
+   "distance": "2m",
+   "field": [
+    {
+     "name": "Crystal Spectre",
+     "chance": 0.3816,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Cool Companion",
+     "chance": 0.2667,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Timberwacker",
+     "chance": 0.1169,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "York Hall",
+     "chance": 0.0629,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Baz And Stokes",
+     "chance": 0.046,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Sometouch",
+     "chance": 0.045,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Milano Lady",
+     "chance": 0.021,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Sea Loch",
+     "chance": 0.018,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Charlie Chook",
+     "chance": 0.015,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Double Barrel",
+     "chance": 0.015,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Mark",
+     "chance": 0.012,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Soft",
+   "runners": 11,
+   "handicap": false,
+   "class": "5",
+   "win": "Crystal Spectre",
+   "price": "2.50",
+   "chance": 0.3816183816183816,
+   "fair": "2.63",
+   "confidence": 7,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Crystal Spectre",
+   "data_pick": "Crystal Spectre",
+   "data_chance": 0.4905,
+   "data_conf": 8,
+   "data_price": "2.50",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.49,
+   "evidence_price": "2.50",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Cool Companion 3.25 (27%)",
+   "rpr_pick": "Milano Lady",
+   "rpr_reason": "RPR 98; distance 0/2, going 0/0 (wins/runs); nobody higher had run at both trip and going; passed over: Crystal Spectre (104) not run at the trip, Milano Lady (98) not run on the going; up 7lb on last run BUT has finished top-3 1x carrying 147lb+ before - can cope",
+   "anchor": "no runner has an RPR at this trip on this going",
+   "longshot": "Sometouch 15.00 SPECULATIVE (ranked 4th by us)",
+   "watchlist": [],
+   "pace": "Pace unclear - too few runners with readable running styles",
+   "changed": false,
+   "model_pick": "Crystal Spectre"
+  }
+ ]
+}

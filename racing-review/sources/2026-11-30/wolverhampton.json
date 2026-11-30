@@ -1,0 +1,1090 @@
+{
+ "published_utc": "2026-11-30T07:33:30Z",
+ "course": "wolverhampton",
+ "picks": [
+  {
+   "exact_rpr_pick": "Cavan Lady",
+   "exact_rpr": 66,
+   "exact_rpr_run": "RPR 66 at Wolverhampton (AW) 2026-11-02, standard 5f (finished 3); carried 9-9 then, 9-9 today (same weight)",
+   "exact_weight_change": 0,
+   "exact_confirmed": true,
+   "time": "16:30",
+   "race": "All-Weather Championship Is Back Nursery Handicap",
+   "distance": "5f",
+   "field": [
+    {
+     "name": "Cavan Lady",
+     "chance": 0.3065,
+     "angles": [
+      "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Cosmocrat",
+     "chance": 0.1612,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Calef",
+     "chance": 0.1473,
+     "angles": [
+      "improver (last RPR a new best): A/E 1.06 (3,851; 1.06 / 1.06)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "CEst Lui",
+     "chance": 0.1368,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Time And Effort",
+     "chance": 0.0811,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Red Tail",
+     "chance": 0.0576,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Glamorous Wild",
+     "chance": 0.0283,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Black Cuillin",
+     "chance": 0.0234,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Rickys Rocket",
+     "chance": 0.0225,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Crystal Kraken",
+     "chance": 0.0215,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Justice Time",
+     "chance": 0.0137,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard",
+   "runners": 11,
+   "handicap": true,
+   "class": "6",
+   "win": "Cavan Lady",
+   "price": "2.75",
+   "chance": 0.3065379655320645,
+   "fair": "3.27",
+   "confidence": 6,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Cavan Lady",
+   "data_pick": "Cavan Lady",
+   "data_chance": 0.2945,
+   "data_conf": 5,
+   "data_price": "2.75",
+   "data_angles": [
+    "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.284,
+   "evidence_price": "2.75",
+   "short_fav_caution": false,
+   "win_angles": [
+    "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+   ],
+   "win_caution": [],
+   "move": "3.75 -> 2.75 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Cosmocrat 5.00 (16%)",
+   "rpr_pick": "Cavan Lady",
+   "rpr_reason": "RPR 71; distance 1/5, going 0/2 (wins/runs); weight +0lb vs last run - fine",
+   "anchor": "Cavan Lady (RPR 66 at trip/going) = WIN PICK",
+   "longshot": "Crystal Kraken 26.00 SPECULATIVE (ranked 7th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Cavan Lady"
+  },
+  {
+   "exact_rpr_pick": "Alafdhal",
+   "exact_rpr": 84,
+   "exact_rpr_run": "RPR 84 at Lingfield (AW) 2023-03-07, standard 5f (finished 3); carried 9-6 then, 9-1 today (5lb lighter)",
+   "exact_weight_change": -5,
+   "exact_confirmed": false,
+   "time": "17:00",
+   "race": "Midnite A Next Generation Betting App Handicap",
+   "distance": "5f",
+   "field": [
+    {
+     "name": "Outer Edge",
+     "chance": 0.1804,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Kiss Dont Tell",
+     "chance": 0.1689,
+     "angles": [
+      "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Gustav Graves",
+     "chance": 0.1458,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "Alafdhal",
+     "chance": 0.0856,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "Kipp Kelly",
+     "chance": 0.0852,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Black Cab",
+     "chance": 0.0832,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Basholo",
+     "chance": 0.0778,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "Just Dreaming",
+     "chance": 0.0591,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Crypto Quest",
+     "chance": 0.0525,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "Powernap",
+     "chance": 0.0381,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Neptune Legend",
+     "chance": 0.0233,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    }
+   ],
+   "going": "Standard",
+   "runners": 11,
+   "handicap": true,
+   "class": "6",
+   "win": "Outer Edge",
+   "price": "4.50",
+   "chance": 0.18042218791973216,
+   "fair": "5.55",
+   "confidence": 3,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Black Cab",
+   "data_pick": "Black Cab",
+   "data_chance": 0.1454,
+   "data_conf": 2,
+   "data_price": "10.00",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.145,
+   "evidence_price": "10.00",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "4.00 -> 4.50 (drifted)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Kiss Dont Tell 5.50 (17%)",
+   "rpr_pick": "Outer Edge",
+   "rpr_reason": "RPR 67; distance 1/9, going 1/8 (wins/runs); weight +1lb vs last run - fine",
+   "anchor": "Alafdhal (RPR 85 at trip/going) = shortlist (our chance 9%)",
+   "longshot": "Just Dreaming 15.00 SPECULATIVE (ranked 4th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Outer Edge"
+  },
+  {
+   "exact_rpr_pick": "Terry O",
+   "exact_rpr": 66,
+   "exact_rpr_run": "RPR 66 at Chelmsford (AW) 2026-11-02, standard 6f (finished 2); carried 9-7 then, 9-4 today (3lb lighter)",
+   "exact_weight_change": -3,
+   "exact_confirmed": true,
+   "time": "17:30",
+   "race": "Midnite: Built For 2026 Not 2006 EBF Restricted Novice Stakes (Bands C/D) (GBB) (Div I)",
+   "distance": "6f",
+   "field": [
+    {
+     "name": "Terry O",
+     "chance": 0.4569,
+     "angles": [
+      "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Maktoo",
+     "chance": 0.1765,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Issys Gift",
+     "chance": 0.1424,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Seasail",
+     "chance": 0.1404,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Amorance",
+     "chance": 0.0468,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Lady Skipworth",
+     "chance": 0.0146,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Mischievous Angel",
+     "chance": 0.0117,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Heavenly",
+     "chance": 0.0068,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Queen Bee For You",
+     "chance": 0.0039,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard",
+   "runners": 9,
+   "handicap": false,
+   "class": "5",
+   "win": "Terry O",
+   "price": "2.00",
+   "chance": 0.45686090958733133,
+   "fair": "2.19",
+   "confidence": 8,
+   "verdict": "BET",
+   "old_rule_bet": true,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Terry O",
+   "data_pick": "Terry O",
+   "data_chance": 0.4131,
+   "data_conf": 7,
+   "data_price": "2.00",
+   "data_angles": [
+    "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.399,
+   "evidence_price": "2.00",
+   "short_fav_caution": false,
+   "win_angles": [
+    "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+   ],
+   "win_caution": [],
+   "move": "1.91 -> 2.00 (drifted)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Maktoo 3.25 (18%)",
+   "rpr_pick": "Terry O",
+   "rpr_reason": "RPR 76; distance 0/3, going 0/1 (wins/runs); weight -3lb vs last run - fine",
+   "anchor": "Terry O (RPR 66 at trip/going) = WIN PICK",
+   "longshot": "Mischievous Angel 51.00 STRONG (ranked 3rd by us)",
+   "watchlist": [],
+   "pace": "Pace unclear - too few runners with readable running styles",
+   "changed": false,
+   "model_pick": "Terry O"
+  },
+  {
+   "exact_rpr_pick": "The Rusty Roleex",
+   "exact_rpr": 43,
+   "exact_rpr_run": "RPR 43 at Wolverhampton (AW) 2026-10-13, standard 6f (finished 7); carried 9-4 then, 9-4 today (same weight)",
+   "exact_weight_change": 0,
+   "exact_confirmed": false,
+   "time": "18:00",
+   "race": "Midnite: Built For 2026 Not 2006 EBF Restricted Novice Stakes (Bands C/D) (GBB) (Div II)",
+   "distance": "6f",
+   "field": [
+    {
+     "name": "Platinum Force",
+     "chance": 0.5216,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Donna Rumma",
+     "chance": 0.3944,
+     "angles": [
+      "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+     ],
+     "cautions": [
+      "back from 210 days at under 2/1 (NOTE: no trap in data)"
+     ]
+    },
+    {
+     "name": "Miss Roxie Hart",
+     "chance": 0.0488,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "The Rusty Roleex",
+     "chance": 0.0088,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Sassaturra",
+     "chance": 0.0068,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Dont Tempt Harry",
+     "chance": 0.0059,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Banter Inn Court",
+     "chance": 0.0059,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Massa Go Go",
+     "chance": 0.0039,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Milkin It",
+     "chance": 0.0039,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard",
+   "runners": 9,
+   "handicap": false,
+   "class": "5",
+   "win": "Platinum Force",
+   "price": "1.40",
+   "chance": 0.5215556814408219,
+   "fair": "1.92",
+   "confidence": 9,
+   "verdict": "BET",
+   "old_rule_bet": true,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Platinum Force",
+   "data_pick": "Platinum Force",
+   "data_chance": 0.3455,
+   "data_conf": 6,
+   "data_price": "1.40",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.351,
+   "evidence_price": "1.40",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "1.67 -> 1.40 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Donna Rumma 2.38 (39%)",
+   "rpr_pick": "Sassaturra",
+   "rpr_reason": "RPR 61; distance 0/1, going 0/2 (wins/runs); passed over: Donna Rumma (78) not run at the trip, Platinum Force (72) not run on the going; weight -3lb vs last run - fine",
+   "anchor": "Platinum Force (RPR 65 at trip/going) = WIN PICK",
+   "longshot": "Banter Inn Court 101.00 STRONG (ranked 3rd by us)",
+   "watchlist": [],
+   "pace": "Pace unclear - too few runners with readable running styles",
+   "changed": false,
+   "model_pick": "Platinum Force"
+  },
+  {
+   "exact_rpr_pick": "Addarella",
+   "exact_rpr": 77,
+   "exact_rpr_run": "RPR 77 at Wolverhampton (AW) 2026-03-07, standard 6f (finished 2); carried 8-5 then, 9-4 today (13lb heavier)",
+   "exact_weight_change": 13,
+   "exact_confirmed": false,
+   "time": "18:30",
+   "race": "AWC Finals Day At Newcastle 26th March Fillies' Handicap",
+   "distance": "6f",
+   "field": [
+    {
+     "name": "Izzy Fast",
+     "chance": 0.2667,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Dream Vega",
+     "chance": 0.1324,
+     "angles": [
+      "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Slot",
+     "chance": 0.1289,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Overbudget",
+     "chance": 0.117,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Bami",
+     "chance": 0.1071,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Fair Y Isle",
+     "chance": 0.0744,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Bear Rock",
+     "chance": 0.0535,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Woolisle",
+     "chance": 0.0526,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Addarella",
+     "chance": 0.0397,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Moonlight Mirage",
+     "chance": 0.0278,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard",
+   "runners": 10,
+   "handicap": true,
+   "class": "5",
+   "win": "Izzy Fast",
+   "price": "3.25",
+   "chance": 0.2667169033076862,
+   "fair": "3.75",
+   "confidence": 5,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Dream Vega",
+   "data_pick": "Dream Vega",
+   "data_chance": 0.1846,
+   "data_conf": 3,
+   "data_price": "6.50",
+   "data_angles": [
+    "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.176,
+   "evidence_price": "6.50",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "6.50 -> 3.25 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Dream Vega 6.50 (13%)",
+   "rpr_pick": "Izzy Fast",
+   "rpr_reason": "RPR 86; distance 2/5, going 0/1 (wins/runs); up 5lb on last run BUT has finished top-3 3x carrying 131lb+ before - can cope",
+   "anchor": "Bear Rock (RPR 77 at trip/going) = shortlist (our chance 5%)",
+   "longshot": "Moonlight Mirage 21.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Lone front-runner - Overbudget could get an easy lead",
+   "changed": false,
+   "model_pick": "Izzy Fast"
+  },
+  {
+   "exact_rpr_pick": "Gemmari",
+   "exact_rpr": 68,
+   "exact_rpr_run": "RPR 68 at Chelmsford (AW) 2025-11-27, standard 16f (finished 5); carried 9-9 then, 9-3 today (6lb lighter)",
+   "exact_weight_change": -6,
+   "exact_confirmed": false,
+   "time": "19:00",
+   "race": "Make The Move To Midnite Handicap (GBBPlus Race)",
+   "distance": "2m\u00bdf",
+   "field": [
+    {
+     "name": "Hello Friend",
+     "chance": 0.3594,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Without Compromise",
+     "chance": 0.2273,
+     "angles": [
+      "won last time: A/E 1.06 (3,553; 1.08 / 1.05)",
+      "improver (last RPR a new best): A/E 1.06 (3,851; 1.06 / 1.06)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Affettuoso",
+     "chance": 0.1719,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Gemmari",
+     "chance": 0.1375,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Highwind",
+     "chance": 0.0581,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "Beauld As Brass",
+     "chance": 0.0458,
+     "angles": [
+      "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+     ],
+     "cautions": []
+    }
+   ],
+   "going": "Standard",
+   "runners": 6,
+   "handicap": true,
+   "class": "4",
+   "win": "Hello Friend",
+   "price": "2.38",
+   "chance": 0.3594323090756461,
+   "fair": "2.79",
+   "confidence": 7,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Hello Friend",
+   "data_pick": "Hello Friend",
+   "data_chance": 0.3555,
+   "data_conf": 7,
+   "data_price": "2.38",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.361,
+   "evidence_price": "2.38",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "3.75 -> 2.38 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Without Compromise 3.75 (23%)",
+   "rpr_pick": "Hello Friend",
+   "rpr_reason": "RPR 87; distance 0/1, going 0/2 (wins/runs); passed over: Without Compromise (88) not run at the trip; weight +3lb vs last run - fine",
+   "anchor": "Gemmari (RPR 76 at trip/going) = shortlist (our chance 14%)",
+   "longshot": "Beauld As Brass 15.00 SPECULATIVE (ranked 6th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Hello Friend"
+  },
+  {
+   "exact_rpr_pick": "King David",
+   "exact_rpr": 77,
+   "exact_rpr_run": "RPR 77 at Wolverhampton (AW) 2024-11-15, standard 8.5f (finished 3); carried 9-10 then, 9-5 today (5lb lighter)",
+   "exact_weight_change": -5,
+   "exact_confirmed": false,
+   "time": "19:30",
+   "race": "AWC Season 14 Has Begun Handicap",
+   "distance": "1m\u00bdf",
+   "field": [
+    {
+     "name": "Teggy Lasso",
+     "chance": 0.1942,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Borderline Madness",
+     "chance": 0.1446,
+     "angles": [
+      "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Beaming Light",
+     "chance": 0.1063,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "Mythical Isle",
+     "chance": 0.1006,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "King David",
+     "chance": 0.0797,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Merapi",
+     "chance": 0.0757,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Cloch Nua",
+     "chance": 0.0628,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "Mooretown Lad",
+     "chance": 0.0598,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Cy Twombly",
+     "chance": 0.0538,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Mbappe",
+     "chance": 0.0528,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Big Alex Walmsley",
+     "chance": 0.0259,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Knightmare",
+     "chance": 0.0239,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Rogue Officer",
+     "chance": 0.0199,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard",
+   "runners": 13,
+   "handicap": true,
+   "class": "6",
+   "win": "Teggy Lasso",
+   "price": "4.00",
+   "chance": 0.1942289112224469,
+   "fair": "5.15",
+   "confidence": 3,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Borderline Madness",
+   "data_pick": "Borderline Madness",
+   "data_chance": 0.2209,
+   "data_conf": 4,
+   "data_price": "5.00",
+   "data_angles": [
+    "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.21,
+   "evidence_price": "5.00",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "5.00 -> 4.00 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Borderline Madness 5.00 (14%)",
+   "rpr_pick": "Cy Twombly",
+   "rpr_reason": "RPR 69; distance 0/6, going 0/14 (wins/runs); weight -1lb vs last run - fine",
+   "anchor": "King David (RPR 77 at trip/going) = shortlist (our chance 8%)",
+   "longshot": "Big Alex Walmsley 26.00 SPECULATIVE (ranked 11th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Teggy Lasso"
+  },
+  {
+   "exact_rpr_pick": "Clarissa Eclipse",
+   "exact_rpr": 58,
+   "exact_rpr_run": "RPR 58 at Wolverhampton (AW) 2026-11-02, standard 9.5f (finished 4); carried 9-2 then, 9-2 today (same weight)",
+   "exact_weight_change": 0,
+   "exact_confirmed": false,
+   "time": "20:00",
+   "race": "Midnite Built Different Handicap",
+   "distance": "1m1\u00bdf",
+   "field": [
+    {
+     "name": "Clarissa Eclipse",
+     "chance": 0.219,
+     "angles": [
+      "improver (last RPR a new best): A/E 1.06 (3,851; 1.06 / 1.06)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Ragaire",
+     "chance": 0.215,
+     "angles": [
+      "improver (last RPR a new best): A/E 1.06 (3,851; 1.06 / 1.06)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Gallant Pioneer",
+     "chance": 0.164,
+     "angles": [
+      "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)",
+      "improver (last RPR a new best): A/E 1.06 (3,851; 1.06 / 1.06)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Musashi",
+     "chance": 0.0937,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Fenay Bridge",
+     "chance": 0.0774,
+     "angles": [
+      "improver (last RPR a new best): A/E 1.06 (3,851; 1.06 / 1.06)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Parole Officer",
+     "chance": 0.0618,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Ten Sixty Six",
+     "chance": 0.0415,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Carwyn",
+     "chance": 0.0367,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Katalyst",
+     "chance": 0.0309,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Coilltedudeisback",
+     "chance": 0.0309,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Marveling",
+     "chance": 0.0222,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Miss Gold",
+     "chance": 0.0068,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard",
+   "runners": 12,
+   "handicap": true,
+   "class": "6",
+   "win": "Clarissa Eclipse",
+   "price": "3.75",
+   "chance": 0.21902571426804912,
+   "fair": "4.57",
+   "confidence": 4,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Clarissa Eclipse",
+   "data_pick": "Clarissa Eclipse",
+   "data_chance": 0.2389,
+   "data_conf": 4,
+   "data_price": "3.75",
+   "data_angles": [
+    "improver (last RPR a new best): A/E 1.06 (3,851; 1.06 / 1.06)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.237,
+   "evidence_price": "3.75",
+   "short_fav_caution": false,
+   "win_angles": [
+    "improver (last RPR a new best): A/E 1.06 (3,851; 1.06 / 1.06)"
+   ],
+   "win_caution": [],
+   "move": "4.50 -> 3.75 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Ragaire 4.00 (22%)",
+   "rpr_pick": "Clarissa Eclipse",
+   "rpr_reason": "RPR 71; distance 0/1, going 0/1 (wins/runs); weight +0lb vs last run - fine",
+   "anchor": "Musashi (RPR 62 at trip/going) = shortlist (our chance 9%)",
+   "longshot": "Carwyn 19.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Lone front-runner - Carwyn could get an easy lead",
+   "changed": false,
+   "model_pick": "Clarissa Eclipse"
+  },
+  {
+   "exact_rpr_pick": "City Escape",
+   "exact_rpr": 69,
+   "exact_rpr_run": "RPR 69 at Wolverhampton (AW) 2023-10-09, standard 9.5f (finished 3); carried 10-6 then, 9-4 today (16lb lighter)",
+   "exact_weight_change": -16,
+   "exact_confirmed": false,
+   "time": "20:30",
+   "race": "Midnite Aint Your Grandads Bookie Handicap",
+   "distance": "1m1\u00bdf",
+   "field": [
+    {
+     "name": "Montpellier Green",
+     "chance": 0.2782,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Squiffy",
+     "chance": 0.1296,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Arlecchinos Rex",
+     "chance": 0.1227,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Moon Over The Sea",
+     "chance": 0.1152,
+     "angles": [
+      "top recent RPR: Wolverhampton A/E 1.09 (5,255; 1.07 / 1.10)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Shielas Well",
+     "chance": 0.0668,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Gert Lush",
+     "chance": 0.0598,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Louie The Legend",
+     "chance": 0.0539,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Celebrating Ethel",
+     "chance": 0.0389,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Six Blue",
+     "chance": 0.0339,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "Man Is King",
+     "chance": 0.029,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "City Escape",
+     "chance": 0.0271,
+     "angles": [],
+     "cautions": [
+      "age 6+ with no win/2nd in last 3: A/E 0.95 (5,316; 0.97 / 0.94)"
+     ]
+    },
+    {
+     "name": "Private Officer",
+     "chance": 0.0269,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Fozzy Osbourne",
+     "chance": 0.018,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Standard",
+   "runners": 13,
+   "handicap": true,
+   "class": "6",
+   "win": "Montpellier Green",
+   "price": "2.75",
+   "chance": 0.2782348541510845,
+   "fair": "3.60",
+   "confidence": 5,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Squiffy",
+   "data_pick": "Squiffy",
+   "data_chance": 0.1477,
+   "data_conf": 2,
+   "data_price": "5.50",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.148,
+   "evidence_price": "5.50",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "5.00 -> 2.75 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Squiffy 5.50 (13%)",
+   "rpr_pick": "Moon Over The Sea",
+   "rpr_reason": "RPR 68; distance 1/7, going 6/38 (wins/runs); up 6lb on last run BUT has finished top-3 10x carrying 132lb+ before - can cope",
+   "anchor": "City Escape (RPR 69 at trip/going) = shortlist (our chance 3%)",
+   "longshot": "Celebrating Ethel 17.00 SPECULATIVE (ranked 6th by us)",
+   "watchlist": [],
+   "pace": "Lone front-runner - Man Is King could get an easy lead",
+   "changed": false,
+   "model_pick": "Montpellier Green"
+  }
+ ]
+}

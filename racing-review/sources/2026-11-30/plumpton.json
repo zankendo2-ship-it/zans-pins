@@ -1,0 +1,695 @@
+{
+ "published_utc": "2026-11-30T07:33:22Z",
+ "course": "plumpton",
+ "picks": [
+  {
+   "exact_rpr_pick": "Alright Dai",
+   "exact_rpr": 109,
+   "exact_rpr_run": "RPR 109 at Fontwell 2026-03-27, good to soft 19.5f (finished 3); carried 10-5 then, 11-11 today (20lb heavier)",
+   "exact_weight_change": 20,
+   "exact_confirmed": false,
+   "time": "12:45",
+   "race": "Southern Cranes & Access Conditional Jockeys' Handicap Chase",
+   "distance": "2m4f",
+   "field": [
+    {
+     "name": "Onewayortother",
+     "chance": 0.3506,
+     "angles": [
+      "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Purple Owl",
+     "chance": 0.1575,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Thankyouandplease",
+     "chance": 0.1411,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Sea Thrift",
+     "chance": 0.1055,
+     "angles": [
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Painted Wolf",
+     "chance": 0.0957,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Birdman Bob",
+     "chance": 0.0818,
+     "angles": [
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Alright Dai",
+     "chance": 0.0678,
+     "angles": [
+      "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)"
+     ],
+     "cautions": []
+    }
+   ],
+   "going": "Good To Soft",
+   "runners": 7,
+   "handicap": true,
+   "class": "5",
+   "win": "Onewayortother",
+   "price": "2.75",
+   "chance": 0.35064935064935066,
+   "fair": "2.86",
+   "confidence": 6,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": true,
+   "evidence_pick": "Onewayortother",
+   "data_pick": "Onewayortother",
+   "data_chance": 0.2094,
+   "data_conf": 3,
+   "data_price": "2.75",
+   "data_angles": [
+    "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.2,
+   "evidence_price": "2.75",
+   "short_fav_caution": false,
+   "win_angles": [
+    "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)"
+   ],
+   "win_caution": [],
+   "move": "2.88 -> 2.75 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Purple Owl 5.50 (16%)",
+   "rpr_pick": "Onewayortother",
+   "rpr_reason": "RPR 114; distance 1/4, going 0/5 (wins/runs); weight +3lb vs last run - fine",
+   "anchor": "Alright Dai (RPR 111 at trip/going) = shortlist (our chance 7%)",
+   "longshot": "no longshot",
+   "watchlist": [],
+   "pace": "Lone front-runner - Sea Thrift could get an easy lead",
+   "changed": false,
+   "model_pick": "Onewayortother"
+  },
+  {
+   "exact_rpr_pick": "The Lightmaker",
+   "exact_rpr": 105,
+   "exact_rpr_run": "RPR 105 at Chepstow 2025-12-06, good to soft 16f (finished 2); carried 11-2 then, 11-0 today (2lb lighter)",
+   "exact_weight_change": -2,
+   "exact_confirmed": true,
+   "time": "13:15",
+   "race": "Theo's Charm Memorial Novices' Hurdle (GBB Race)",
+   "distance": "2m",
+   "field": [
+    {
+     "name": "LAurige",
+     "chance": 0.3794,
+     "angles": [],
+     "cautions": [
+      "back from 260 days at under 2/1 (NOTE: no trap in data)"
+     ]
+    },
+    {
+     "name": "The Lightmaker",
+     "chance": 0.3242,
+     "angles": [
+      "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "So Alex",
+     "chance": 0.1066,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Raulin",
+     "chance": 0.0724,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "The Green Mile",
+     "chance": 0.0499,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Masked Mistress",
+     "chance": 0.0264,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Look Back Smiling",
+     "chance": 0.0186,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Orchard",
+     "chance": 0.0158,
+     "angles": [],
+     "cautions": [
+      "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+     ]
+    },
+    {
+     "name": "Monrocco Moonlight",
+     "chance": 0.0068,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Good To Soft",
+   "runners": 9,
+   "handicap": false,
+   "class": "4",
+   "win": "LAurige",
+   "price": "2.50",
+   "chance": 0.37938418515512706,
+   "fair": "2.64",
+   "confidence": 7,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "The Lightmaker",
+   "data_pick": "The Lightmaker",
+   "data_chance": 0.2949,
+   "data_conf": 5,
+   "data_price": "2.88",
+   "data_angles": [
+    "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.278,
+   "evidence_price": "2.88",
+   "short_fav_caution": true,
+   "win_angles": [],
+   "win_caution": [
+    "back from 260 days at under 2/1 (NOTE: no trap in data)"
+   ],
+   "move": "4.33 -> 2.50 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "The Lightmaker 2.88 (32%)",
+   "rpr_pick": "The Lightmaker",
+   "rpr_reason": "RPR 119; distance 0/3, going 0/3 (wins/runs); weight -4lb vs last run - fine",
+   "anchor": "The Lightmaker (RPR 105 at trip/going) = RPR PICK",
+   "longshot": "Monrocco Moonlight 81.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "LAurige"
+  },
+  {
+   "exact_rpr_pick": "Indulto Rouge",
+   "exact_rpr": 77,
+   "exact_rpr_run": "RPR 77 at Newbury 2026-11-28, good to soft 20.5f (finished 4); carried 11-0 then, 11-4 today (4lb heavier)",
+   "exact_weight_change": 4,
+   "exact_confirmed": false,
+   "time": "13:45",
+   "race": "Extech Cloud Managed IT & T Maiden Hurdle (GBB Race)",
+   "distance": "2m4\u00bdf",
+   "field": [
+    {
+     "name": "Baillys Comet",
+     "chance": 0.1916,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Le Cold Grey",
+     "chance": 0.1818,
+     "angles": [
+      "usual front-runner: Plumpton A/E 1.11 (534; since 2022 1.05)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Mint Approved",
+     "chance": 0.1795,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Scotto",
+     "chance": 0.1471,
+     "angles": [
+      "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)",
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": [
+      "never run on soft/heavy (jumps): wins 6.5%, A/E 0.86 (812 runners, 2023-26)"
+     ]
+    },
+    {
+     "name": "A Real Banter",
+     "chance": 0.1382,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Ben Cruachan",
+     "chance": 0.0699,
+     "angles": [],
+     "cautions": [
+      "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+     ]
+    },
+    {
+     "name": "Geissler",
+     "chance": 0.0424,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Squib",
+     "chance": 0.0259,
+     "angles": [],
+     "cautions": [
+      "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+     ]
+    },
+    {
+     "name": "Indulto Rouge",
+     "chance": 0.0131,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Tommy Tipa",
+     "chance": 0.0067,
+     "angles": [],
+     "cautions": [
+      "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+     ]
+    },
+    {
+     "name": "Horethorne",
+     "chance": 0.0038,
+     "angles": [],
+     "cautions": [
+      "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+     ]
+    }
+   ],
+   "going": "Good To Soft",
+   "runners": 11,
+   "handicap": false,
+   "class": "4",
+   "win": "Baillys Comet",
+   "price": "3.75",
+   "chance": 0.19161031145203278,
+   "fair": "5.22",
+   "confidence": 3,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Scotto",
+   "data_pick": "Scotto",
+   "data_chance": 0.2954,
+   "data_conf": 5,
+   "data_price": "5.50",
+   "data_angles": [
+    "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)",
+    "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+   ],
+   "data_cautions": [
+    "never run on soft/heavy (jumps): wins 6.5%, A/E 0.86 (812 runners, 2023-26)"
+   ],
+   "evidence_chance": 0.306,
+   "evidence_price": "5.50",
+   "short_fav_caution": false,
+   "win_angles": [],
+   "win_caution": [],
+   "move": "3.50 -> 3.75 (drifted)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Le Cold Grey 4.00 (18%)",
+   "rpr_pick": "Baillys Comet",
+   "rpr_reason": "RPR 117; distance 0/1, going 0/1 (wins/runs); passed over: Scotto (123) not run on the going; weight -2lb vs last run - fine",
+   "anchor": "Indulto Rouge (RPR 77 at trip/going) = shortlist (our chance 1%)",
+   "longshot": "Geissler 15.00 SPECULATIVE (ranked 6th by us)",
+   "watchlist": [],
+   "pace": "Even pace likely - two habitual front-runners",
+   "changed": false,
+   "model_pick": "Baillys Comet"
+  },
+  {
+   "exact_rpr_pick": "Goodwin",
+   "exact_rpr": 105,
+   "exact_rpr_run": "RPR 105 at Plumpton 2023-11-06, good to soft 20.5f (finished 2); carried 11-0 then, 11-9 today (9lb heavier)",
+   "exact_weight_change": 9,
+   "exact_confirmed": false,
+   "time": "14:20",
+   "race": "Tysers Handicap Hurdle",
+   "distance": "2m4\u00bdf",
+   "field": [
+    {
+     "name": "Zarakerjack",
+     "chance": 0.196,
+     "angles": [
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": [
+      "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+     ]
+    },
+    {
+     "name": "Moon Over America",
+     "chance": 0.192,
+     "angles": [
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Mr Jukebox",
+     "chance": 0.1685,
+     "angles": [
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Caspari",
+     "chance": 0.1154,
+     "angles": [
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Ajs Diamond",
+     "chance": 0.098,
+     "angles": [
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": [
+      "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+     ]
+    },
+    {
+     "name": "Talakan",
+     "chance": 0.0892,
+     "angles": [
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": [
+      "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+     ]
+    },
+    {
+     "name": "Moab",
+     "chance": 0.0831,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Goodwin",
+     "chance": 0.033,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Tankardstown Diva",
+     "chance": 0.0249,
+     "angles": [
+      "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)"
+     ],
+     "cautions": []
+    }
+   ],
+   "going": "Good To Soft",
+   "runners": 9,
+   "handicap": true,
+   "class": "3",
+   "win": "Zarakerjack",
+   "price": "4.50",
+   "chance": 0.19595060640795262,
+   "fair": "5.11",
+   "confidence": 3,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Caspari",
+   "data_pick": "Caspari",
+   "data_chance": 0.1938,
+   "data_conf": 3,
+   "data_price": "7.00",
+   "data_angles": [
+    "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.191,
+   "evidence_price": "7.00",
+   "short_fav_caution": false,
+   "win_angles": [
+    "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+   ],
+   "win_caution": [
+    "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+   ],
+   "move": "5.00 -> 4.50 (shortened)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Moon Over America 4.00 (19%)",
+   "rpr_pick": "Goodwin",
+   "rpr_reason": "RPR 127; distance 2/8, going 2/10 (wins/runs); passed over: Zarakerjack (129) not run at the trip; up 7lb on last run BUT has finished top-3 5x carrying 161lb+ before - can cope",
+   "anchor": "Goodwin (RPR 125 at trip/going) = RPR PICK",
+   "longshot": "Goodwin 19.00 SPECULATIVE (ranked 5th by us)",
+   "watchlist": [],
+   "pace": "Lone front-runner - Goodwin could get an easy lead",
+   "changed": false,
+   "model_pick": "Zarakerjack"
+  },
+  {
+   "exact_rpr_pick": "Away For The Night",
+   "exact_rpr": 105,
+   "exact_rpr_run": "RPR 105 at Worcester 2026-10-12, good to soft 16.5f (finished 1); carried 11-11 then, 11-8 today (3lb lighter)",
+   "exact_weight_change": -3,
+   "exact_confirmed": false,
+   "time": "14:50",
+   "race": "Southern Cranes Platforms Handicap Chase (GBB Race)",
+   "distance": "2m1f",
+   "field": [
+    {
+     "name": "Walk In The West",
+     "chance": 0.3266,
+     "angles": [
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Superstylin",
+     "chance": 0.1926,
+     "angles": [
+      "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)",
+      "won on today's exact going, only 1-2 in the field have: Plumpton A/E 1.09 (433; since 2022 1.11)",
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Away For The Night",
+     "chance": 0.152,
+     "angles": [
+      "won on today's exact going, only 1-2 in the field have: Plumpton A/E 1.09 (433; since 2022 1.11)",
+      "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+     ],
+     "cautions": []
+    },
+    {
+     "name": "Reteti",
+     "chance": 0.135,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Sanitiser",
+     "chance": 0.08,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Martins Denuo",
+     "chance": 0.0656,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Our Amigo",
+     "chance": 0.0482,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Good To Soft",
+   "runners": 7,
+   "handicap": true,
+   "class": "4",
+   "win": "Walk In The West",
+   "price": "3.50",
+   "chance": 0.3265800367278714,
+   "fair": "3.07",
+   "confidence": 5,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": false,
+   "evidence_agrees": false,
+   "evidence_pick": "Superstylin",
+   "data_pick": "Superstylin",
+   "data_chance": 0.3181,
+   "data_conf": 5,
+   "data_price": "4.00",
+   "data_angles": [
+    "top recent RPR: Plumpton A/E 1.25, +7% (786; since 2022 1.19)",
+    "won on today's exact going, only 1-2 in the field have: Plumpton A/E 1.09 (433; since 2022 1.11)",
+    "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+   ],
+   "data_cautions": [],
+   "evidence_chance": 0.295,
+   "evidence_price": "4.00",
+   "short_fav_caution": false,
+   "win_angles": [
+    "last RPR above its previous best: Plumpton A/E 1.14 (677; since 2022 1.02)"
+   ],
+   "win_caution": [],
+   "move": "3.25 -> 3.50 (drifted)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Superstylin 4.00 (19%)",
+   "rpr_pick": "Sanitiser",
+   "rpr_reason": "RPR 118; distance 3/15, going 0/4 (wins/runs); weight -1lb vs last run - fine",
+   "anchor": "Sanitiser (RPR 109 at trip/going) = RPR PICK",
+   "longshot": "no longshot",
+   "watchlist": [],
+   "pace": "Slow early pace likely - no habitual front-runner; those racing prominently can dictate",
+   "changed": false,
+   "model_pick": "Walk In The West"
+  },
+  {
+   "exact_rpr_pick": "",
+   "exact_rpr": null,
+   "exact_rpr_run": "no runner has run on this exact going over this trip",
+   "exact_weight_change": null,
+   "exact_confirmed": false,
+   "time": "15:20",
+   "race": "Extech Cloud Managed IT & T Open National Hunt Flat Race (Category 2 Elimination) (GBB Race)",
+   "distance": "2m2f",
+   "field": [
+    {
+     "name": "Bielle Biarrey",
+     "chance": 0.4214,
+     "angles": [],
+     "cautions": [
+      "back from 219 days at under 2/1 (NOTE: no trap in data)"
+     ]
+    },
+    {
+     "name": "Sea Glorya",
+     "chance": 0.2012,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Hollywood Nights",
+     "chance": 0.1247,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Masked Diamond",
+     "chance": 0.0955,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Motivaspeed Essef",
+     "chance": 0.0908,
+     "angles": [],
+     "cautions": [
+      "first time at the trip: Plumpton A/E 0.90 (908; since 2022 0.90)"
+     ]
+    },
+    {
+     "name": "Cheese",
+     "chance": 0.0523,
+     "angles": [],
+     "cautions": []
+    },
+    {
+     "name": "Jack Dandy",
+     "chance": 0.0141,
+     "angles": [],
+     "cautions": []
+    }
+   ],
+   "going": "Good To Soft",
+   "runners": 7,
+   "handicap": false,
+   "class": "5",
+   "win": "Bielle Biarrey",
+   "price": "2.00",
+   "chance": 0.42142318330399803,
+   "fair": "2.38",
+   "confidence": 7,
+   "verdict": "NO BET",
+   "old_rule_bet": false,
+   "data_gap": true,
+   "evidence_agrees": false,
+   "evidence_pick": "Sea Glorya",
+   "data_pick": "Sea Glorya",
+   "data_chance": 0.4524,
+   "data_conf": 7,
+   "data_price": "4.50",
+   "data_angles": [],
+   "data_cautions": [],
+   "evidence_chance": 0.45,
+   "evidence_price": "4.50",
+   "short_fav_caution": true,
+   "win_angles": [],
+   "win_caution": [
+    "back from 219 days at under 2/1 (NOTE: no trap in data)"
+   ],
+   "move": "1.80 -> 2.00 (drifted)",
+   "drift_switch": "",
+   "drift_warning": "",
+   "drift_alt": "",
+   "second": "Sea Glorya 4.50 (20%)",
+   "rpr_pick": "Cheese",
+   "rpr_reason": "RPR 102; distance 0/1, going 0/0 (wins/runs); nobody higher had run at both trip and going; passed over: Motivaspeed Essef (102) not run at the trip, Cheese (102) not run on the going, Sea Glorya (101) not run at the trip; weight +0lb vs last run - fine",
+   "anchor": "no runner has an RPR at this trip on this going",
+   "longshot": "Jack Dandy 41.00 SPECULATIVE (ranked 7th by us)",
+   "watchlist": [],
+   "pace": "Pace unclear - too few runners with readable running styles",
+   "changed": false,
+   "model_pick": "Bielle Biarrey"
+  }
+ ]
+}
