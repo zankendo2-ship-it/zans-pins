@@ -1,0 +1,157 @@
+--- page 1
+MASTER VISUAL & BRAND BLUEPRINT
+Ombudsman & Royal Blue Racing Silks Reference — blue-cap set and white-cap set
+Standardized conformation notes, markings, equipment details, hex colour codes and visual reference plates for
+consistent media production. This is a working reference sheet, not an official document.
+1. Executive Summary & Subject Profile
+This blueprint fixes the look of the flat racehorse Ombudsman and his royal-blue silks, with two versions of the
+cap: royal blue and white. Markings were read from the five photographs in the reference screenshot and checked
+against text pages; anything that could not be confirmed is listed in Section 6.
+Attribute Specification Attribute Specification
+Horse name Ombudsman Discipline Flat racing
+Colour & sex Bay colt (text sources: “Bay”, “Horse”, “Colt”) Foaled 12 April 2021 (three text sources agree)
+2. Horse Appearance, Markings & Race Tack
+Coat, mane & tail: rich red-brown bay (#7B3A1F in daylight, #4F1F0F in shadow); solid black mane and
+black tail (#1C1C1C).
+Face: one narrow, continuous white stripe running from between the eyes down the face to the muzzle,
+ending in a small white snip on the nose and a white upper lip. No broad blaze. The rest of the face is bay.
+Hind legs: both have white. One hind has a white sock up to about mid-cannon; the other has white on the
+fetlock and pastern only. Black points above the white.
+Forelegs: one foreleg has a white sock from the pastern up the cannon (the photos suggest roughly half to
+60% of the cannon; exact height not confirmed); the other foreleg is dark with no white. Which side is which
+is not confirmed, see Section 6.
+Hooves: pale where the leg is white, dark where the leg is dark.
+Build: light, athletic flat-racing thoroughbred, deep chest, strong hindquarters.
+Rider kit: boot tops and cuffs are light sky-blue (#8FCBEA, approximate) over black boots. Race tack:
+dark leather bridle with a royal-blue browband, black reins, plain black noseband, white saddlecloth (race
+number on the real cloth; leave numbers out of AI images), black girth strap.
+Ombudsman & Royal Blue Silks — Visual Reference Blueprint Page 1 of 6
+
+--- page 2
+3. Detailed Colour Specifications (Silks & Coat)
+The silks are plain royal-blue satin: jacket and sleeves, no hoops, spots, stars or stripes. Two cap versions are in
+use. Use the codes below in all design software and prompts. The blue is measured from a sunlit photo, so
+shadow and highlight shift it; the code is the middle value.
+Element Visual description Hex RGB Consistency notes
+Silks (blue) Plain royal-blue jacket and
+sleeves
+#1E4FD6 30, 79, 214 Shiny satin: shadows near
+#1B3FB5, highlights near
+#4A72D3
+Cap, set A Solid royal-blue cap #1E4FD6 30, 79, 214 Same blue as the jacket
+Cap, set B Solid white cap #FFFFFF 255, 255, 255 Clean bright white; the rest of the
+silks do not change
+Breeches &
+boots
+White breeches, black
+boots with light-blue tops
+#F4F5F6 /
+#141414
+244,245,246 /
+20,20,20
+Standard race-day attire
+Ombudsman
+coat
+Rich red-brown bay #7B3A1F /
+#4F1F0F
+123,58,31 /
+79,31,15
+Warm and glossy in sun; use the
+darker code in shade
+Mane, tail &
+points
+Black #1C1C1C /
+#181514
+28,28,28 /
+24,21,20
+Points are black down to the white
+markings
+White
+markings
+Face stripe, hind and one
+foreleg sock
+#F4F0EA 244,240,234 Warm white, not pure white
+Browband Royal-blue #1E4FD6 30, 79, 214 Matches the silks
+4. Technical Implementation & Master Prompt Anchors
+Copy and paste one anchor for each cap version:
+Set A, blue cap: “Bay colt racehorse named Ombudsman (#7B3A1F) with a narrow white stripe down his face from
+between the eyes to a white snip and white upper lip, black mane, tail and legs (#181514) with a white sock to mid-
+cannon on one hind leg, white fetlock and pastern on the other hind leg and a white sock from pastern to lower/mid-
+cannon on one foreleg, wearing a dark bridle with a royal-blue browband (#1E4FD6) and a white saddlecloth, ridden
+by a flat jockey in plain royal-blue silks (#1E4FD6) with a solid royal-blue cap (#1E4FD6), white breeches
+(#F4F5F6) and black tall boots (#141414).”
+Set B, white cap: the same, but ending “…in plain royal-blue silks (#1E4FD6) with a solid white cap (#FFFFFF),
+white breeches (#F4F5F6) and black tall boots (#141414).”
+Always add: rider crouched low with face hidden by pose (head tucked behind the horse's neck or seen from
+behind), black gloves, short stirrups, no text or numbers.
+5. Visual Reference Plates
+Plate A shows the two silks sets flat. Plates B1 and B2 are multi-angle model sheets with the rider mounted, one
+for each cap. The plates are AI-drawn aids (the face stripe on B1 reads thinner than on B2; the real stripe width is
+not confirmed); where a plate and the written markings in Section 2 disagree, the written markings win.
+Ombudsman & Royal Blue Silks — Visual Reference Blueprint Page 2 of 6
+
+--- page 3
+Set A — royal-blue cap Set B — white cap
+Plate A — Royal-blue silks specification: plain royal-blue (#1E4FD6) jacket and sleeves with no markings, shown with a
+royal-blue cap (Set A) and a solid white cap (Set B, #FFFFFF). Peaks match the cap colour. Drawn flat from the colour codes
+in Section 3.
+Ombudsman & Royal Blue Silks — Visual Reference Blueprint Page 3 of 6
+
+--- page 4
+Plate B1 — Multi-angle model sheet, blue cap (Set A): dorsal, front, profile, rear and head-detail views showing the bay
+coat, white face stripe, white hind socks, white-socked near foreleg, royal-blue browband, white saddlecloth and the mounted
+rider crouched with the face hidden.
+Ombudsman & Royal Blue Silks — Visual Reference Blueprint Page 4 of 6
+
+--- page 5
+Plate B2 — Multi-angle model sheet, white cap (Set B): the same horse and tack with the rider in royal-blue silks and a
+solid white cap, crouched with the face hidden.
+Ombudsman & Royal Blue Silks — Visual Reference Blueprint Page 5 of 6
+
+--- page 6
+6. Evidence & What Could Not Be Confirmed
+Evidence used: the five photographs of Ombudsman in the reference screenshot (from three outlets), plus text
+pages that agree he is a bay horse foaled 12 April 2021. No photo was fetched and none appears in this
+document.
+Item Status Basis
+Bay coat, black mane and
+tail
+Confirmed Seen in the photos; named “Bay” by three text sources
+Narrow white face stripe,
+snip and white upper lip
+Partly
+confirmed
+Read from the close photos; others are too small or at an angle
+Both hind legs white (one
+higher, one fetlock only)
+Confirmed Read from the photos showing the legs
+One foreleg with a white
+sock, the other dark
+Confirmed Read from the photos showing the legs
+Which foreleg is white (left
+or right)
+Not
+confirmed
+Side not recorded when the markings were read; Plates B1 and B2 face
+left, so they show the horse’s right side with the white sock on the right
+(near) foreleg; the real horse may be the other way round
+Exact stripe width and
+whether there is a separate
+forehead star
+Not
+confirmed
+The photos are small or taken from the side; treat it as a thin stripe
+Exact hex values Approximate Measured from sunlit photographs, so light changes them
+Royal-blue jacket and
+sleeves, plain
+Confirmed Seen in the photos
+Royal-blue cap and white
+cap both used
+Confirmed Blue cap in four photos, white cap in one
+Two independent text
+sources for the silks
+Not met Only the photographs agree; no text page found that describes this
+jacket and cap, so the silks need a second source before use on a
+named-horse product
+Names of owners and trainers are deliberately left out of this blueprint.
+Ombudsman & Royal Blue Silks — Visual Reference Blueprint Page 6 of 6
