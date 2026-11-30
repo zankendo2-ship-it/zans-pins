@@ -1,0 +1,104 @@
+ZANS-BLUEPRINT-CODE v1.5 | HORSE: OMBUDSMAN | SOURCE: Ombudsman blueprint APPROVED 30 Nov.pdf | CODE DATE: 2026-11-30
+# Where plate and code disagree, THIS CODE wins. Hex are mid-values from sunlit photos (shadow/highlight shift them).
+
+[REFERENCE_ONLY] (Alex 30 Nov, firm) The blueprint plates and reference pictures are IDENTITY REFERENCES for the model ONLY. NEVER use a plate, crop or reference picture as a final image in a post, video, listing or product. Every final image must be NEW, in a different pose, angle and scene, matching this code. Attach plates as references to the image model; do not publish them.
+
+[ID]
+name=Ombudsman; sex=colt; colour=bay; discipline=flat; foaled=2021-04-12; owner_names=NEVER_PRINT; trainer_names=NEVER_PRINT
+
+[SIDE_RULES]
+POSITION WORDING ONLY (Alex 30 Nov): describe every leg/marking by PICTURE position (front-left, front-right, back-left, back-right, picture-top/bottom). Do not rely on position/left/right-of-horse words.
+head_on: the white foreleg is on picture-RIGHT; rear: the side that was front-left in the side-on view is on picture-LEFT (NOT YET VERIFIED views)
+from_above=head to top of frame; front-left of the horse is picture-left
+
+[LEG_MAP] (LOCKED - identical in every frame; tick every frame against this)
+FRONT-LEFT foreleg (side-on facing left)=WHITE: hoof+pastern+fetlock up to ~2/3 of the cannon, sharp flat upper edge, pale hoof (#F4F0EA, hoof pale)
+FRONT-RIGHT foreleg (far, behind)=ALL DARK bay/black to the hoof, dark hoof, NO white at all
+BACK-LEFT=dark with LOW white on fetlock+pastern just above the hoof only, pale hoof
+BACK-RIGHT=dark with LOW white on fetlock+pastern just above the hoof only, pale hoof (may differ slightly from back-left)
+white_count=3 white legs visible in total across the horse (1 fore + 2 hind), never 4, never 2 forelegs
+
+[CAMERA_SIDE_WORDING] (lead with this in every prompt; picture positions only)
+facing_left_photo=the foreleg CLOSEST TO THE CAMERA is WHITE (hoof to ~2/3 up the cannon); the FAR foreleg, partly hidden behind it, is FULLY DARK
+facing_right_view=NOT YET VERIFIED: mirror the table only after Alex confirms which foreleg is white in his photo
+head_on=white foreleg on picture-right; rear=picture-left; the other foreleg is fully dark
+ONLY_ONE_FORELEG_WHITE=always state in the prompt: "only ONE foreleg is white; the other foreleg is completely dark, no sock, no white" (models still get it wrong sometimes - ALWAYS check)
+POSE=pose the white (camera-side) foreleg STEPPED FORWARD so the two forelegs separate clearly and the white one is hard to swap
+FIX_RULE=if a result is wrong, EDIT it: pass the previous image back in and say "change only the legs/leg marking, keep everything else identical"
+NEVER_FLIP=never flip a wrong image horizontally: it fixes the side but the horse then faces right and breaks the facing-left rule
+
+[LEG_TABLE_BY_PICTURE_POSITION] (no position translation needed; position = where the leg is in the PICTURE)
+STATUS RULE: only VERIFIED views may be used for final images. Start with side-on facing left ONLY.
+VIEW=side-on facing LEFT | STATUS=VERIFIED
+  FRONT-LEFT (nearest camera, stepped forward)=WHITE to ~2/3 cannon, PALE hoof
+  FRONT-RIGHT (far foreleg, partly hidden behind it)=FULLY DARK, DARK hoof
+  BACK-LEFT=dark, LOW white fetlock+pastern, PALE hoof
+  BACK-RIGHT=dark, LOW white fetlock+pastern, PALE hoof
+VIEW=head-on | STATUS=NOT YET VERIFIED (expected: white foreleg on picture-RIGHT, other foreleg dark; hinds mostly hidden)
+VIEW=three-quarter front | STATUS=NOT YET VERIFIED (expected: the white foreleg is the one nearest the camera)
+VIEW=rear | STATUS=NOT YET VERIFIED (hinds: both low white)
+VIEW=three-quarter rear | STATUS=NOT YET VERIFIED
+VIEW=facing right | STATUS=NOT YET VERIFIED
+HOOF_CUE=white leg ALWAYS has a PALE hoof; dark leg ALWAYS has a DARK hoof; mismatch = WRONG
+COMMON_WRONG_ANSWER=white sock on the FAR foreleg (front-right) instead of the camera-side foreleg; or two white forelegs; or white leg with dark hoof. See diagram page 8 (wrong version crossed out). Fix: edit the previous image, change only the legs.
+
+[LEG_CHECK_LINE] (checker fills in for EVERY frame BEFORE ticking anything else; frame passes only if all four match the table for that view)
+frame=__ | view=__ (VERIFIED? y/n) | FRONT-LEFT=__ colour,hoof | FRONT-RIGHT=__ colour,hoof | BACK-LEFT=__ colour,hoof | BACK-RIGHT=__ colour,hoof | one white foreleg only? y/n | stepped-forward camera-side leg? y/n | PASS/FAIL
+
+[MARKING_TABLE_BY_VIEW] (EVERY marking and pattern, by PICTURE position; same status rule: only VERIFIED views usable; start with side-on facing LEFT)
+VIEW=side-on facing LEFT | STATUS=VERIFIED
+  FOREHEAD PATCH + STRIPE = along the front edge of the head, top to bottom, THIN at the top, WIDENING to a broad white NOSE+MUZZLE at the bottom-LEFT tip of the head (picture-left, low). MUST NOT: no wide blaze on the forehead, no white on the cheek/jaw, no white running up the neck, stripe never missing.
+  BROWBAND = royal blue #1E4FD6, across the forehead at the top of the head. MUST NOT: not white, not black, not lime, not missing.
+  NOSEBAND = black, around the nose just above the white muzzle (picture-left, low). REINS = black, from the bit back to the jockey's hands. BRIDLE = dark leather.
+  MANE = solid black along the TOP edge of the neck (picture-top); FORELOCK black. MUST NOT: no white or bay streaks.
+  TAIL = solid black at picture-RIGHT, hanging from the rump. MUST NOT: no white/bay tail.
+  SADDLECLOTH = WHITE, BLANK, under the saddle mid-body. MUST NOT: no number, no text, no coloured stripe.
+  HIND LEGS = low white above the hoof (see LEG_TABLE). BODY = plain bay: NO white patches, spots or ermine marks on the body.
+  SILKS = plain royal blue #1E4FD6 on jacket and sleeves; CAP on top of the jockey (Set A blue / Set B white). MUST NOT: no hoops, stars, stripes, sashes, logos, no cap-colour swap.
+VIEW=head-on | STATUS=NOT YET VERIFIED (expected: stripe straight down the CENTRE of the face, thin at the top, widening to the white muzzle at the bottom; blue browband across the top; black noseband low; white foreleg on picture-RIGHT)
+VIEW=three-quarter front | STATUS=NOT YET VERIFIED (expected: the white foreleg is the one nearest the camera)
+VIEW=rear | STATUS=NOT YET VERIFIED (hinds: both low white)
+VIEW=three-quarter rear | STATUS=NOT YET VERIFIED
+VIEW=facing right | STATUS=NOT YET VERIFIED
+COMMON_WRONG_ANSWERS=stripe missing or same width all the way; white stops short of the nose; browband not blue; numbered saddlecloth; tail or mane not black; hoops/stars on the silks; wrong cap colour. See diagram page 9.
+[MARKING_CHECK_LINE] frame=__ | view=__ (VERIFIED y/n) | stripe thin-to-broad into white nose+muzzle? | browband blue? | noseband black? | mane black top edge? | tail black picture-right? | cloth white+blank? | silks plain blue? | cap A/B right? | face hidden? | no numbers/text? | PASS/FAIL (run together with LEG_CHECK_LINE)
+
+[FACE]
+forehead=small white patch between and just above the eyes (separate star NOT confirmed - keep small)
+stripe=THIN white stripe down the face, widening into a BROAD white nose and muzzle (white across nostrils and upper lip); rest of face bay
+eye=dark
+
+[COAT_POINTS]
+coat=#7B3A1F in daylight, #4F1F0F in shadow (rich red-brown bay, glossy)
+mane=#1C1C1C solid black; forelock=black; tail=#1C1C1C solid black; points=#181514 black down to the white markings
+white_markings=#F4F0EA warm white (never pure white)
+build=light athletic flat thoroughbred, deep chest, strong hindquarters, correct proportions; 4 legs, 4 hooves, 1 tail
+
+[TACK]
+bridle=dark leather; browband=#1E4FD6 royal blue; noseband=black; reins=black; girth strap=black
+saddlecloth=WHITE and BLANK (no number, no text); saddle=dark leather; stirrups=short
+
+[SILKS] (plain royal blue; no hoops, spots, stars, stripes, sashes, logos)
+jacket+sleeves=#1E4FD6 satin (shadow #1B3FB5, highlight #4A72D3)
+SET_A cap=#1E4FD6 solid royal blue, peak same colour
+SET_B cap=#FFFFFF solid white, peak same colour; silks unchanged
+breeches=#F4F5F6 white; boots=#141414 black tall (light-blue tops); gloves=black; cuffs=navy to light blue; goggles=none visible
+
+[JOCKEY]
+present=ALWAYS on every plate; pose=crouched low, head tucked behind the horse's neck or seen from behind; FACE HIDDEN BY POSE (no cheek, ear, profile or mask visible)
+
+[FORBIDDEN]
+no saddlecloth number; no text/logos/signs; no owner or trainer names; no extra white on the front-right foreleg; no 4th white leg; no hoops/stars on silks; no fetched or news photos; no AI wording on public posts; no pure-white markings; no extra riders/people
+
+[REFERENCE_FILES_TO_ATTACH]
+1) /mnt/project-files/image-hub/ombudsman-blueprint/Ombudsman blueprint APPROVED 30 Nov.pdf (Plates A, B1 blue cap, B2 white cap)
+2) approved sheets in repo base branch refs/ombudsman/ (use for image job)
+3) the 5 reference photos Alex supplied (read-only, never shown)
+
+[PROMPT_ANCHOR_A] Bay colt racehorse named Ombudsman (#7B3A1F) with a small white forehead patch and a thin white stripe widening into a broad white nose and muzzle, black mane, tail and legs (#181514), the foreleg closest to the camera (front-left, stepped forward) white from hoof to two-thirds up the cannon and the far foreleg partly hidden behind it (front-right) fully dark - only ONE foreleg is white, low white fetlock and pastern on both hind legs, dark bridle with royal-blue browband (#1E4FD6), blank white saddlecloth, ridden by a flat jockey in plain royal-blue silks (#1E4FD6), solid royal-blue cap (#1E4FD6), white breeches (#F4F5F6), black tall boots (#141414), black gloves, short stirrups, crouched low with face hidden by pose, no text or numbers.
+[PROMPT_ANCHOR_B] Same as A but "solid white cap (#FFFFFF)".
+[ONE_LINE] Bay colt, thin white stripe widening to broad white nose/muzzle, front-left foreleg white, front-right foreleg dark, both hinds low white, black mane/tail, royal-blue browband, blank white cloth, plain royal-blue silks with blue or white cap, face hidden, no numbers.
+[CHECK] per frame tick: camera-side foreleg white+stepped forward | only one foreleg white | side/facing | front-left | front-right | back-left | back-right | stripe+muzzle | browband #1E4FD6 | cloth blank | silks plain | cap A/B | face hidden | no numbers/text
+
+[OPEN_QUESTION] Ombudsman: which foreleg is white in Alex's ORIGINAL photo is "not certain" in the approved blueprint; the approved plate B1 shows FRONT-LEFT (side-on facing left) white. Alex to confirm.
+[REFERENCE_PHOTOS] page 8 and 9 crops come from the approved plate: identity reference only, never final images.
