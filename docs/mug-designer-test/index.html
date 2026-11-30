@@ -138,8 +138,11 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
         <label class="flex items-center gap-2 mt-2"><input type="checkbox" id="sync" checked class="w-5 h-5"> <span>Match the sleeves and cap to the jersey colours</span></label>
         <div class="mt-3"><div class="lbl mb-2">Sleeves</div><div class="flex flex-wrap gap-2" id="sleeves"></div></div>
         <div class="mt-3"><div class="lbl mb-2">Cap pattern (cap colour = handle colour, chosen in step 6)</div><div class="flex flex-wrap gap-2" id="caps"></div></div>
+        <div class="mt-4" id="slcols"><div class="lbl mb-2">Sleeve colour</div><div class="flex flex-wrap gap-2" id="sl1"></div>
+          <div class="lbl mb-2 mt-3">Second sleeve colour (used by hoops, stripes, spots and the other sleeve patterns)</div><div class="flex flex-wrap gap-2" id="sl2"></div>
+          <label class="hint flex items-center gap-2 mt-3">Any other shade: <input type="color" id="slp1" aria-label="Custom sleeve colour" class="w-10 h-8"> sleeve <input type="color" id="slp2" aria-label="Custom second sleeve colour" class="w-10 h-8"> second</label></div>
         <div id="kitcols" class="mt-3 grid grid-cols-2 gap-3" hidden>
-          <label class="hint">Sleeve colours <span class="flex gap-2 mt-1"><input type="color" id="s1"><input type="color" id="s2"></span></label>
+          <label class="hint" hidden>Sleeve colours <span class="flex gap-2 mt-1"><input type="color" id="s1"><input type="color" id="s2"></span></label>
           <label class="hint">Cap colours <span class="flex gap-2 mt-1"><input type="color" id="k1"><input type="color" id="k2"></span></label>
         </div>
       </div>
@@ -209,14 +212,14 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
   const BODY = ['plain', 'hoops', 'stripes', 'spots', 'stars', 'diamonds', 'chevrons', 'quartered',
     'large_diamond', 'cross_belts', 'sash', 'braces', 'halved', 'checks',
     'hoop', 'stripe', 'diagonal', 'large_spots', 'star', 'disc', 'cross', 'cross_of_lorraine', 'diabolo',
-    'triple_diamond', 'epaulets', 'seams', 'chevron', 'collar', 'thirds'];
+    'triple_diamond', 'epaulets', 'seams', 'chevron', 'collar', 'thirds', 'wide_x'];
   const SLEEVES = ['plain', 'contrast', 'hoops', 'stripes', 'armlets', 'spots', 'stars', 'chevrons',
     'diamonds', 'checks', 'diagonal', 'cuffs', 'armlet_cuffs', 'large_spots'];
   const CAPS = ['plain', 'contrast', 'quartered', 'hoops', 'star', 'spots', 'stars',
-    'checks', 'diamonds', 'stripes', 'halved', 'peak', 'diamond', 'large_spots', 'rings'];
+    'checks', 'diamonds', 'stripes', 'halved', 'peak', 'diamond', 'large_spots', 'rings', 'button'];
   const ALLOVER = ['plain', 'hoops', 'stripes', 'spots', 'stars', 'diamonds', 'chevrons', 'checks', 'diagonal',
     'large_spots', 'quartered', 'hoop', 'stripe', 'halved', 'seams', 'braces', 'sash', 'cross_belts', 'large_diamond',
-    'triple_diamond', 'star', 'disc', 'spot_diag', 'cross', 'cross_of_lorraine', 'lorraine_big', 'chevron'];
+    'triple_diamond', 'star', 'disc', 'spot_diag', 'cross', 'cross_of_lorraine', 'lorraine_big', 'chevron', 'wide_x'];
   const NAMES = {
     plain: 'Plain', hoops: 'Hoops', stripes: 'Stripes', spots: 'Spots', stars: 'Stars', diamonds: 'Diamonds',
     chevrons: 'Chevrons', quartered: 'Quartered', large_diamond: 'Large diamonds', cross_belts: 'Cross belts',
@@ -225,7 +228,7 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
     hoop: 'Broad hoop', stripe: 'Broad stripes', large_spots: 'Large spots', disc: 'Big discs', spot_diag: 'Three big spots', cross: 'Crosses',
     cross_of_lorraine: 'Cross of Lorraine', lorraine_big: 'One big Cross of Lorraine', rings: 'Rings (target)', diabolo: 'Diabolo', triple_diamond: 'Triple diamonds', epaulets: 'Epaulets',
     seams: 'Seams', chevron: 'Broad chevrons', collar: 'Collar + hem', cuffs: 'Cuffs', armlet_cuffs: 'Armlet + cuffs',
-    peak: 'Second-colour peak', diamond: 'Diamond', thirds: 'Three-colour panels'
+    peak: 'Second-colour peak', diamond: 'Diamond', thirds: 'Three-colour panels', wide_x: 'Wide cross (X)', button: 'Button'
   };
 
   // ---------- name check (soft IP guard) ----------
@@ -375,6 +378,10 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
         s.push(`<polygon points="${f1(x)},${y1} ${f1(x + bw)},${y1} ${f1(x + bw + h)},${y0} ${f1(x + h)},${y0}" fill="${c2}"/>`);
         s.push(`<polygon points="${f1(x)},${y0} ${f1(x + bw)},${y0} ${f1(x + bw + h)},${y1} ${f1(x + h)},${y1}" fill="${c2}"/>`);
       }
+    } else if (pat === 'wide_x') {
+      const k = scale * 0.82, P0 = [[-140,-232],[-77,-232],[0,-112],[77,-232],[140,-232],[140,-164],[65,0],[140,82],[140,250],[92,250],[0,107],[-92,250],[-140,250],[-140,82],[-65,0],[-140,-164]];
+      for (let y = y0; y < y1; y += 480 * k) for (let x = x0; x < x1; x += 280 * k)
+        s.push(`<polygon points="${P0.map(([a, b]) => f1(x + (a + 140) * k) + ',' + f1(y + (b + 232) * k)).join(' ')}" fill="${c2}"/>`);
     } else if (pat === 'large_diamond') {
       const dw = 200 * scale, dh = 280 * scale, g = 330 * scale; let row = 0;
       for (let y = y0 + dh / 2; y < y1 + dh; y += dh * 1.1, row++)
@@ -436,6 +443,7 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
       else if (pat === 'halved') inner += `<rect x="0" y="-230" width="140" height="480" fill="${c2}"/>`;
       else if (pat === 'large_diamond') inner += `<polygon points="0,-120 100,15 0,150 -100,15" fill="${c2}"/>`;
       else if (pat === 'cross_belts') inner += `<polygon points="-118,-205 -78,-215 132,215 132,245 100,245 -132,-170" fill="${c2}"/><polygon points="118,-205 78,-215 -132,215 -132,245 -100,245 132,-170" fill="${c2}"/>`;
+      else if (pat === 'wide_x') inner += `<polygon points="-140,-232 -77,-232 0,-112 77,-232 140,-232 140,-164 65,0 140,82 140,250 92,250 0,107 -92,250 -140,250 -140,82 -65,0 -140,-164" fill="${c2}"/>`;
       else if (pat === 'sash') inner += `<polygon points="-118,-205 -60,-220 132,190 132,245 70,245 -132,-140" fill="${c2}"/>`;
       else if (pat === 'thirds') inner += `<rect x="-140" y="-230" width="94" height="480" fill="${c1}"/><rect x="-46" y="-230" width="92" height="480" fill="${c3 || c2}"/><rect x="46" y="-230" width="94" height="480" fill="${c2}"/>`;
       else if (pat === 'hoop') inner += `<rect x="-140" y="-40" width="280" height="120" fill="${c2}"/>`;
@@ -479,6 +487,7 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
     else if (pat === 'halved') inner += `<rect x="0" y="-410" width="170" height="160" fill="${c2}"/>`;
     else if (pat === 'peak') inner += `<rect x="-110" y="-292" width="280" height="40" fill="${c1}"/>`;
     else if (pat === 'diamond') inner += `<polygon points="0,-385 34,-340 0,-295 -34,-340" fill="${c2}"/>`;
+    else if (pat === 'button') inner += `<circle cx="0" cy="-336" r="20" fill="none" stroke="${INK}" stroke-width="6"/>`;
     else if (pat === 'rings') inner += `<circle cx="0" cy="-336" r="40" fill="none" stroke="${c2}" stroke-width="10"/><circle cx="0" cy="-336" r="15" fill="none" stroke="${c2}" stroke-width="9"/>`;
     return `<defs><clipPath id="${id}"><path d="${P.cap}"/><path d="${P.peak}"/></clipPath></defs><g clip-path="url(#${id})">${inner}</g>` +
       `<path d="${P.cap}" fill="none" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/><path d="${P.peak}" fill="none" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>`;
@@ -870,6 +879,11 @@ function renderControls(){
   $('kitstep').hidden = S.layout!=='C'; $('subrow').hidden = S.layout!=='C';
   const SL=$('sleeves'); SL.innerHTML=''; Z.SLEEVES.forEach(p=>SL.appendChild(chip(p==='plain'?'Same as jersey':Z.NAMES[p], S.sleeves===p, ()=>{S.sleeves=p; render();})));
   const CP=$('caps'); CP.innerHTML=''; Z.CAPS.forEach(p=>CP.appendChild(chip(p==='plain'?'Same as jersey':Z.NAMES[p], S.cap===p, ()=>{S.cap=p; render();})));
+
+  { const sw=(el,key)=>{ el.innerHTML=''; Object.entries(Z.COLOURS).forEach(([n,h])=>{ const b=document.createElement('button'); b.type='button'; b.className='sw'; b.style.background=h; b.title=n; b.setAttribute('aria-label',n+' sleeves');
+      b.setAttribute('aria-pressed', !S.sync && (key==='s1'?S.sleeves!=='plain':true) && (S[key]||'').toUpperCase()===h.toUpperCase());
+      b.onclick=()=>{ S.sync=false; S[key]=h; if(key==='s1' && S.sleeves==='plain') S.sleeves='contrast'; render(); }; el.appendChild(b); }); };
+    sw($('sl1'),'s1'); sw($('sl2'),'s2'); $('slp1').value=S.s1; $('slp2').value=S.s2; }
   $('kitcols').hidden = S.sync; ['s1','s2','k1','k2'].forEach(k=>$(k).value=S[k]);
   const cur=design(); S.handle=cur.handlePick;
   const H=$('handles'); H.innerHTML='';
@@ -956,6 +970,8 @@ $('name').addEventListener('input',e=>{S.name=e.target.value; render();});
 $('sub').addEventListener('change',e=>{S.sub=e.target.checked; render();});
 $('capcol').addEventListener('input',e=>{S.capCol=e.target.value; render();});
 $('ring').addEventListener('change',e=>{S.ring=e.target.checked; render();});
+$('slp1').addEventListener('input',e=>{S.sync=false; S.s1=e.target.value.toUpperCase(); if(S.sleeves==='plain') S.sleeves='contrast'; render();});
+$('slp2').addEventListener('input',e=>{S.sync=false; S.s2=e.target.value.toUpperCase(); render();});
 $('sync').addEventListener('change',e=>{S.sync=e.target.checked; render();});
 $('pick1').addEventListener('input',e=>{S.c1=e.target.value.toUpperCase(); render();});
 $('pick2').addEventListener('input',e=>{S.c2=e.target.value.toUpperCase(); render();});
