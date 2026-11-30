@@ -923,7 +923,7 @@ function renderControls() {
   });
   const P = $('patterns'); P.innerHTML = '';
   Z.ALLOVER /* Alex 6 Nov: same 25 patterns as the mug designer, both baubles */.forEach(p => P.appendChild(optBtn(`<div class="mini">${S.style === 'A' ? miniA(p) : miniB(p)}</div><div class="text-xs font-semibold mt-1 text-center">${Z.NAMES[p] || p}</div>`, (S.style === 'A' ? S.pat : S.body) === p, () => { S.pat = p; S.body = p; render(); }, Z.NAMES[p])));
-  const CPT = $('cappat'); CPT.innerHTML = ''; [['plain', 'Plain cap'], ['hoops', 'Cap with hoops'], ['rings', 'Cap with rings']].forEach(([k, t]) => CPT.appendChild(chip(t, S.capPat === k, () => { S.capPat = k; render(); })));
+  const CPT = $('cappat'); CPT.innerHTML = ''; [['plain', 'Plain cap'], ['hoops', 'Cap with hoops'], ['rings', 'Cap with rings'], ['button', 'Cap with button']].forEach(([k, t]) => CPT.appendChild(chip(t, S.capPat === k, () => { S.capPat = k; render(); })));
   swatches($('c1'), 'c1'); swatches($('c2'), 'c2'); swatches($('capsw'), 'capCol');
   $('pick1').value = S.c1; $('pick2').value = S.c2; $('capcol').value = S.capCol;
   $('sleevestep').hidden = S.style !== 'B';
