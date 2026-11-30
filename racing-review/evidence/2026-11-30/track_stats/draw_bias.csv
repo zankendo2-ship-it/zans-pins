@@ -1,0 +1,81 @@
+course_id,course_name,race_code,discipline,distance,furlongs,going,races,runners,low_runners,low_win_pct,low_iv,low_prb,middle_runners,middle_win_pct,middle_iv,middle_prb,high_runners,high_win_pct,high_iv,high_prb,confidence,verdict
+ayr,Ayr,FLAT,FLAT,5f,5,ALL,202,2037,674,11.6,1.16,0.515,689,10.4,1.05,0.521,674,7.9,0.79,0.466,HIGH,Slight LOW draw advantage
+ayr,Ayr,FLAT,FLAT,5f,5,FAST,54,484,159,13.8,1.22,0.522,166,10.8,0.95,0.5,159,9.4,0.83,0.48,LOW,Slight LOW draw advantage (small sample — treat with caution)
+ayr,Ayr,FLAT,FLAT,5f,5,GOOD,74,777,256,9.8,1.03,0.493,265,10.6,1.11,0.55,256,8.2,0.86,0.457,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,5f,5,SOFT,74,776,259,12.0,1.26,0.531,258,10.1,1.06,0.505,259,6.6,0.69,0.465,MEDIUM,Clear LOW draw advantage
+ayr,Ayr,FLAT,FLAT,5½f,5.5,ALL,11,141,45,8.9,1.14,0.525,51,9.8,1.26,0.528,45,4.4,0.57,0.444,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,5½f,5.5,FAST,2,23,7,14.3,1.64,0.486,9,11.1,1.28,0.53,7,0.0,0.0,0.476,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,5½f,5.5,GOOD,4,56,18,11.1,1.56,0.501,20,5.0,0.7,0.583,18,5.6,0.78,0.406,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,5½f,5.5,SOFT,5,62,20,5.0,0.62,0.56,22,13.6,1.69,0.477,20,5.0,0.62,0.466,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,6f,6,ALL,389,4332,1444,9.6,1.07,0.519,1444,8.9,0.98,0.509,1444,8.5,0.95,0.472,HIGH,Slight LOW draw advantage
+ayr,Ayr,FLAT,FLAT,6f,6,FAST,98,937,307,9.8,0.93,0.495,323,11.1,1.07,0.49,307,10.4,1.0,0.515,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,6f,6,GOOD,133,1497,502,10.0,1.12,0.532,493,9.1,1.03,0.521,502,7.6,0.85,0.448,MEDIUM,Clear LOW draw advantage
+ayr,Ayr,FLAT,FLAT,6f,6,SOFT,158,1898,635,9.3,1.11,0.52,628,7.5,0.89,0.509,635,8.3,1.0,0.471,HIGH,Slight LOW draw advantage
+ayr,Ayr,FLAT,FLAT,7f,7,ALL,369,3596,1187,10.3,1.0,0.511,1222,10.6,1.03,0.498,1187,10.0,0.97,0.495,HIGH,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,7f,7,FAST,76,712,233,9.4,0.88,0.512,246,11.4,1.07,0.502,233,11.2,1.05,0.487,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,7f,7,GOOD,142,1369,457,10.3,0.99,0.512,455,10.5,1.02,0.484,457,10.3,0.99,0.504,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,7f,7,SOFT,151,1515,497,10.7,1.06,0.511,521,10.2,1.01,0.509,497,9.3,0.92,0.49,HIGH,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,1m,8,ALL,329,3109,1037,9.8,0.93,0.495,1035,11.2,1.06,0.499,1037,10.7,1.01,0.507,HIGH,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,1m,8,FAST,91,791,261,9.6,0.83,0.491,269,13.8,1.2,0.507,261,11.1,0.97,0.502,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,1m,8,GOOD,104,997,336,11.0,1.06,0.495,325,8.9,0.86,0.491,336,11.3,1.08,0.515,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,1m,8,SOFT,134,1321,440,9.1,0.9,0.497,441,11.3,1.12,0.499,440,10.0,0.99,0.505,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,1m1f,9,ALL,38,372,125,12.0,1.17,0.51,122,8.2,0.8,0.471,125,10.4,1.02,0.518,LOW,No meaningful draw bias (small sample — treat with caution)
+ayr,Ayr,FLAT,FLAT,1m1f,9,FAST,9,90,31,16.1,1.61,0.548,28,3.6,0.36,0.421,31,9.7,0.97,0.523,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,1m1f,9,GOOD,10,95,32,12.5,1.19,0.531,31,9.7,0.92,0.474,32,9.4,0.89,0.494,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,1m1f,9,SOFT,19,187,62,9.7,0.95,0.48,63,9.5,0.94,0.492,62,11.3,1.11,0.528,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,1m2f,10,ALL,250,2270,760,10.9,0.98,0.497,750,11.5,1.03,0.505,760,10.9,0.98,0.505,HIGH,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,1m2f,10,FAST,58,482,161,12.4,1.03,0.501,160,10.0,0.83,0.507,161,13.7,1.14,0.493,LOW,No meaningful draw bias (small sample — treat with caution)
+ayr,Ayr,FLAT,FLAT,1m2f,10,GOOD,101,962,323,9.9,0.93,0.498,316,11.1,1.03,0.49,323,11.1,1.04,0.526,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,1m2f,10,SOFT,91,826,276,11.2,1.02,0.494,274,12.8,1.16,0.52,276,9.1,0.82,0.486,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,1m5f,13,ALL,113,1073,356,10.1,0.95,0.483,361,13.9,1.3,0.525,356,7.9,0.74,0.502,MEDIUM,No meaningful draw bias
+ayr,Ayr,FLAT,FLAT,1m5f,13,FAST,24,202,66,15.2,1.22,0.526,70,15.7,1.27,0.533,66,6.1,0.49,0.494,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,1m5f,13,GOOD,46,451,150,8.7,0.85,0.483,151,13.9,1.36,0.522,150,8.0,0.78,0.495,LOW,No meaningful draw bias (small sample — treat with caution)
+ayr,Ayr,FLAT,FLAT,1m5f,13,SOFT,43,420,140,9.3,0.91,0.464,140,12.9,1.26,0.523,140,8.6,0.84,0.512,LOW,Slight HIGH draw advantage (small sample — treat with caution)
+ayr,Ayr,FLAT,FLAT,1m6f,14,ALL,2,14,5,0.0,0.0,0.406,4,50.0,3.5,0.7,5,0.0,0.0,0.434,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,1m6f,14,GOOD,2,14,5,0.0,0.0,0.406,4,50.0,3.5,0.7,5,0.0,0.0,0.434,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,1m7f,15,ALL,32,256,86,16.3,1.3,0.52,84,6.0,0.48,0.471,86,15.1,1.21,0.508,LOW,No meaningful draw bias (small sample — treat with caution)
+ayr,Ayr,FLAT,FLAT,1m7f,15,FAST,6,47,16,18.8,1.47,0.518,15,6.7,0.52,0.526,16,12.5,0.98,0.457,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,1m7f,15,GOOD,11,85,28,3.6,0.28,0.421,29,10.3,0.8,0.435,28,25.0,1.93,0.646,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,1m7f,15,SOFT,15,124,42,23.8,1.97,0.587,40,2.5,0.21,0.477,42,9.5,0.79,0.435,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,2m1½f,17.5,ALL,12,107,35,8.6,0.76,0.485,37,16.2,1.45,0.584,35,8.6,0.76,0.426,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,2m1½f,17.5,GOOD,5,45,15,20.0,1.8,0.54,15,6.7,0.6,0.558,15,6.7,0.6,0.402,TOO_FEW,Not enough races
+ayr,Ayr,FLAT,FLAT,2m1½f,17.5,SOFT,7,62,20,0.0,0.0,0.444,22,22.7,2.01,0.602,20,10.0,0.89,0.443,TOO_FEW,Not enough races
+kempton,Kempton,AW_FLAT,AW_FLAT,5f,5,ALL,265,2279,748,13.9,1.2,0.547,783,11.0,0.94,0.51,748,10.0,0.86,0.443,HIGH,Strong LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,5f,5,STANDARD,265,2279,748,13.9,1.2,0.547,783,11.0,0.94,0.51,748,10.0,0.86,0.443,HIGH,Strong LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,6f,6,ALL,1492,14385,4813,12.7,1.23,0.548,4759,10.5,1.01,0.508,4813,8.0,0.77,0.445,HIGH,Strong LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,6f,6,STANDARD,1492,14385,4813,12.7,1.23,0.548,4759,10.5,1.01,0.508,4813,8.0,0.77,0.445,HIGH,Strong LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,7f,7,ALL,1789,19010,6322,10.8,1.14,0.533,6366,9.7,1.03,0.504,6322,7.9,0.83,0.465,HIGH,Clear LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,7f,7,STANDARD,1789,19010,6322,10.8,1.14,0.533,6366,9.7,1.03,0.504,6322,7.9,0.83,0.465,HIGH,Clear LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,1m,8,ALL,2007,21622,7201,9.6,1.03,0.519,7220,9.9,1.07,0.511,7201,8.4,0.9,0.47,HIGH,Slight LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,1m,8,STANDARD,2007,21622,7201,9.6,1.03,0.519,7220,9.9,1.07,0.511,7201,8.4,0.9,0.47,HIGH,Slight LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,1m1½f,9.5,ALL,1,7,2,0.0,0.0,0.667,3,33.3,2.33,0.5,2,0.0,0.0,0.333,TOO_FEW,Not enough races
+kempton,Kempton,AW_FLAT,AW_FLAT,1m1½f,9.5,STANDARD,1,7,2,0.0,0.0,0.667,3,33.3,2.33,0.5,2,0.0,0.0,0.333,TOO_FEW,Not enough races
+kempton,Kempton,AW_FLAT,AW_FLAT,1m2f,10,ALL,275,2793,938,10.6,1.07,0.523,917,9.5,0.96,0.505,938,9.6,0.97,0.473,HIGH,Slight LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,1m2f,10,STANDARD,275,2793,938,10.6,1.07,0.523,917,9.5,0.96,0.505,938,9.6,0.97,0.473,HIGH,Slight LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,1m3f,11,ALL,620,6304,2080,10.0,1.01,0.52,2144,10.3,1.04,0.496,2080,9.3,0.94,0.484,HIGH,No meaningful draw bias
+kempton,Kempton,AW_FLAT,AW_FLAT,1m3f,11,STANDARD,620,6304,2080,10.0,1.01,0.52,2144,10.3,1.04,0.496,2080,9.3,0.94,0.484,HIGH,No meaningful draw bias
+kempton,Kempton,AW_FLAT,AW_FLAT,1m4f,12,ALL,841,8419,2803,9.4,0.94,0.508,2813,10.8,1.08,0.506,2803,9.8,0.98,0.486,HIGH,No meaningful draw bias
+kempton,Kempton,AW_FLAT,AW_FLAT,1m4f,12,STANDARD,841,8419,2803,9.4,0.94,0.508,2813,10.8,1.08,0.506,2803,9.8,0.98,0.486,HIGH,No meaningful draw bias
+kempton,Kempton,AW_FLAT,AW_FLAT,2m,16,ALL,405,3908,1301,13.0,1.25,0.544,1306,10.5,1.01,0.502,1301,7.8,0.75,0.463,HIGH,Clear LOW draw advantage
+kempton,Kempton,AW_FLAT,AW_FLAT,2m,16,STANDARD,405,3908,1301,13.0,1.25,0.544,1306,10.5,1.01,0.502,1301,7.8,0.75,0.463,HIGH,Clear LOW draw advantage
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,5f,5,ALL,869,7732,2572,13.1,1.16,0.54,2588,11.0,0.98,0.507,2572,9.6,0.86,0.453,HIGH,Clear LOW draw advantage
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,5f,5,STANDARD,869,7732,2572,13.1,1.16,0.54,2588,11.0,0.98,0.507,2572,9.6,0.86,0.453,HIGH,Clear LOW draw advantage
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,6f,6,ALL,1246,12183,4052,10.9,1.06,0.511,4079,10.9,1.06,0.516,4052,9.0,0.88,0.474,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,6f,6,FAST,1,12,4,0.0,0.0,0.614,4,0.0,0.0,0.318,4,25.0,3.0,0.568,TOO_FEW,Not enough races
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,6f,6,STANDARD,1245,12171,4048,10.9,1.06,0.511,4075,10.9,1.06,0.516,4048,9.0,0.88,0.474,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,7f,7,ALL,1437,13998,4728,10.4,1.01,0.519,4542,11.3,1.1,0.511,4728,9.1,0.89,0.47,HIGH,Slight LOW draw advantage
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,7f,7,FAST,2,23,8,12.5,1.44,0.509,7,0.0,0.0,0.568,8,12.5,1.44,0.432,TOO_FEW,Not enough races
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,7f,7,STANDARD,1435,13975,4720,10.4,1.01,0.519,4535,11.4,1.1,0.511,4720,9.1,0.89,0.471,HIGH,Slight LOW draw advantage
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m½f,8.5,ALL,1190,11656,3860,9.3,0.91,0.506,3936,10.8,1.06,0.511,3860,10.6,1.03,0.483,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m½f,8.5,FAST,2,22,7,14.3,1.57,0.557,8,12.5,1.38,0.543,7,0.0,0.0,0.394,TOO_FEW,Not enough races
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m½f,8.5,STANDARD,1188,11634,3853,9.3,0.91,0.506,3928,10.8,1.06,0.511,3853,10.6,1.04,0.483,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m1½f,9.5,ALL,1008,9833,3258,9.4,0.92,0.491,3317,11.8,1.15,0.525,3258,9.5,0.93,0.484,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m1½f,9.5,STANDARD,1008,9833,3258,9.4,0.92,0.491,3317,11.8,1.15,0.525,3258,9.5,0.93,0.484,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m4f,12,ALL,724,6628,2214,9.3,0.85,0.499,2200,12.7,1.16,0.511,2214,10.9,0.99,0.491,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m4f,12,STANDARD,724,6628,2214,9.3,0.85,0.499,2200,12.7,1.16,0.511,2214,10.9,0.99,0.491,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m6f,14,ALL,264,2444,805,8.3,0.77,0.492,834,11.9,1.1,0.514,805,12.2,1.13,0.493,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m6f,14,FAST,1,8,3,0.0,0.0,0.286,2,0.0,0.0,0.429,3,33.3,2.67,0.762,TOO_FEW,Not enough races
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m6f,14,OTHER,1,11,4,0.0,0.0,0.45,3,0.0,0.0,0.367,4,25.0,2.75,0.65,TOO_FEW,Not enough races
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,1m6f,14,STANDARD,262,2425,798,8.4,0.78,0.493,829,11.9,1.11,0.515,798,12.0,1.11,0.491,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,2m½f,16.5,ALL,167,1524,503,8.5,0.78,0.494,518,13.1,1.2,0.516,503,11.1,1.02,0.49,HIGH,No meaningful draw bias
+wolverhampton,Wolverhampton,AW_FLAT,AW_FLAT,2m½f,16.5,STANDARD,167,1524,503,8.5,0.78,0.494,518,13.1,1.2,0.516,503,11.1,1.02,0.49,HIGH,No meaningful draw bias

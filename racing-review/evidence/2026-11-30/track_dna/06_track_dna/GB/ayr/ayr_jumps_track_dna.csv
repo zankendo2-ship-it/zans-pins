@@ -1,0 +1,14 @@
+course_id,course_name,country,race_code,surface,official_going,field_name,value,confidence,source_url
+ayr,Ayr,GB,JUMPS,TURF,SOFT,source_status,FETCHED,FETCH_AUDIT,https://www.horseracingbettingsites.co.uk/racecourses/ayr/
+ayr,Ayr,GB,JUMPS,TURF,SOFT,relevant_section_status,RELEVANT_SECTION_EXTRACTED,SECTION_AUDIT,https://www.horseracingbettingsites.co.uk/racecourses/ayr/
+ayr,Ayr,GB,JUMPS,TURF,SOFT,track_direction,LEFT_HANDED,HIGH,https://www.horseracingbettingsites.co.uk/racecourses/ayr/
+ayr,Ayr,GB,JUMPS,TURF,SOFT,layout_context,"Around one-and-a-half miles around and with a run-in of fully four furlongs, Ayr appears quite sweeping and galloping in nature rather than tight.",SOURCE_BACKED,https://www.horseracingbettingsites.co.uk/racecourses/ayr/
+ayr,Ayr,GB,JUMPS,TURF,SOFT,surface_context,"Track Details Ayr has both a flat track and a jump track, both being left-handed turf tracks.",SOURCE_BACKED,https://www.horseracingbettingsites.co.uk/racecourses/ayr/
+ayr,Ayr,GB,JUMPS,TURF,SOFT,distance_configuration,NOT_CONFIRMED_FOR_CONFIGURED_RACE_CODE,SOURCE_BACKED,
+ayr,Ayr,GB,JUMPS,TURF,SOFT,jumping_context,NOT_CONFIRMED_FOR_CONFIGURED_RACE_CODE,SOURCE_BACKED,
+ayr,Ayr,GB,JUMPS,TURF,SOFT,going_context,NOT_CONFIRMED_FOR_CONFIGURED_RACE_CODE,SOURCE_BACKED,
+ayr,Ayr,GB,JUMPS,TURF,SOFT,draw_context,NOT_CONFIRMED_FOR_CONFIGURED_RACE_CODE,NARRATIVE_ONLY_NOT_NUMERIC,
+ayr,Ayr,GB,JUMPS,TURF,SOFT,pace_context,NOT_CONFIRMED_FOR_CONFIGURED_RACE_CODE,NARRATIVE_ONLY_NOT_NUMERIC,
+ayr,Ayr,GB,JUMPS,TURF,SOFT,distances_described,NOT_CONFIRMED_FOR_CONFIGURED_RACE_CODE,SOURCE_BACKED,https://www.horseracingbettingsites.co.uk/racecourses/ayr/
+ayr,Ayr,GB,JUMPS,TURF,SOFT,draw_bias_numeric,"SEE_HARD_NUMBERS_SECTION (historic results, per trip)",HISTORIC_RESULTS,reports/track_stats
+ayr,Ayr,GB,JUMPS,TURF,SOFT,pace_bias_numeric,"SEE_HARD_NUMBERS_SECTION (historic results, per trip)",HISTORIC_RESULTS,reports/track_stats

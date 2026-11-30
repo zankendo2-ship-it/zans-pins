@@ -1,0 +1,5 @@
+course_id,race_code,source_url,section_status,section_label,start_line,end_line,relevant_line_count,excluded_line_count,relevant_section_file
+ayr,JUMPS,https://www.horseracingbettingsites.co.uk/racecourses/ayr/,RELEVANT_SECTION_EXTRACTED,JUMPS_SECTION,19,20,2,129,reports/track_dna/2026-11-30/03_relevant_sections/GB/ayr/ayr_jumps_relevant_section.txt
+kempton,AW_FLAT,https://www.horseracingbettingsites.co.uk/racecourses/kempton-park/,RELEVANT_SECTION_EXTRACTED,FLAT_OR_AW_SECTION,17,30,14,185,reports/track_dna/2026-11-30/03_relevant_sections/GB/kempton/kempton_aw_flat_relevant_section.txt
+plumpton,JUMPS,https://www.horseracingbettingsites.co.uk/racecourses/plumpton/,RELEVANT_SECTION_EXTRACTED,JUMPS_SECTION,14,21,8,48,reports/track_dna/2026-11-30/03_relevant_sections/GB/plumpton/plumpton_jumps_relevant_section.txt
+wolverhampton,AW_FLAT,https://www.horseracingbettingsites.co.uk/racecourses/wolverhampton/,RELEVANT_SECTION_EXTRACTED,FLAT_OR_AW_SECTION,18,25,8,67,reports/track_dna/2026-11-30/03_relevant_sections/GB/wolverhampton/wolverhampton_aw_flat_relevant_section.txt

@@ -1,0 +1,263 @@
+{
+ "date": "2026-11-30",
+ "courses": [
+  "ayr",
+  "kempton",
+  "plumpton",
+  "wolverhampton"
+ ],
+ "files": [
+  {
+   "path": "racing-review/evidence/2026-11-30/README.md",
+   "bytes": 1577,
+   "sha256": "52092d5eb5450ce89576b000c6c02bdce09799dc37ee64ed57eef8d78c1e0b4b"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/course_knowledge/ayr_jumps.md",
+   "bytes": 83516,
+   "sha256": "86b0435f23e5f8733df7b939cc83ab46956b759ace6a197589372295e37cb698"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/course_knowledge/kempton_aw.md",
+   "bytes": 59859,
+   "sha256": "f5bb78cd49e45573d1ea9eaa9b1d4936b91a473f5a8c1d12b94c30bc7e42055b"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/course_knowledge/plumpton_jumps.md",
+   "bytes": 97908,
+   "sha256": "5bc11cf363137021145af59eaf7f919379bde7fe2a344ad8f98d63dde172d760"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/course_knowledge/wolverhampton_aw.md",
+   "bytes": 68701,
+   "sha256": "dc73767ed4b878fd44c48d816e52e8347595127fe45e395ad76bc4dd04e68e5b"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/history/runner_past_runs.csv",
+   "bytes": 497908,
+   "sha256": "dde99ea5dc260ae83f5bf8079ceb3fc4d13b535e1628dc71297947da4a97ee10"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/methods/ayr/JUMPS.md",
+   "bytes": 1817,
+   "sha256": "78753b7e07eb84c49fbc14f8309c106cf318fa1a4163523cbbf148d51aee9045"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/methods/kempton/AW_FLAT.md",
+   "bytes": 7412,
+   "sha256": "88cf86cad4184c64ba0a12a24bd9ba8bbdba934db2a08d3441f6f4496cb83144"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/methods/plumpton/JUMPS.md",
+   "bytes": 3450,
+   "sha256": "9afce0cba58b2194597dfadf0409bca7c93ac639d5229f07f82c645d381f1110"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/methods/wolverhampton/AW_FLAT.md",
+   "bytes": 9432,
+   "sha256": "e38df4289ac3d8db25c5ff9de9609aea7ff20c32e9f67d6701eedbe75c6c3b25"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/racecard_data/connections.csv",
+   "bytes": 277260,
+   "sha256": "53c2e60df13b2141c19042ee58e10fda9ff350fd72f8cd1c16e37114cea05340"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/racecard_data/form_coverage.csv",
+   "bytes": 40691,
+   "sha256": "04b78828a10c26cbe916fd67bcc3027681f89a3304ce8ca15d7596c2d388e2c8"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/racecard_data/formcheck.json",
+   "bytes": 38706,
+   "sha256": "dec588d19824fa5e1f3647723a9767c120793285bf3a109cbd48d852363283ce"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/racecard_data/runners.csv",
+   "bytes": 88216,
+   "sha256": "ec9ba15116839bcbf03c1028319459fe9d39a012c23e40a6d7d60e9d2650d591"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/racecard_data/speed_pace.csv",
+   "bytes": 71044,
+   "sha256": "0cd29bd61f482d46e02d6d73dfe70f743e88b6c92d0694648d5db24d73abbc87"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/runners_evidence_prerace.csv",
+   "bytes": 500032,
+   "sha256": "e17e518f502ad46280e3a6c71c84c28e26544db88bbe8e0a0debe43340e0dc69"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/04_accepted_evidence/GB/ayr/ayr_jumps_accepted_evidence.csv",
+   "bytes": 1064,
+   "sha256": "f7dbad606059c901b8ddf1973e7f1a7c70c1d7fd1151601f155a80c48b2db310"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/04_accepted_evidence/GB/kempton/kempton_aw_flat_accepted_evidence.csv",
+   "bytes": 4006,
+   "sha256": "ad1b55379e44f2b3a5be7ccb317b88e3ba697a9db8b08e83f3e4a57dbf08daa6"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/04_accepted_evidence/GB/plumpton/plumpton_jumps_accepted_evidence.csv",
+   "bytes": 3267,
+   "sha256": "78a01f514516318e02caf920e617088134afce52ae24ff08e1cbe17493bcb101"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/04_accepted_evidence/GB/wolverhampton/wolverhampton_aw_flat_accepted_evidence.csv",
+   "bytes": 3744,
+   "sha256": "ffdf894d70d6e1785a86d446cc314c0082172c14d4ae71aabbf35b82dd5ca266"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/06_track_dna/GB/ayr/ayr_jumps_distance_profiles.csv",
+   "bytes": 2,
+   "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/06_track_dna/GB/ayr/ayr_jumps_track_dna.csv",
+   "bytes": 1927,
+   "sha256": "c3acc48e4c7130a1b0437449bee3481ea6569b69e59641a603ddbcafa4d94bf1"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/06_track_dna/GB/kempton/kempton_aw_flat_distance_profiles.csv",
+   "bytes": 743,
+   "sha256": "5efd91e389ed47139c297d5949b218c1d56e243cdf9b2ae834d2b97516b54d4d"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/06_track_dna/GB/kempton/kempton_aw_flat_track_dna.csv",
+   "bytes": 3492,
+   "sha256": "efe7a7c94591a8ecc1ecd59409408f9f4793fcb092bf9bb2955c6f0bc88ca6db"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/06_track_dna/GB/plumpton/plumpton_jumps_distance_profiles.csv",
+   "bytes": 2,
+   "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/06_track_dna/GB/plumpton/plumpton_jumps_track_dna.csv",
+   "bytes": 3166,
+   "sha256": "b05e724b0be55045d4dcd53c0850b35380f32abec37eeab12e1379734b7e00c4"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/06_track_dna/GB/wolverhampton/wolverhampton_aw_flat_distance_profiles.csv",
+   "bytes": 1005,
+   "sha256": "c5388a91ede76a427d27509880ab22ef3e52bf10913a934d661c35a275c53041"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/06_track_dna/GB/wolverhampton/wolverhampton_aw_flat_track_dna.csv",
+   "bytes": 3282,
+   "sha256": "5d49cc64b47fd5dc6cdf782e83b4fcb89774d9ad5019fe853520dbc8273964fe"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/07_race_day_notes/GB/ayr/ayr_jumps_race_day_notes.csv",
+   "bytes": 287,
+   "sha256": "ee516673521f7e3bd41100e7d70f5e8484193e4d5055b4bd12db9501b0053186"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/07_race_day_notes/GB/kempton/kempton_aw_flat_race_day_notes.csv",
+   "bytes": 314,
+   "sha256": "e60386704a9b41af4ecb2175bfd3de552a3e3220589cd8fcb2db073e9768516d"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/07_race_day_notes/GB/plumpton/plumpton_jumps_race_day_notes.csv",
+   "bytes": 305,
+   "sha256": "ad0848bdec3351bca0d504f0ff28ebe9d1a5b88e066a43eb8216a3e9b438daed"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/07_race_day_notes/GB/wolverhampton/wolverhampton_aw_flat_race_day_notes.csv",
+   "bytes": 315,
+   "sha256": "8cbcb08dbf1841166517243708557c545ed2b16f0708cb4f7d906bfe2d4fc02c"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/08_audit/accepted_evidence_2026-11-30.csv",
+   "bytes": 11550,
+   "sha256": "8ffe55d728e85d5307a2314ec1bd2e352b766c5892de3014cc0c47ffe593f17e"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/08_audit/distance_profiles_2026-11-30.csv",
+   "bytes": 1652,
+   "sha256": "5665a0debd128a27164ad56601479f8592bfd8ac19a372af5eef50b70ebac1db"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/08_audit/fetch_audit_2026-11-30.csv",
+   "bytes": 2767,
+   "sha256": "93272b205793654ab4440f6d6d999a5815e845a4f878871628e047c5a88a5baa"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/08_audit/rejected_evidence_2026-11-30.csv",
+   "bytes": 34648,
+   "sha256": "768efa5be35b0084cb99a071dcf660a669764a612b303b67851b8080aeea7409"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/08_audit/section_audit_2026-11-30.csv",
+   "bytes": 1085,
+   "sha256": "ccf5715c92252bf1a2a353915c2ac9b34551cb9d1dcf5632570a6f3aeca24b0e"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/08_audit/stage_0_2_course_quality_2026-11-30.csv",
+   "bytes": 374,
+   "sha256": "1b285d26f427a0a18d16d78549544ca414dc879bd7a3deb88f927d4d086c63fe"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/08_audit/track_dna_fields_2026-11-30.csv",
+   "bytes": 11558,
+   "sha256": "0d1da6bd329dc66c0b39ff7825f1e82f22638c1244c01b9dfc4386141a329660"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/08_audit/track_dna_status_2026-11-30.csv",
+   "bytes": 1572,
+   "sha256": "f6181285f12673d1d991c78a8896bca05932d741d3261be3aa17f47812730bac"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/09_reports/GB/ayr/ayr_jumps_track_dna_report.md",
+   "bytes": 9251,
+   "sha256": "c49ac9459a2e1458156dc0aead9001c855f7373d237dd260a8a3dea9ca4b7efd"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/09_reports/GB/kempton/kempton_aw_flat_track_dna_report.md",
+   "bytes": 9768,
+   "sha256": "eb00e996a2aed407a2a3f3220f38d4e0a4df9c82c42ead8c6f0bdaea3e661d24"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/09_reports/GB/plumpton/plumpton_jumps_track_dna_report.md",
+   "bytes": 8781,
+   "sha256": "33f543c1b3a3e6ddf03d6193580b141c43eed15bef06ed18f35681dd42d545f7"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/09_reports/GB/wolverhampton/wolverhampton_aw_flat_track_dna_report.md",
+   "bytes": 11733,
+   "sha256": "a5c6c420bbc22223356c8aa1aeb0201da6e9bf74727232e112a6f9dafbadbf88"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/10_manifest/track_dna_manifest_2026-11-30.json",
+   "bytes": 4166,
+   "sha256": "a10fadbec62581c013b008a8dda04cc46bb050b2c2c7ee3fda57f9e8520b8c18"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_dna/daily_track_dna_2026-11-30.md",
+   "bytes": 39887,
+   "sha256": "92a208f443560558f9d02534f8fa60d4428ddf9e7fed13e6baed5404230890f5"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_stats/draw_bias.csv",
+   "bytes": 11308,
+   "sha256": "c117cca76f114f008d9be36788e90104b7a4559cd733e780d735174ce49e7e99"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_stats/draw_field_bias.csv",
+   "bytes": 25209,
+   "sha256": "c503b1a20b5d16db30d0956941bdb9bb6fcc697e0cbbf7c90ffe59c18da2b924"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_stats/pace_bias.csv",
+   "bytes": 43299,
+   "sha256": "a97e619b5e37c0a9332e9ca8d413b2126ed00b55b6d41b744fc4f77975e957f6"
+  },
+  {
+   "path": "racing-review/evidence/2026-11-30/track_stats/weight_bias.csv",
+   "bytes": 26704,
+   "sha256": "afbc38cde65db48749e58be768ec70a9f8efe7b6ac7385fbbbdb087cb0fcb949"
+  }
+ ],
+ "combined_sha256": "f750b86c8741d92b73384c6f5ba233ab4f4f7c2b4d41968b51fca3aa937de951",
+ "total_bytes": 2129762
+}

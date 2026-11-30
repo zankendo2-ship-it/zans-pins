@@ -1,0 +1,5 @@
+course_id,course_name,race_code,accepted_evidence_count,quality_status,missing_dna_fields,missing_evidence_fields,warnings
+ayr,Ayr,JUMPS,3,SOURCE_LAYER_PASS_WITH_REVIEW_NOTES,jumping_context,jumping_configuration,
+kempton,Kempton,AW_FLAT,11,SOURCE_LAYER_PASS,,,
+plumpton,Plumpton,JUMPS,9,SOURCE_LAYER_PASS,,,
+wolverhampton,Wolverhampton,AW_FLAT,10,SOURCE_LAYER_PASS,,,

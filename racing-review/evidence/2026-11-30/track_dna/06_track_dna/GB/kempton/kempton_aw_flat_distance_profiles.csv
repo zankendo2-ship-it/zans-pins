@@ -1,0 +1,4 @@
+course_id,course_name,race_code,surface,distance,furlongs,evidence_count,covers,missing,quotes
+kempton,Kempton,AW_FLAT,POLYTRACK,5f,5,1,,"bends, draw, gradient, pace, stalls_or_start, straight","The inner circuit is used for races run over five furlongs, nine furlongs and ten furlongs and is pretty sharp."
+kempton,Kempton,AW_FLAT,POLYTRACK,1m1f,9,1,,"bends, draw, gradient, pace, stalls_or_start, straight","The inner circuit is used for races run over five furlongs, nine furlongs and ten furlongs and is pretty sharp."
+kempton,Kempton,AW_FLAT,POLYTRACK,1m2f,10,1,,"bends, draw, gradient, pace, stalls_or_start, straight","The inner circuit is used for races run over five furlongs, nine furlongs and ten furlongs and is pretty sharp."

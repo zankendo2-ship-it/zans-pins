@@ -1,0 +1,158 @@
+course_id,course_name,discipline,distance,furlongs,going,races,top_runners,top_win_pct,top_prb,top_ae,upper_runners,upper_win_pct,upper_prb,upper_ae,middle_runners,middle_win_pct,middle_prb,middle_ae,low_runners,low_win_pct,low_prb,low_ae,confidence,verdict,heavy_minus_light_prb,national_heavy_minus_light_prb
+ayr,Ayr,CHASE,2m½f,16.5,ALL,34,65,16.9,0.537,0.99,67,11.9,0.44,0.87,55,12.7,0.499,0.87,50,16.0,0.483,1.43,LOW,Leans towards low weights (vs national) (small sample — treat with caution),-0.002,0.034
+ayr,Ayr,CHASE,2m½f,16.5,GOOD,2,8,12.5,0.45,0.75,2,50.0,0.5,2.8,0,,,,2,0.0,0.6,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,CHASE,2m½f,16.5,SOFT,32,57,17.5,0.549,1.02,65,10.8,0.438,0.79,55,12.7,0.499,0.87,48,16.7,0.478,1.51,LOW,Leans towards low weights (vs national) (small sample — treat with caution),0.005,0.044
+ayr,Ayr,CHASE,2m4½f,20.5,ALL,44,73,13.7,0.48,0.9,130,12.3,0.5,0.95,81,9.9,0.429,0.97,80,12.5,0.442,1.28,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.054,0.036
+ayr,Ayr,CHASE,2m4½f,20.5,GOOD,4,7,0.0,0.381,0.0,12,16.7,0.577,1.35,3,33.3,0.5,3.67,8,12.5,0.467,1.01,TOO_FEW,Not enough races,,
+ayr,Ayr,CHASE,2m4½f,20.5,SOFT,40,66,15.2,0.491,1.01,118,11.9,0.492,0.91,78,9.0,0.426,0.88,72,12.5,0.439,1.32,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.059,0.036
+ayr,Ayr,CHASE,2m5½f,21.5,ALL,9,16,6.2,0.398,0.41,33,12.1,0.453,0.97,16,12.5,0.468,1.7,13,15.4,0.488,1.6,TOO_FEW,Not enough races,,
+ayr,Ayr,CHASE,2m5½f,21.5,GOOD,2,3,0.0,0.473,0.0,7,14.3,0.525,1.09,2,0.0,0.364,0.0,6,16.7,0.439,1.94,TOO_FEW,Not enough races,,
+ayr,Ayr,CHASE,2m5½f,21.5,SOFT,7,13,7.7,0.381,0.51,26,11.5,0.434,0.94,14,14.3,0.483,1.79,7,14.3,0.53,1.36,TOO_FEW,Not enough races,,
+ayr,Ayr,CHASE,3m,24,ALL,45,81,14.8,0.527,1.0,100,15.0,0.485,1.18,88,10.2,0.468,0.86,107,8.4,0.378,0.92,LOW,Top weights do better here than nationally (small sample — treat with caution),0.083,0.013
+ayr,Ayr,CHASE,3m,24,GOOD,3,7,14.3,0.45,1.27,7,14.3,0.514,1.85,5,20.0,0.485,1.32,7,0.0,0.479,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,CHASE,3m,24,SOFT,42,74,14.9,0.535,0.98,93,15.1,0.483,1.15,83,9.6,0.467,0.82,100,9.0,0.371,1.01,LOW,Top weights do better here than nationally (small sample — treat with caution),0.09,0.017
+ayr,Ayr,CHASE,3m3f,27,ALL,4,6,16.7,0.452,0.97,11,18.2,0.491,1.47,7,0.0,0.487,0.0,8,12.5,0.289,1.03,TOO_FEW,Not enough races,,
+ayr,Ayr,CHASE,3m3f,27,SOFT,4,6,16.7,0.452,0.97,11,18.2,0.491,1.47,7,0.0,0.487,0.0,8,12.5,0.289,1.03,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,5f,5,ALL,72,148,17.6,0.613,1.04,239,10.5,0.522,0.91,173,10.4,0.481,1.3,120,2.5,0.346,0.52,MEDIUM,Top weights do better here than nationally,0.154,0.07
+ayr,Ayr,FLAT,5f,5,FAST,23,41,24.4,0.647,1.23,71,12.7,0.551,0.98,43,4.7,0.354,0.6,38,5.3,0.412,0.85,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,5f,5,GOOD,33,72,13.9,0.611,0.87,113,13.3,0.517,1.19,82,8.5,0.477,1.01,48,2.1,0.335,0.52,LOW,Top weights do better here than nationally (small sample — treat with caution),0.158,0.071
+ayr,Ayr,FLAT,5f,5,SOFT,16,35,17.1,0.577,1.14,55,1.8,0.494,0.18,48,18.8,0.603,2.55,34,0.0,0.288,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,6f,6,ALL,108,226,13.3,0.559,0.93,385,11.4,0.549,1.06,285,8.8,0.455,0.99,164,5.5,0.381,1.0,MEDIUM,Top weights do better here than nationally,0.136,0.07
+ayr,Ayr,FLAT,6f,6,FAST,30,57,14.0,0.607,0.84,87,12.6,0.546,1.12,80,10.0,0.458,1.1,56,5.4,0.38,0.88,LOW,Top weights do better here than nationally (small sample — treat with caution),0.157,0.089
+ayr,Ayr,FLAT,6f,6,GOOD,44,88,12.5,0.514,0.87,162,13.0,0.577,1.09,104,7.7,0.433,0.84,48,8.3,0.36,1.59,LOW,Top weights do better here than nationally (small sample — treat with caution),0.149,0.071
+ayr,Ayr,FLAT,6f,6,SOFT,34,81,13.6,0.574,1.11,136,8.8,0.518,0.95,101,8.9,0.476,1.08,60,3.3,0.4,0.65,LOW,Leans towards top weights (vs national) (small sample — treat with caution),0.108,0.053
+ayr,Ayr,FLAT,7f,7,ALL,168,414,14.3,0.554,1.04,669,11.4,0.532,1.08,409,5.9,0.432,0.76,171,5.3,0.407,0.92,HIGH,Leans towards top weights (vs national),0.124,0.065
+ayr,Ayr,FLAT,7f,7,FAST,36,84,16.7,0.614,1.14,131,10.7,0.521,0.94,96,6.2,0.405,0.81,34,5.9,0.412,1.39,LOW,Top weights do better here than nationally (small sample — treat with caution),0.159,0.084
+ayr,Ayr,FLAT,7f,7,GOOD,71,182,15.9,0.593,1.12,286,11.9,0.514,1.15,148,4.1,0.435,0.51,67,3.0,0.331,0.52,MEDIUM,Top weights do better here than nationally,0.17,0.066
+ayr,Ayr,FLAT,7f,7,SOFT,61,148,10.8,0.472,0.86,252,11.1,0.559,1.09,165,7.3,0.446,0.98,70,7.1,0.478,1.12,MEDIUM,Typical — weight matters as much as nationally,0.054,0.049
+ayr,Ayr,FLAT,1m,8,ALL,145,330,11.5,0.538,0.87,543,10.9,0.516,1.01,342,11.7,0.481,1.29,179,4.5,0.419,0.68,MEDIUM,Typical — weight matters as much as nationally,0.077,0.065
+ayr,Ayr,FLAT,1m,8,FAST,43,91,12.1,0.508,0.77,132,9.8,0.56,0.83,95,13.7,0.452,1.43,60,10.0,0.434,1.5,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.091,0.084
+ayr,Ayr,FLAT,1m,8,GOOD,54,124,12.9,0.568,1.05,211,11.8,0.511,1.05,135,8.9,0.455,1.02,45,2.2,0.399,0.31,LOW,Leans towards top weights (vs national) (small sample — treat with caution),0.112,0.066
+ayr,Ayr,FLAT,1m,8,SOFT,48,115,9.6,0.53,0.77,200,10.5,0.492,1.1,112,13.4,0.537,1.48,74,1.4,0.42,0.22,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.032,0.049
+ayr,Ayr,FLAT,1m1f,9,ALL,3,11,18.2,0.573,1.5,10,10.0,0.45,1.61,6,0.0,0.533,0.0,6,0.0,0.417,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,1m1f,9,FAST,3,11,18.2,0.573,1.5,10,10.0,0.45,1.61,6,0.0,0.533,0.0,6,0.0,0.417,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,1m2f,10,ALL,125,294,15.0,0.558,1.08,404,11.1,0.518,0.99,298,7.0,0.461,0.78,166,9.0,0.426,1.27,MEDIUM,Typical — weight matters as much as nationally,0.095,0.066
+ayr,Ayr,FLAT,1m2f,10,FAST,29,63,12.7,0.562,0.78,78,15.4,0.541,1.19,72,9.7,0.464,1.07,32,6.2,0.361,0.93,LOW,Leans towards top weights (vs national) (small sample — treat with caution),0.139,0.088
+ayr,Ayr,FLAT,1m2f,10,GOOD,56,140,13.6,0.541,1.03,203,12.8,0.539,1.2,114,5.3,0.454,0.56,78,6.4,0.392,0.95,LOW,Leans towards top weights (vs national) (small sample — treat with caution),0.117,0.062
+ayr,Ayr,FLAT,1m2f,10,SOFT,40,91,18.7,0.58,1.38,123,5.7,0.468,0.51,112,7.1,0.466,0.83,56,14.3,0.51,1.81,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.036,0.051
+ayr,Ayr,FLAT,1m5f,13,ALL,55,107,12.1,0.495,1.03,200,10.0,0.514,0.93,153,9.8,0.52,1.01,80,8.8,0.432,1.16,LOW,Leans towards low weights (vs national) (small sample — treat with caution),0.028,0.066
+ayr,Ayr,FLAT,1m5f,13,FAST,11,24,12.5,0.471,1.08,33,18.2,0.575,1.33,26,7.7,0.508,0.64,13,0.0,0.346,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,1m5f,13,GOOD,28,53,15.1,0.532,1.13,98,11.2,0.5,1.03,79,6.3,0.519,0.73,37,10.8,0.413,1.19,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.05,0.062
+ayr,Ayr,FLAT,1m5f,13,SOFT,16,30,6.7,0.45,0.74,69,4.3,0.505,0.47,48,16.7,0.528,1.65,30,10.0,0.493,1.46,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,1m7f,15,ALL,11,22,13.6,0.527,1.07,30,10.0,0.506,0.73,24,16.7,0.536,1.34,15,6.7,0.391,0.93,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,1m7f,15,FAST,2,7,14.3,0.413,1.13,4,0.0,0.389,0.0,4,25.0,0.839,3.35,1,0.0,0.2,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,1m7f,15,GOOD,4,9,0.0,0.495,0.0,9,33.3,0.633,2.17,8,12.5,0.475,0.95,6,0.0,0.341,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,1m7f,15,SOFT,5,6,33.3,0.708,2.66,17,0.0,0.466,0.0,12,16.7,0.476,1.22,8,12.5,0.453,1.58,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,2m1½f,17.5,ALL,4,9,22.2,0.527,1.38,9,0.0,0.438,0.0,5,20.0,0.455,1.3,8,12.5,0.567,1.02,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,2m1½f,17.5,GOOD,2,3,33.3,0.619,1.63,6,0.0,0.381,0.0,3,33.3,0.625,2.23,5,0.0,0.496,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,FLAT,2m1½f,17.5,SOFT,2,6,16.7,0.481,1.19,3,0.0,0.552,0.0,2,0.0,0.2,0.0,3,33.3,0.686,1.66,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m,16,ALL,40,72,6.9,0.495,0.49,112,13.4,0.463,1.13,91,13.2,0.551,1.34,93,9.7,0.489,1.19,LOW,Low weights do better here than nationally (small sample — treat with caution),-0.041,0.039
+ayr,Ayr,HURDLE,2m,16,GOOD,7,12,8.3,0.448,0.54,19,15.8,0.437,1.49,19,10.5,0.581,1.02,13,15.4,0.532,1.69,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m,16,SOFT,33,60,6.7,0.504,0.48,93,12.9,0.468,1.07,72,13.9,0.543,1.42,80,8.8,0.482,1.09,LOW,Low weights do better here than nationally (small sample — treat with caution),-0.026,0.036
+ayr,Ayr,HURDLE,2m2f,18,ALL,1,1,0.0,0.571,0.0,0,,,,4,0.0,0.214,0.0,3,33.3,0.714,2.34,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m2f,18,SOFT,1,1,0.0,0.571,0.0,0,,,,4,0.0,0.214,0.0,3,33.3,0.714,2.34,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m3f,19,ALL,1,1,0.0,0.571,0.0,4,25.0,0.536,2.35,0,,,,3,0.0,0.286,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m3f,19,SOFT,1,1,0.0,0.571,0.0,4,25.0,0.536,2.35,0,,,,3,0.0,0.286,0.0,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m3½f,19.5,ALL,18,35,5.7,0.498,0.49,60,13.3,0.542,1.25,38,10.5,0.467,1.25,55,7.3,0.433,0.92,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m3½f,19.5,GOOD,3,6,16.7,0.296,1.64,6,16.7,0.722,0.85,3,0.0,0.389,0.0,9,11.1,0.525,1.03,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m3½f,19.5,SOFT,15,29,3.4,0.54,0.29,54,13.0,0.521,1.35,35,11.4,0.474,1.36,46,6.5,0.415,0.88,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m4½f,20.5,ALL,56,103,8.7,0.552,0.75,189,11.6,0.479,1.24,132,9.8,0.463,1.05,163,8.0,0.456,0.93,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.056,0.037
+ayr,Ayr,HURDLE,2m4½f,20.5,GOOD,10,16,6.2,0.578,0.63,30,13.3,0.545,1.29,21,4.8,0.248,0.69,34,11.8,0.516,1.03,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m4½f,20.5,SOFT,46,87,9.2,0.547,0.77,159,11.3,0.467,1.23,111,10.8,0.504,1.1,129,7.0,0.44,0.89,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.035,0.04
+ayr,Ayr,HURDLE,2m5½f,21.5,ALL,31,61,8.2,0.541,0.67,90,7.8,0.468,0.78,68,13.2,0.473,1.21,74,13.5,0.475,1.41,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.031,0.037
+ayr,Ayr,HURDLE,2m5½f,21.5,GOOD,7,13,0.0,0.568,0.0,21,4.8,0.407,0.44,17,17.6,0.458,1.64,16,18.8,0.575,2.21,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,2m5½f,21.5,SOFT,24,48,10.4,0.534,0.84,69,8.7,0.487,0.9,51,11.8,0.478,1.07,58,12.1,0.448,1.22,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,3m½f,24.5,ALL,69,137,16.1,0.526,1.37,217,10.6,0.489,0.97,168,7.1,0.478,0.79,164,7.3,0.465,0.86,MEDIUM,Typical — weight matters as much as nationally,0.036,0.036
+ayr,Ayr,HURDLE,3m½f,24.5,GOOD,15,33,12.1,0.456,1.2,48,8.3,0.504,0.77,33,12.1,0.514,1.31,35,8.6,0.511,0.88,TOO_FEW,Not enough races,,
+ayr,Ayr,HURDLE,3m½f,24.5,SOFT,54,104,17.3,0.548,1.42,169,11.2,0.485,1.02,135,5.9,0.469,0.66,129,7.0,0.452,0.85,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.056,0.033
+kempton,Kempton,AW_FLAT,5f,5,ALL,28,91,9.9,0.524,0.76,113,11.5,0.484,1.04,34,14.7,0.492,1.73,12,8.3,0.492,1.27,LOW,Low weights do better here than nationally (small sample — treat with caution),0.012,0.098
+kempton,Kempton,AW_FLAT,5f,5,STANDARD,28,91,9.9,0.524,0.76,113,11.5,0.484,1.04,34,14.7,0.492,1.73,12,8.3,0.492,1.27,LOW,Low weights do better here than nationally (small sample — treat with caution),0.012,0.098
+kempton,Kempton,AW_FLAT,6f,6,ALL,497,1553,12.9,0.545,1.02,2291,9.4,0.499,0.95,752,8.9,0.441,1.1,214,7.0,0.397,1.16,HIGH,Typical — weight matters as much as nationally,0.103,0.098
+kempton,Kempton,AW_FLAT,6f,6,STANDARD,497,1553,12.9,0.545,1.02,2291,9.4,0.499,0.95,752,8.9,0.441,1.1,214,7.0,0.397,1.16,HIGH,Typical — weight matters as much as nationally,0.103,0.098
+kempton,Kempton,AW_FLAT,7f,7,ALL,551,1767,11.8,0.547,0.99,2730,9.5,0.499,1.02,1002,7.0,0.447,0.94,221,6.3,0.382,1.07,HIGH,Typical — weight matters as much as nationally,0.109,0.102
+kempton,Kempton,AW_FLAT,7f,7,STANDARD,551,1767,11.8,0.547,0.99,2730,9.5,0.499,1.02,1002,7.0,0.447,0.94,221,6.3,0.382,1.07,HIGH,Typical — weight matters as much as nationally,0.109,0.102
+kempton,Kempton,AW_FLAT,1m,8,ALL,638,2051,12.2,0.551,1.02,3299,9.2,0.497,1.0,1129,6.6,0.444,0.98,292,4.5,0.402,0.88,HIGH,Typical — weight matters as much as nationally,0.101,0.102
+kempton,Kempton,AW_FLAT,1m,8,STANDARD,638,2051,12.2,0.551,1.02,3299,9.2,0.497,1.0,1129,6.6,0.444,0.98,292,4.5,0.402,0.88,HIGH,Typical — weight matters as much as nationally,0.101,0.102
+kempton,Kempton,AW_FLAT,1m2f,10,ALL,15,34,8.8,0.537,0.65,68,10.3,0.495,1.01,26,15.4,0.513,1.34,10,10.0,0.377,1.89,TOO_FEW,Not enough races,,
+kempton,Kempton,AW_FLAT,1m2f,10,STANDARD,15,34,8.8,0.537,0.65,68,10.3,0.495,1.01,26,15.4,0.513,1.34,10,10.0,0.377,1.89,TOO_FEW,Not enough races,,
+kempton,Kempton,AW_FLAT,1m3f,11,ALL,232,638,10.8,0.537,0.94,1174,9.1,0.504,0.95,491,10.0,0.461,1.27,117,7.7,0.431,1.17,HIGH,Typical — weight matters as much as nationally,0.074,0.097
+kempton,Kempton,AW_FLAT,1m3f,11,STANDARD,232,638,10.8,0.537,0.94,1174,9.1,0.504,0.95,491,10.0,0.461,1.27,117,7.7,0.431,1.17,HIGH,Typical — weight matters as much as nationally,0.074,0.097
+kempton,Kempton,AW_FLAT,1m4f,12,ALL,302,880,12.2,0.545,1.07,1498,9.3,0.49,0.98,587,8.7,0.483,1.03,153,3.3,0.407,0.48,HIGH,Typical — weight matters as much as nationally,0.073,0.097
+kempton,Kempton,AW_FLAT,1m4f,12,STANDARD,302,880,12.2,0.545,1.07,1498,9.3,0.49,0.98,587,8.7,0.483,1.03,153,3.3,0.407,0.48,HIGH,Typical — weight matters as much as nationally,0.073,0.097
+kempton,Kempton,AW_FLAT,2m,16,ALL,195,465,12.0,0.537,0.95,768,10.2,0.503,1.01,426,10.6,0.468,1.08,178,9.0,0.467,0.96,HIGH,Leans towards low weights (vs national),0.052,0.085
+kempton,Kempton,AW_FLAT,2m,16,STANDARD,195,465,12.0,0.537,0.95,768,10.2,0.503,1.01,426,10.6,0.468,1.08,178,9.0,0.467,0.96,HIGH,Leans towards low weights (vs national),0.052,0.085
+kempton,Kempton,CHASE,2m,16,ALL,2,2,50.0,0.583,1.78,5,0.0,0.387,0.0,6,16.7,0.567,1.61,0,,,,TOO_FEW,Not enough races,,
+kempton,Kempton,CHASE,2m,16,GOOD,1,1,0.0,0.167,0.0,2,0.0,0.167,0.0,4,25.0,0.75,2.08,0,,,,TOO_FEW,Not enough races,,
+kempton,Kempton,CHASE,2m,16,SOFT,1,1,100.0,1.0,2.36,3,0.0,0.533,0.0,2,0.0,0.2,0.0,0,,,,TOO_FEW,Not enough races,,
+kempton,Kempton,CHASE,2m2f,18,ALL,24,43,18.6,0.568,1.02,80,16.2,0.483,1.36,43,4.7,0.422,0.43,20,5.0,0.405,0.5,TOO_FEW,Not enough races,,
+kempton,Kempton,CHASE,2m2f,18,GOOD,20,36,19.4,0.538,1.08,65,16.9,0.5,1.35,37,5.4,0.45,0.49,16,0.0,0.399,0.0,TOO_FEW,Not enough races,,
+kempton,Kempton,CHASE,2m2f,18,SOFT,4,7,14.3,0.726,0.76,15,13.3,0.414,1.4,6,0.0,0.254,0.0,4,25.0,0.429,1.42,TOO_FEW,Not enough races,,
+kempton,Kempton,CHASE,2m4½f,20.5,ALL,56,121,9.1,0.472,0.65,173,13.9,0.457,1.12,115,13.9,0.493,1.34,54,9.3,0.469,0.89,LOW,Leans towards low weights (vs national) (small sample — treat with caution),-0.016,0.036
+kempton,Kempton,CHASE,2m4½f,20.5,GOOD,30,66,9.1,0.483,0.59,95,13.7,0.479,1.12,57,15.8,0.451,1.48,21,9.5,0.512,0.97,LOW,Leans towards low weights (vs national) (small sample — treat with caution),-0.001,0.034
+kempton,Kempton,CHASE,2m4½f,20.5,SOFT,26,55,9.1,0.458,0.75,78,14.1,0.429,1.12,58,12.1,0.535,1.19,33,9.1,0.441,0.84,LOW,Low weights do better here than nationally (small sample — treat with caution),-0.044,0.036
+kempton,Kempton,CHASE,3m,24,ALL,48,88,14.8,0.473,1.07,148,12.2,0.453,0.97,109,11.0,0.529,0.96,41,12.2,0.493,1.04,LOW,Low weights do better here than nationally (small sample — treat with caution),-0.048,0.013
+kempton,Kempton,CHASE,3m,24,GOOD,22,40,15.0,0.476,1.1,67,13.4,0.461,0.99,43,11.6,0.5,0.91,14,14.3,0.577,1.01,TOO_FEW,Not enough races,,
+kempton,Kempton,CHASE,3m,24,SOFT,26,48,14.6,0.47,1.04,81,11.1,0.447,0.96,66,10.6,0.548,0.99,27,11.1,0.45,1.06,LOW,Leans towards low weights (vs national) (small sample — treat with caution),-0.04,0.017
+kempton,Kempton,HURDLE,2m,16,ALL,53,111,14.4,0.529,1.06,169,13.0,0.516,1.05,112,9.8,0.458,0.96,79,5.1,0.446,0.72,LOW,Leans towards top weights (vs national) (small sample — treat with caution),0.07,0.039
+kempton,Kempton,HURDLE,2m,16,GOOD,28,60,10.0,0.5,0.78,91,16.5,0.54,1.3,57,8.8,0.435,0.8,41,4.9,0.453,0.8,LOW,Leans towards top weights (vs national) (small sample — treat with caution),0.076,0.04
+kempton,Kempton,HURDLE,2m,16,SOFT,25,51,19.6,0.563,1.36,78,9.0,0.487,0.74,55,10.9,0.483,1.17,38,5.3,0.439,0.65,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.064,0.036
+kempton,Kempton,HURDLE,2m5f,21,ALL,48,98,5.1,0.467,0.51,210,9.5,0.471,1.01,126,11.1,0.514,1.25,79,11.4,0.53,1.27,LOW,Low weights do better here than nationally (small sample — treat with caution),-0.053,0.037
+kempton,Kempton,HURDLE,2m5f,21,GOOD,24,48,2.1,0.44,0.2,99,9.1,0.443,0.87,59,16.9,0.57,1.64,26,15.4,0.63,1.52,TOO_FEW,Not enough races,,
+kempton,Kempton,HURDLE,2m5f,21,SOFT,24,50,8.0,0.493,0.83,111,9.9,0.496,1.15,67,6.0,0.466,0.78,53,9.4,0.481,1.12,TOO_FEW,Not enough races,,
+kempton,Kempton,HURDLE,3m½f,24.5,ALL,12,27,14.8,0.588,1.06,45,8.9,0.45,1.03,24,16.7,0.601,1.34,16,0.0,0.304,0.0,TOO_FEW,Not enough races,,
+kempton,Kempton,HURDLE,3m½f,24.5,GOOD,8,18,16.7,0.551,1.2,23,8.7,0.492,0.84,15,20.0,0.628,1.5,14,0.0,0.283,0.0,TOO_FEW,Not enough races,,
+kempton,Kempton,HURDLE,3m½f,24.5,SOFT,4,9,11.1,0.661,0.78,22,9.1,0.405,1.32,9,11.1,0.555,1.02,2,0.0,0.455,0.0,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,2m1f,17,ALL,26,38,21.1,0.486,1.1,43,9.3,0.42,0.58,30,16.7,0.551,1.12,70,12.9,0.444,1.22,LOW,Low weights do better here than nationally (small sample — treat with caution),-0.045,0.034
+plumpton,Plumpton,CHASE,2m1f,17,FAST,1,1,0.0,0.2,0.0,1,0.0,0.0,0.0,3,33.3,0.733,2.85,1,0.0,0.6,0.0,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,2m1f,17,GOOD,9,14,14.3,0.56,0.86,16,12.5,0.399,0.71,10,20.0,0.552,1.46,22,13.6,0.392,1.21,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,2m1f,17,SOFT,16,23,26.1,0.454,1.24,26,7.7,0.449,0.51,17,11.8,0.518,0.73,47,12.8,0.466,1.33,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,2m3½f,19.5,ALL,56,89,18.0,0.516,1.11,129,12.4,0.436,0.88,85,10.6,0.48,0.84,127,11.8,0.461,1.18,LOW,Leans towards low weights (vs national) (small sample — treat with caution),0.005,0.036
+plumpton,Plumpton,CHASE,2m3½f,19.5,FAST,4,6,16.7,0.348,0.91,4,25.0,0.629,1.07,7,0.0,0.543,0.0,11,18.2,0.478,1.94,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,2m3½f,19.5,GOOD,24,39,23.1,0.561,1.46,49,12.2,0.443,0.79,31,9.7,0.466,0.74,54,11.1,0.424,0.97,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,2m3½f,19.5,SOFT,28,44,13.6,0.498,0.84,76,11.8,0.422,0.93,47,12.8,0.48,1.06,62,11.3,0.49,1.27,LOW,Low weights do better here than nationally (small sample — treat with caution),-0.025,0.036
+plumpton,Plumpton,CHASE,2m4f,20,ALL,1,1,0.0,0.0,0.0,1,0.0,0.0,0.0,4,25.0,0.75,1.65,1,0.0,0.0,0.0,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,2m4f,20,GOOD,1,1,0.0,0.0,0.0,1,0.0,0.0,0.0,4,25.0,0.75,1.65,1,0.0,0.0,0.0,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,3m1½f,25.5,ALL,59,97,20.6,0.47,1.29,145,17.2,0.519,1.19,85,12.9,0.509,1.01,106,2.8,0.367,0.26,LOW,Leans towards top weights (vs national) (small sample — treat with caution),0.056,0.013
+plumpton,Plumpton,CHASE,3m1½f,25.5,FAST,1,2,0.0,0.5,0.0,0,,,,4,25.0,0.583,2.31,1,0.0,0.0,0.0,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,3m1½f,25.5,GOOD,21,31,19.4,0.53,1.12,55,20.0,0.491,1.32,26,3.8,0.567,0.28,37,8.1,0.355,0.79,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,3m1½f,25.5,SOFT,37,64,21.9,0.44,1.44,90,15.6,0.536,1.1,55,16.4,0.476,1.29,68,0.0,0.378,0.0,LOW,Leans towards top weights (vs national) (small sample — treat with caution),0.061,0.017
+plumpton,Plumpton,CHASE,3m4½f,28.5,ALL,11,21,14.3,0.535,1.31,32,12.5,0.422,1.39,15,6.7,0.408,0.59,49,6.1,0.46,0.72,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,3m4½f,28.5,GOOD,2,3,0.0,0.556,0.0,7,28.6,0.54,2.85,3,0.0,0.407,0.0,7,0.0,0.46,0.0,TOO_FEW,Not enough races,,
+plumpton,Plumpton,CHASE,3m4½f,28.5,SOFT,9,18,16.7,0.532,1.5,25,8.0,0.388,0.92,12,8.3,0.408,0.73,42,7.1,0.46,0.87,TOO_FEW,Not enough races,,
+plumpton,Plumpton,HURDLE,2m,16,ALL,95,165,14.5,0.516,1.05,235,9.8,0.503,0.83,195,13.8,0.523,1.16,242,8.7,0.444,1.0,MEDIUM,Typical — weight matters as much as nationally,0.026,0.039
+plumpton,Plumpton,HURDLE,2m,16,FAST,4,6,0.0,0.412,0.0,5,20.0,0.732,1.53,12,16.7,0.544,1.78,12,8.3,0.397,0.77,TOO_FEW,Not enough races,,
+plumpton,Plumpton,HURDLE,2m,16,GOOD,30,51,15.7,0.492,1.25,69,10.1,0.484,0.8,70,12.9,0.557,1.0,75,8.0,0.439,1.04,LOW,Leans towards low weights (vs national) (small sample — treat with caution),-0.01,0.04
+plumpton,Plumpton,HURDLE,2m,16,SOFT,61,108,14.8,0.534,1.02,161,9.3,0.504,0.81,113,14.2,0.5,1.22,155,9.0,0.45,1.01,MEDIUM,Typical — weight matters as much as nationally,0.044,0.036
+plumpton,Plumpton,HURDLE,2m1½f,17.5,ALL,8,18,11.1,0.443,0.96,19,10.5,0.442,0.78,27,7.4,0.444,0.87,16,12.5,0.443,1.91,TOO_FEW,Not enough races,,
+plumpton,Plumpton,HURDLE,2m1½f,17.5,GOOD,7,17,11.8,0.469,0.98,15,13.3,0.519,0.95,21,4.8,0.385,0.55,16,12.5,0.443,1.91,TOO_FEW,Not enough races,,
+plumpton,Plumpton,HURDLE,2m1½f,17.5,SOFT,1,1,0.0,0.0,0.0,4,0.0,0.15,0.0,6,16.7,0.65,2.04,0,,,,TOO_FEW,Not enough races,,
+plumpton,Plumpton,HURDLE,2m2f,18,ALL,1,2,50.0,0.938,2.82,2,0.0,0.375,0.0,3,0.0,0.208,0.0,2,0.0,0.625,0.0,TOO_FEW,Not enough races,,
+plumpton,Plumpton,HURDLE,2m2f,18,GOOD,1,2,50.0,0.938,2.82,2,0.0,0.375,0.0,3,0.0,0.208,0.0,2,0.0,0.625,0.0,TOO_FEW,Not enough races,,
+plumpton,Plumpton,HURDLE,2m4½f,20.5,ALL,93,178,11.8,0.485,0.87,270,13.0,0.491,1.06,192,9.4,0.516,0.9,187,10.2,0.438,1.21,MEDIUM,Typical — weight matters as much as nationally,0.011,0.037
+plumpton,Plumpton,HURDLE,2m4½f,20.5,FAST,2,2,0.0,0.22,0.0,4,0.0,0.424,0.0,3,0.0,0.611,0.0,10,20.0,0.553,3.39,TOO_FEW,Not enough races,,
+plumpton,Plumpton,HURDLE,2m4½f,20.5,GOOD,42,75,9.3,0.484,0.65,108,16.7,0.504,1.28,80,11.2,0.549,1.08,102,7.8,0.422,0.9,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.008,0.036
+plumpton,Plumpton,HURDLE,2m4½f,20.5,SOFT,49,101,13.9,0.492,1.07,158,10.8,0.484,0.93,109,8.3,0.489,0.8,75,12.0,0.444,1.43,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.021,0.04
+plumpton,Plumpton,HURDLE,3m1f,25,ALL,69,136,12.5,0.514,0.9,158,13.3,0.498,1.11,131,12.2,0.476,1.08,176,8.5,0.432,0.9,MEDIUM,Typical — weight matters as much as nationally,0.052,0.036
+plumpton,Plumpton,HURDLE,3m1f,25,FAST,1,1,0.0,0.333,0.0,2,0.0,0.333,0.0,1,0.0,0.833,0.0,3,33.3,0.556,4.65,TOO_FEW,Not enough races,,
+plumpton,Plumpton,HURDLE,3m1f,25,GOOD,31,65,15.4,0.57,1.06,71,14.1,0.497,1.35,61,6.6,0.428,0.65,93,7.5,0.428,0.88,LOW,Top weights do better here than nationally (small sample — treat with caution),0.105,0.039
+plumpton,Plumpton,HURDLE,3m1f,25,SOFT,37,70,10.0,0.465,0.76,85,12.9,0.502,1.0,69,17.4,0.512,1.44,80,8.8,0.433,0.83,LOW,Typical — weight matters as much as nationally (small sample — treat with caution),0.011,0.033
+wolverhampton,Wolverhampton,AW_FLAT,5f,5,ALL,498,1445,13.5,0.539,0.96,1921,12.2,0.509,1.12,849,6.8,0.448,0.84,254,4.3,0.39,0.74,HIGH,Typical — weight matters as much as nationally,0.105,0.098
+wolverhampton,Wolverhampton,AW_FLAT,5f,5,STANDARD,498,1445,13.5,0.539,0.96,1921,12.2,0.509,1.12,849,6.8,0.448,0.84,254,4.3,0.39,0.74,HIGH,Typical — weight matters as much as nationally,0.105,0.098
+wolverhampton,Wolverhampton,AW_FLAT,6f,6,ALL,664,2040,13.2,0.541,1.04,3086,9.5,0.501,0.97,1213,7.5,0.454,1.04,262,4.6,0.38,0.84,HIGH,Typical — weight matters as much as nationally,0.104,0.098
+wolverhampton,Wolverhampton,AW_FLAT,6f,6,FAST,1,5,20.0,0.655,1.56,7,0.0,0.39,0.0,0,,,,0,,,,TOO_FEW,Not enough races,,
+wolverhampton,Wolverhampton,AW_FLAT,6f,6,STANDARD,663,2035,13.2,0.541,1.03,3079,9.5,0.502,0.97,1213,7.5,0.454,1.04,262,4.6,0.38,0.84,HIGH,Typical — weight matters as much as nationally,0.105,0.098
+wolverhampton,Wolverhampton,AW_FLAT,7f,7,ALL,741,2273,13.1,0.549,1.01,3570,9.5,0.497,0.98,1142,7.8,0.447,1.06,297,5.7,0.378,1.05,HIGH,Typical — weight matters as much as nationally,0.111,0.102
+wolverhampton,Wolverhampton,AW_FLAT,7f,7,FAST,2,7,0.0,0.518,0.0,11,18.2,0.598,1.91,5,0.0,0.26,0.0,0,,,,TOO_FEW,Not enough races,,
+wolverhampton,Wolverhampton,AW_FLAT,7f,7,STANDARD,739,2266,13.2,0.549,1.01,3559,9.5,0.496,0.98,1137,7.8,0.447,1.07,297,5.7,0.378,1.05,HIGH,Typical — weight matters as much as nationally,0.11,0.102
+wolverhampton,Wolverhampton,AW_FLAT,1m½f,8.5,ALL,629,1857,13.6,0.556,1.06,2950,9.6,0.496,0.97,1182,6.6,0.445,0.93,304,5.9,0.417,1.14,HIGH,Typical — weight matters as much as nationally,0.095,0.102
+wolverhampton,Wolverhampton,AW_FLAT,1m½f,8.5,STANDARD,629,1857,13.6,0.556,1.06,2950,9.6,0.496,0.97,1182,6.6,0.445,0.93,304,5.9,0.417,1.14,HIGH,Typical — weight matters as much as nationally,0.095,0.102
+wolverhampton,Wolverhampton,AW_FLAT,1m1½f,9.5,ALL,583,1681,13.7,0.543,1.02,2750,10.3,0.512,1.04,1040,6.2,0.427,0.87,216,2.8,0.366,0.56,HIGH,Leans towards top weights (vs national),0.131,0.097
+wolverhampton,Wolverhampton,AW_FLAT,1m1½f,9.5,STANDARD,583,1681,13.7,0.543,1.02,2750,10.3,0.512,1.04,1040,6.2,0.427,0.87,216,2.8,0.366,0.56,HIGH,Leans towards top weights (vs national),0.131,0.097
+wolverhampton,Wolverhampton,AW_FLAT,1m4f,12,ALL,424,1123,12.9,0.534,0.96,1806,11.8,0.514,1.12,744,7.9,0.452,0.85,208,3.4,0.374,0.55,HIGH,Typical — weight matters as much as nationally,0.111,0.097
+wolverhampton,Wolverhampton,AW_FLAT,1m4f,12,STANDARD,424,1123,12.9,0.534,0.96,1806,11.8,0.514,1.12,744,7.9,0.452,0.85,208,3.4,0.374,0.55,HIGH,Typical — weight matters as much as nationally,0.111,0.097
+wolverhampton,Wolverhampton,AW_FLAT,1m6f,14,ALL,183,419,13.6,0.549,1.0,705,11.9,0.512,1.09,435,7.6,0.461,0.82,154,5.8,0.421,1.0,HIGH,Typical — weight matters as much as nationally,0.089,0.085
+wolverhampton,Wolverhampton,AW_FLAT,1m6f,14,FAST,1,1,0.0,0.571,0.0,5,20.0,0.629,1.49,1,0.0,0.286,0.0,1,0.0,0.0,0.0,TOO_FEW,Not enough races,,
+wolverhampton,Wolverhampton,AW_FLAT,1m6f,14,OTHER,1,2,0.0,0.6,0.0,2,0.0,0.8,0.0,5,20.0,0.32,4.29,2,0.0,0.55,0.0,TOO_FEW,Not enough races,,
+wolverhampton,Wolverhampton,AW_FLAT,1m6f,14,STANDARD,181,416,13.7,0.549,1.01,698,11.9,0.51,1.09,429,7.5,0.463,0.81,151,6.0,0.422,1.02,HIGH,Typical — weight matters as much as nationally,0.087,0.085
+wolverhampton,Wolverhampton,AW_FLAT,2m½f,16.5,ALL,98,224,17.9,0.617,1.32,363,8.8,0.483,0.78,231,9.1,0.447,1.03,91,5.5,0.417,0.75,MEDIUM,Leans towards top weights (vs national),0.118,0.085
+wolverhampton,Wolverhampton,AW_FLAT,2m½f,16.5,STANDARD,98,224,17.9,0.617,1.32,363,8.8,0.483,0.78,231,9.1,0.447,1.03,91,5.5,0.417,0.75,MEDIUM,Leans towards top weights (vs national),0.118,0.085
