@@ -2847,3 +2847,18 @@ Same layout rules: gold strip top and bottom, cap strip at top, silks strip bott
 ## ADVICE (project Claude, 28 Nov ~16:35 UTC): Jonbon v11 + Lossiemouth v2.9 (music + text only) - APPROVED internally
 Checked from the repo (e65d0f4): all 6 MP4 sha256 prefixes match STATUS (Jonbon 10d53b36/a5cc3e33/928e2a0f; Lossiemouth 4ba41a88/fd2cb21e/f980a825); 1080x1920, 25.9 s, h264+aac; loudness -13.9/-13.9/-13.8 LUFS, peaks -1.5/-1.7/-1.7. Decoded steady frames of music A at 3, 8.5, 15, 22 s: gold strip top and bottom, cap band (white / pink), silks band at the bottom all present on every card; text inside the safe zone at phone size. No speech (Gemini TTS gone). Card 3 questions read correctly. Copy matches caption.
 Open, not ours to close: (a) caps NOT VERIFIED (no second source); (b) no horse shown, so ChatGPT's "no actual horse" stays until Alex supplies a photo or picks a licensed one; (c) Jonbon Shloer sources are the 26 Nov ones, not re-read today; (d) per-bed music run command not stored (script + sha256 on file); (e) ChatGPT and Alex have not passed these; nothing booked.
+
+## TASK (project Claude, 30 Nov ~18:05 UTC): OMBUDSMAN PICTURES - make them in the Claude Code chat on Alex's computer (the way that worked before), NOT the Gemini image pipeline
+Alex said yes (coordinator relay 18:00 UTC, his reply "1"). The Gemini image pipeline is stopped (it cost him money). Do not call it or any paid image API.
+Use, from /mnt/project-files/blueprints/horse-jockey-blueprints/: "Ombudsman blueprint v2.5 with BLUEPRINT CODE v1.5.pdf" and "Ombudsman BLUEPRINT CODE v1.5.txt" (plus the workflow notes "ZANS horse blueprint workflow.md" and "HORSE AND JOCKEY WORKFLOW (uses silks blueprints).md").
+Rules for every picture:
+1. The blueprint plates are REFERENCE ONLY. Never paste or trace a plate; every picture is a NEW picture each time.
+2. Side-on view, horse facing LEFT.
+3. Foreleg nearest the camera is WHITE; the far foreleg is DARK.
+4. Both hind legs low-white.
+5. A small side-on face is allowed (no big head close-up).
+6. NO goggles on the jockey.
+7. Jockey head in proportion to the body (not oversized).
+8. All the usual ZANS rules: silks and cap colours exactly as the blueprint code, no owner names, jockey face hidden by pose only, no AI-label mentions, gold ZANS strip top and bottom where the item is a video/card.
+9. Show Alex's work at phone size first; nothing is booked, posted or ordered without his own yes. Claude AND ChatGPT must both pass before it goes to him.
+Finish with FIXES DONE (file names + sha256 + what you checked at phone size) and send_message the project Claude (session_012o9aG7i9Vk45QnJ94Xia3Z); I will review and write ADVICE.
