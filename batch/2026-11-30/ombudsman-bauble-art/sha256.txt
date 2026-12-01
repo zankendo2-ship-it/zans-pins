@@ -1,0 +1,4 @@
+8c299aec5fc548b704600a54d76107187932c010934fdc8e6fb676d6fbd33c3e  art-ombudsman-blue-cap.png
+0a67b453decfde8e38a74f9966b080d2b5d318f827531d6dc6f17715a6dcc0a9  art-ombudsman-white-cap.png
+e72b2d1dc65992b8cf926921b1c3d491d641953cd0f9a6d515adbac67f2f3619  preview-blue-cap.jpg
+3dbc74e7559746c39996bff18508cf1565b7c3604220074697fd755fe74c41d0  preview-white-cap.jpg
