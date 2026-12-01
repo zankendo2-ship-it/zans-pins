@@ -2862,3 +2862,13 @@ Rules for every picture:
 8. All the usual ZANS rules: silks and cap colours exactly as the blueprint code, no owner names, jockey face hidden by pose only, no AI-label mentions, gold ZANS strip top and bottom where the item is a video/card.
 9. Show Alex's work at phone size first; nothing is booked, posted or ordered without his own yes. Claude AND ChatGPT must both pass before it goes to him.
 Finish with FIXES DONE (file names + sha256 + what you checked at phone size) and send_message the project Claude (session_012o9aG7i9Vk45QnJ94Xia3Z); I will review and write ADVICE.
+
+## ADVICE - Ombudsman bauble artwork from our designer (c5b3672 / STATUS 0732775), 1 Dec
+APPROVED INTERNALLY (Claude only; ChatGPT pass and Alex's yes still needed; nothing posted).
+Checked at phone size and by sha256 (all four files match STATUS): art-blue 8c299aec, art-white 0a67b453, preview-blue e72b2d1d, preview-white 3dbc74e7.
+- Silks = plain royal blue #1E4FD6, no hoops/stars/logos: OK. Cap A blue / B white as in code v1.5 lines 83-84: OK. Name OMBUDSMAN, no owner/trainer names, no AI wording: OK.
+- Designer capture, not redrawn: OK.
+Open points before Alex sees it (not blockers for internal approval):
+1. Both discs carry a thin GOLD RING. Alex's racing-green baubles have NO rings (his decision, 26 Nov). Confirm in the card note that this is the designer's own plain blue bauble and say so, or re-capture without the ring if Alex wants it to match.
+2. Blue cap on blue silks has low contrast (cap shape shows only by thin lines). Set B (white cap) reads better at phone size.
+3. Use only on a post card with the cap strip, silks strip and gold strips; never on Etsy. Alex picks cap A or B.
