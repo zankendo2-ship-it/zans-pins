@@ -1,0 +1,60 @@
+date,race_name,dist,going,ran,pos,horse,age,jockey,trainer,sp,or,src
+2015-12-26,williamhill.com Christmas Hurdle,2m,Good To Soft,5,1,Faugheen (IRE),7,R Walsh,W P Mullins,1/4F,171,kaggle
+2015-12-26,williamhill.com Christmas Hurdle,2m,Good To Soft,5,2,The New One (IRE),7,Noel Fehily,Nigel Twiston-Davies,6/1,162,kaggle
+2015-12-26,williamhill.com Christmas Hurdle,2m,Good To Soft,5,3,Hargam (FR),4,Barry Geraghty,Nicky Henderson,16/1,155,kaggle
+2015-12-26,williamhill.com Christmas Hurdle,2m,Good To Soft,5,4,Old Guard (GB),4,Sam Twiston-Davies,Paul Nicholls,8/1,157,kaggle
+2015-12-26,williamhill.com Christmas Hurdle,2m,Good To Soft,5,5,Sign Of A Victory (IRE),6,Andrew Tinkler,Nicky Henderson,25/1,154,kaggle
+2016-12-26,32Red.com Christmas Hurdle,2m,Good,5,1,Yanworth (GB),6,Barry Geraghty,Alan King,5/4F,157,kaggle
+2016-12-26,32Red.com Christmas Hurdle,2m,Good,5,2,The New One (IRE),8,Sam Twiston-Davies,Nigel Twiston-Davies,13/8,167,kaggle
+2016-12-26,32Red.com Christmas Hurdle,2m,Good,5,3,Chtibello (FR),5,Harry Skelton,Dan Skelton,14/1,145,kaggle
+2016-12-26,32Red.com Christmas Hurdle,2m,Good,5,4,My Tent Or Yours (IRE),9,Noel Fehily,Nicky Henderson,4/1,155,kaggle
+2016-12-26,32Red.com Christmas Hurdle,2m,Good,5,5,Gray Wolf River (GB),5,Daniel Hiskett,Richard Harper,100/1,63,kaggle
+2017-12-26,Unibet Christmas Hurdle,2m,Soft,4,1,Buveur DAir (FR),6,Barry Geraghty,Nicky Henderson,2/11F,169,kaggle
+2017-12-26,Unibet Christmas Hurdle,2m,Soft,4,2,The New One (IRE),9,Sam Twiston-Davies,Nigel Twiston-Davies,5/1,163,kaggle
+2017-12-26,Unibet Christmas Hurdle,2m,Soft,4,3,Mohaayed (GB),5,Harry Skelton,Dan Skelton,20/1,139,kaggle
+2017-12-26,Unibet Christmas Hurdle,2m,Soft,4,4,Chesterfield (IRE),7,Noel Fehily,Seamus Mullins,33/1,146,kaggle
+2018-12-26,Unibet Christmas Hurdle,2m,Good To Soft,5,1,Verdana Blue (IRE),6,Nico de Boinville,Nicky Henderson,11/2,152,kaggle
+2018-12-26,Unibet Christmas Hurdle,2m,Good To Soft,5,2,Buveur DAir (FR),7,Barry Geraghty,Nicky Henderson,1/4F,172,kaggle
+2018-12-26,Unibet Christmas Hurdle,2m,Good To Soft,5,3,If The Cap Fits (IRE),6,Noel Fehily,Harry Fry,7/1,150,kaggle
+2018-12-26,Unibet Christmas Hurdle,2m,Good To Soft,5,4,Global Citizen (IRE),6,David Bass,Ben Pauling,11/1,150,kaggle
+2018-12-26,Unibet Christmas Hurdle,2m,Good To Soft,5,5,Boite (IRE),8,Gavin Sheehan,Warren Greatrex,66/1,140,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,1,Epatante (FR),5,Barry Geraghty,Nicky Henderson,2/1J,150,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,2,Silver Streak (IRE),6,Adam Wedge,Evan Williams,11/1,154,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,3,Ballyandy (GB),8,Sam Twiston-Davies,Nigel Twiston-Davies,14/1,154,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,4,Verdana Blue (IRE),7,Jeremiah McGrath,Nicky Henderson,7/1,162,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,5,Chtibello (FR),8,Harry Skelton,Dan Skelton,10/1,157,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,6,Quick Grabim (IRE),7,Paddy Brennan,Fergal OBrien,50/1,150,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,7,Elixir De Nutz (FR),5,Robbie Power,Colin Tizzard,14/1,150,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,PU,Fusil Raffles (FR),4,Nico de Boinville,Nicky Henderson,2/1J,152,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,PU,Getaway Trump (IRE),6,Harry Cobden,Paul Nicholls,16/1,155,kaggle
+2019-12-26,Ladbrokes Christmas Hurdle,2m,Soft,10,PU,Big Blue (GB),7,Jonathan Burke,Ciaron Maher & David Eustace,40/1,–,kaggle
+2020-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good To Soft,5,1,Silver Streak (IRE),7,Adam Wedge,Evan Williams,13/2,158,kaggle
+2020-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good To Soft,5,2,Epatante (FR),6,Aidan Coleman,Nicky Henderson,1/5F,162,kaggle
+2020-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good To Soft,5,3,Ballyandy (GB),9,Sam Twiston-Davies,Nigel Twiston-Davies,16/1,157,kaggle
+2020-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good To Soft,5,4,Floressa (FR),5,Jeremiah McGrath,Nicky Henderson,22/1,144,kaggle
+2020-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good To Soft,5,5,Diego Du Charmil (FR),8,Harry Cobden,Paul Nicholls,50/1,148,kaggle
+2021-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,1,Epatante (FR),7,Nico de Boinville,Nicky Henderson,4/5F,153,kaggle
+2021-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,2,Glory And Fortune (IRE),6,Stan Sheppard,Tom Lacey,28/1,140,kaggle
+2021-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,3,Soaring Glory (IRE),6,Jonjo ONeill Jr,Jonjo ONeill,17/2,149,kaggle
+2021-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,4,Tritonic (GB),4,A P Heskin,Alan King,4/1,147,kaggle
+2021-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,5,Not So Sleepy (GB),9,Jonathan Burke,Hughie Morrison,4/1,160,kaggle
+2022-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,1,Constitution Hill (GB),5,Nico de Boinville,Nicky Henderson,1/7F,173,kaggle
+2022-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,2,Epatante (FR),8,Aidan Coleman,Nicky Henderson,7/1,154,kaggle
+2022-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,3,Highway One O Two (IRE),7,Jamie Moore,Chris Gordon,50/1,143,kaggle
+2022-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,4,Sceau Royal (FR),10,Sam Twiston-Davies,Alan King,20/1,156,kaggle
+2022-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Soft,5,PU,Metier (IRE),6,Jonathan Burke,Harry Fry,40/1,144,kaggle
+2023-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good,5,1,Constitution Hill (GB),6,Nico de Boinville,Nicky Henderson,1/12F,175,kaggle
+2023-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good,5,2,Rubaud (FR),5,Harry Cobden,Paul Nicholls,15/2,149,kaggle
+2023-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good,5,3,First Street (GB),6,Sam Twiston-Davies,Nicky Henderson,33/1,141,kaggle
+2023-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good,5,4,Black Poppy (GB),7,Brendan Powell,Kerry Lee,50/1,130,kaggle
+2023-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good,5,5,Sceau Royal (FR),11,Tom Bellamy,Alan King,50/1,145,kaggle
+2024-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good,4,1,Constitution Hill (GB),7,Nico de Boinville,Nicky Henderson,5/6F,175,kaggle
+2024-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good,4,2,Lossiemouth (FR),5,Paul Townend,W P Mullins,11/8,160,kaggle
+2024-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good,4,3,Burdett Road (GB),4,Harry Cobden,James Owen,16/1,142,kaggle
+2024-12-26,Ladbrokes Christmas Hurdle  (GBB Race),2m,Good,4,4,Lump Sum (FR),6,Dylan Johnston,Sam Thomas,33/1,144,kaggle
+2025-12-26,Ladbrokes Christmas Hurdle (GBB Race),2m,Good,6,1,Sir Gino (FR),5,Nico de Boinville,Nicky Henderson,4/7F,163,kaggle
+2025-12-26,Ladbrokes Christmas Hurdle (GBB Race),2m,Good,6,2,Golden Ace (GB),7,Lorcan Williams,Jeremy Scott,5/1,152,kaggle
+2025-12-26,Ladbrokes Christmas Hurdle (GBB Race),2m,Good,6,3,Rubaud (FR),7,Harry Cobden,Paul Nicholls,16/1,149,kaggle
+2025-12-26,Ladbrokes Christmas Hurdle (GBB Race),2m,Good,6,4,Celtic Dino (FR),6,Dylan Johnston,Sam Thomas,4/1,147,kaggle
+2025-12-26,Ladbrokes Christmas Hurdle (GBB Race),2m,Good,6,5,Tripoli Flyer (IRE),6,Jonathan Burke,Fergal OBrien,28/1,140,kaggle
+2025-12-26,Ladbrokes Christmas Hurdle (GBB Race),2m,Good,6,6,Give It To Me Oj (GB),4,Caoilin Quinn,Gary & Josh Moore,50/1,141,kaggle
