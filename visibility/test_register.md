@@ -166,3 +166,11 @@ Product clicks, orders, revenue attributable to T2: UNAVAILABLE (no UTM/attribut
 - PR #45 (ChatGPT draft, global slot and settlement gating): head 9c90a196 had 168 pass / 2 fail (retro refusal message, settlement-marker test); correction 2cce2969 gives 170 pass (re-run here 04:26 UTC). Still REVISE, DRAFT, unmerged, inactive. Open: private Claude correction route and receipt, sha256 byte verification, per-listing result IDs, 64-hex racing fingerprint. PR #42 (rounds input) to be integrated with #45 after Alex decides one global paid slot; per-route slots not restored.
 - Racing handoff (racing-review/2026-11-27.json) and daily manifest absent at 04:14 and 04:26 UTC; window is future (08:50 UK), not a miss yet.
 - Metrics unchanged, no creative-attributed sales. No Etsy edits, bookings, paid calls or merges.
+
+## T2 7-day reading (Metricool analytics read 1 Dec 2026, about 7 days after the 24 Nov 12:30 UK post)
+- TikTok 7711714549145062678: 186 views (24h 172, 48h 177), 18 likes (24h 10, 48h 13), 0 shares. That is -23% against the gift median of 241. Reach, full-watch rate, average watch time and traffic source: UNAVAILABLE (not returned). The 18 likes are the most of any TikTok in the 18 Nov-1 Dec read.
+- YouTube Short lCs0-ObXqJY: 35 views (48h: 34), other returned fields 0. Watch time and completion: UNAVAILABLE.
+- Pinterest 1105211564844688702: 0 across all returned fields. Every pin since 19 Nov reads 0, so the feed is probably not reporting. UNAVAILABLE, not a true zero.
+- Product clicks, orders and revenue attributable to T2: UNAVAILABLE (no attribution path; TikTok bio has no link).
+- Other TikToks in the same read (views): 663, 589, 578, 518, 570, 410, 264, 233, 233, 245, 192, 165, 686 and 139 (Conny story, 24 Nov 18:09). Story median 188 kept separate, not compared; compared against the gift median 241 only.
+- Metricool column order assumed as in earlier readings (views, likes, shares). No creative-attributed sales available; no causality claim.
