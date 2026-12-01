@@ -65,10 +65,3 @@ jobs:
 
             core.info(JSON.stringify(report, null, 2));
             core.setOutput("report", JSON.stringify(report));
-
-      - name: Save monitoring report
-        uses: actions/upload-artifact@v4
-        with:
-          name: kempton-monitor-${{ github.run_id }}
-          path: ${{ runner.temp }}/kempton-monitor.json
-          if-no-files-found: ignore
