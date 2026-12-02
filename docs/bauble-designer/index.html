@@ -813,7 +813,9 @@ function capTop(cap, hoop, kind) {           // Cap A (Alex 5 Nov): plain cap, s
   const hoops = hoop && kind === 'rings' ? `<ellipse cx="${R}" cy="112" rx="170" ry="62" fill="none" stroke="${hoop}" stroke-width="20"/><ellipse cx="${R}" cy="112" rx="62" ry="22" fill="none" stroke="${hoop}" stroke-width="18"/>` : hoop ? `<defs><clipPath id="crownclip"><path d="M0,0 H${W} V${by - 40} Q${R},${by + 25} 0,${by - 40} Z"/></clipPath></defs><g clip-path="url(#crownclip)"><rect x="0" y="82" width="${W}" height="34" fill="${hoop}"/><rect x="0" y="146" width="${W}" height="34" fill="${hoop}"/></g>` : '';
   return crown + hoops + seams + shine + `<circle cx="${R}" cy="30" r="24" fill="${dark}"/>` + edge + peak;
 }
-function logoTab(cy, w) { return `<rect x="${R - w / 2 - 8}" y="${f1(cy - w * 0.0667 - 6)}" width="${w + 16}" height="${f1(w * 0.1333 + 12)}" rx="7" opacity="0.92" fill="${CREAM}"/><image href="${LOGO_WIDE}" x="${R - w / 2}" y="${f1(cy - w * 0.0667)}" width="${w}" height="${f1(w * 0.1333)}"/>`; }
+// Alex 2 Dec 2026: no ZANS RACING TOOLS badge on ceramic (tiny text blurs). OPT-IN, live default unchanged: open the designer with ?nobadge=1, or call ZANSBauble.setBadge(false).
+let BADGE = !/[?&]nobadge=1\b/.test(location.search);
+function logoTab(cy, w) { if (!BADGE) return ''; return `<rect x="${R - w / 2 - 8}" y="${f1(cy - w * 0.0667 - 6)}" width="${w + 16}" height="${f1(w * 0.1333 + 12)}" rx="7" opacity="0.92" fill="${CREAM}"/><image href="${LOGO_WIDE}" x="${R - w / 2}" y="${f1(cy - w * 0.0667)}" width="${w}" height="${f1(w * 0.1333)}"/>`; }
 const LU = 180, LTOP = 282; // big cross unit + top (the upright starts at the cap peak)
 function lorraineBig(c1, c2, plate) { // Alex 22 Nov, pixel-measured from his reference silks: upright u, height 3.41u; top bar 1.88u x 0.56u at 0.725u; lower bar 2.34u x 0.61u at 2.16u. On the named bauble the name plate IS the lower bar.
   const u = LU, top = plate ? LTOP : 495 - 1.705 * u, bar = (x, y, w, h) => `<rect x="${f1(R + x * u)}" y="${f1(top + y * u)}" width="${f1(w * u)}" height="${f1(h * u)}" fill="${c2}"/>`;
@@ -980,6 +982,7 @@ render();
    Harrier ceramic bauble print area is 990 x 990 px; we render 3960 x 3960 (4x, Alex 6 Nov "super high definition"; logo source 750 px wide stays sharp) with high-quality smoothing and
    Printify scales it down cleanly. Usage: await ZANSBauble.printFile() -> PNG data URL of the current design. */
 window.ZANSBauble = {
+  setBadge(on) { BADGE = !!on; render(); },
   PRINT_PX: 990, OVERSAMPLE: 4,
   async printFile(scale = 4) {
     const px = 990 * scale; let svg = printSVG(design(), 'pf').replace(/width="990" height="990"/, `width="${px}" height="${px}"`).replace(' clip-path="url(#pfc)"', ''); // full square = bleed past the round edge
