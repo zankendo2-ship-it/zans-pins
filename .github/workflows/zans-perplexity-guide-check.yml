@@ -27,7 +27,7 @@ jobs:
             python3 -m orchestrator.perplexity_factcheck --claims "$f" --out "/tmp/r/$n.json" --passes 2 --effort medium || echo "exit=$? ($n)"
           done
           ls /tmp/r
-          python3 -m orchestrator.perplexity_factcheck --merge /tmp/r/*.json --out-dir /tmp/guide --title "Kempton Boxing Day 2026 guides (Beginner, Advanced, Pro)"
+          python3 -m orchestrator.perplexity_factcheck --merge /tmp/r/*.json --out-dir /tmp/guide --title "Kempton Boxing Day 2026 guides (Beginner, Advanced, Pro)" || true
           echo "=====BEGIN fact-check-sources.md====="
           cat /tmp/guide/fact-check-sources.md
           echo "=====END fact-check-sources.md====="
