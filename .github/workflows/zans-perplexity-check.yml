@@ -1,0 +1,37 @@
+# Perplexity fact-checker smoke test + one sample claim check. Reads only the PERPLEXITY_API_KEY secret.
+# Prints status/shape and claim verdicts only, never the key. No writes, no third-party actions.
+name: ZANS Perplexity check
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: [".github/workflows/zans-perplexity-check.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout this commit (plain git, no token)
+        run: |
+          git init -q .
+          git fetch -q --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_SHA}"
+          git checkout -q FETCH_HEAD
+      - name: Key present?
+        env:
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+        run: test -n "$PERPLEXITY_API_KEY" && echo "key present" || { echo "key MISSING"; exit 1; }
+      - name: Smoke test
+        env:
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+        run: python3 -m orchestrator.perplexity_factcheck --smoke
+      - name: Sample Sandown claims
+        env:
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+        run: |
+          cat > /tmp/claims.json <<'JSON'
+          [{"id":"sandown-location","text":"Sandown Park Racecourse is in Esher, Surrey."},
+           {"id":"tingle-creek","text":"The Tingle Creek Chase is run at Sandown Park in early December."}]
+          JSON
+          python3 -m orchestrator.perplexity_factcheck --claims /tmp/claims.json --out /tmp/report.json --passes 2 || echo "exit=$?"
+          python3 -c "import json;[print(r['id'],r['status'],len(r['source_urls']),'sources') for r in json.load(open('/tmp/report.json'))['results']]"
