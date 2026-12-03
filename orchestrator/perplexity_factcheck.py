@@ -18,6 +18,10 @@ written to the report. Nothing here edits a guide, publishes, lists or orders an
 
   python -m orchestrator.perplexity_factcheck --smoke
   python -m orchestrator.perplexity_factcheck --claims claims.json --out report.json [--passes 2] [--effort low]
+  python -m orchestrator.perplexity_factcheck --claims claims.json --out-dir GUIDE_OUTPUT_FOLDER --title "Guide name"
+
+--out-dir writes report.json AND fact-check-sources.md (every claim, pass/fail, the exact source URLs the API
+returned) into the guide's output folder, so it can go in the guide's zip or email for audit.
 
 claims.json = a list of strings, or of {"id": "...", "text": "..."} objects.
 Exit code: 0 every claim CONFIRMED, 1 at least one WRONG, 2 something UNVERIFIED or a request failed.
@@ -245,6 +249,39 @@ def run_passes(claims, key, passes=MAX_PASSES, effort=DEFAULT_EFFORT, **kw):
     return {"passes": rounds, "cost_usd": round(total_cost, 5), "results": ordered}
 
 
+LABELS = {"CONFIRMED": "PASS", "WRONG": "FAIL", "UNVERIFIED": "NOT VERIFIED"}
+
+
+def render_sources_md(report, title="Guide"):
+    """fact-check-sources.md: every claim checked, pass/fail, and every source URL the API returned."""
+    res = report["results"]
+    counts = {s: sum(r["status"] == s for r in res) for s in STATUSES}
+    out = [f"# Fact-check sources: {title}", "",
+           f"Checked {time.strftime('%Y-%m-%d', time.gmtime())} (UTC) with the Perplexity Agent API (web search).",
+           f"Claims checked: {len(res)}. PASS {counts['CONFIRMED']}, FAIL {counts['WRONG']}, "
+           f"NOT VERIFIED {counts['UNVERIFIED']}. Passes run: {len(report['passes'])} "
+           f"(pass 2 re-checks only claims not confirmed in pass 1).", "",
+           "PASS = a source link returned by the search supports the claim. FAIL = sources give a different fact "
+           "(correction shown). NOT VERIFIED = no supporting source link, or sources disagree. A link is what the "
+           "search returned, not proof the page says exactly this: open the links to audit.", ""]
+    for r in sorted(res, key=lambda r: (r["status"] == "CONFIRMED", r["id"])):
+        out += [f"## {r['id']}: {LABELS[r['status']]}", f"- Claim: {r['text']}",
+                f"- Checked in pass: {r.get('passes_used', 1)}"]
+        if r["correction"]:
+            out.append(f"- Correction: {r['correction']}")
+        if r["note"]:
+            out.append(f"- Note: {r['note']}")
+        out += [f"- Source: {u}" for u in r["source_urls"]] or ["- Source: none returned"]
+        out.append("")
+    return "\n".join(out)
+
+
+def merge_reports(reports):
+    return {"passes": [p for r in reports for p in r["passes"]],
+            "cost_usd": round(sum(r.get("cost_usd", 0) for r in reports), 5),
+            "results": [x for r in reports for x in r["results"]]}
+
+
 def exit_code(report):
     st = {r["status"] for r in report["results"]}
     return 1 if "WRONG" in st else 2 if "UNVERIFIED" in st else 0
@@ -264,10 +301,16 @@ def main(argv=None, env=None):
     ap.add_argument("--smoke", action="store_true", help="one minimal request, print status and shape only")
     ap.add_argument("--claims", help="JSON file: list of strings or {id, text}")
     ap.add_argument("--out", help="write the JSON report here (default: print a summary only)")
+    ap.add_argument("--out-dir", help="guide output folder: writes report.json + fact-check-sources.md there")
+    ap.add_argument("--title", default="Guide", help="guide name for the sources file heading")
+    ap.add_argument("--merge", nargs="+", help="merge report.json files (no API call) and write the sources file")
     ap.add_argument("--passes", type=int, default=MAX_PASSES)
     ap.add_argument("--effort", default=DEFAULT_EFFORT, choices=EFFORTS)
     args = ap.parse_args(argv)
     try:
+        if args.merge:
+            report = merge_reports([json.load(open(p, encoding="utf-8")) for p in args.merge])
+            return finish(report, args)
         key = get_key(env)
         if args.smoke:
             return smoke(key)
@@ -279,9 +322,19 @@ def main(argv=None, env=None):
     except (FactCheckError, OSError, ValueError) as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 2
+    return finish(report, args)
+
+
+def finish(report, args):
     if args.out:
         with open(args.out, "w", encoding="utf-8") as f:
             json.dump(report, f, indent=2)
+    if args.out_dir:
+        os.makedirs(args.out_dir, exist_ok=True)
+        with open(os.path.join(args.out_dir, "report.json"), "w", encoding="utf-8") as f:
+            json.dump(report, f, indent=2)
+        with open(os.path.join(args.out_dir, "fact-check-sources.md"), "w", encoding="utf-8") as f:
+            f.write(render_sources_md(report, args.title))
     counts = {s: sum(r["status"] == s for r in report["results"]) for s in STATUSES}
     print(f"passes={len(report['passes'])} {counts} cost_usd={report['cost_usd']}")
     for r in report["results"]:
