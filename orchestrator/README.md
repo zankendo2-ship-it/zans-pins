@@ -93,3 +93,19 @@ Alex, Claude and ChatGPT all act through the same GitHub login, so comments cann
 - The re-review prompt carries every original gate item with its disposition and each reviewer must state `ITEM N: RESOLVED` per item; the gate (and its ancestors) closes only inside the settlement comment of a settled PASS/PASS.
 - **Chunked review for full detail.** A file too big for one call is split by race into at most 3 prompts, each with the full header and the full detail of its races (nothing truncated). Each chunk is reviewed by both providers; the worst verdict wins; a reviewer that missed a chunk is a BLOCKER. The per-call input cap stays 30,000 tokens; cost scales with the chunk count (worst-case reservation up to 3x). A file that fits one prompt is sent exactly as before.
 - Racing files dated 2026-11-28 or later must carry the V2 fields (explicit null allowed) and a data-gap pick must be capped at confidence 6. From 2026-11-29 every race also carries `zans_reasons`, `cautions`, `best_price`, `data_chance` (explicit null allowed on a race with no pick) and every picked race must have usable `zans_reasons`, `cautions` and `data_chance`, or the file is refused before any call.
+
+## Guide fact-checker (Perplexity Agent API)
+
+`orchestrator/perplexity_factcheck.py` checks a guide's winners, dates, track details and trainer/jockey stats against live web sources before a guide PDF is finalised. It is a checker only: guide figures still come from the Course Knowledge Base. It does not edit files, publish or order, and it is separate from the Claude/OpenAI review above.
+
+- Key: repo secret / env `PERPLEXITY_API_KEY` only. Never printed, logged or put in the report.
+- Calls `POST https://api.perplexity.ai/v1/agent` (preset `low`: web search + fetch). Standard library only, like `orchestrate.py`.
+- A claim is `CONFIRMED` or `WRONG` only if a source URL returned by the API itself backs it; otherwise `UNVERIFIED`.
+- Up to 2 passes: pass 2 independently re-checks only claims not confirmed in pass 1.
+- 429/5xx are retried; `Retry-After` is honoured (capped at 60 s).
+
+```
+python -m orchestrator.perplexity_factcheck --smoke
+python -m orchestrator.perplexity_factcheck --claims claims.json --out report.json --passes 2
+```
+`claims.json` is a list of strings or `{"id": "...", "text": "..."}`. Exit 0 = all confirmed, 1 = a claim is wrong, 2 = unverified or request failed.
