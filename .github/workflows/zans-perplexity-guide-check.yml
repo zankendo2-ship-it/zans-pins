@@ -1,0 +1,33 @@
+# Guide fact-check: runs each claims file under perplexity-claims/ through the Perplexity fact-checker (2 passes).
+# Reads only the PERPLEXITY_API_KEY secret; prints verdicts, never the key. No writes, no third-party actions.
+name: ZANS Perplexity guide check
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ["perplexity-claims/**"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout this commit (plain git, no token)
+        run: |
+          git init -q .
+          git fetch -q --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_SHA}"
+          git checkout -q FETCH_HEAD
+      - name: Check every claims file (one at a time), then write fact-check-sources.md
+        env:
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+        run: |
+          mkdir -p /tmp/r
+          for f in perplexity-claims/kempton-boxing-day/*.json; do
+            n=$(basename "$f" .json)
+            python3 -m orchestrator.perplexity_factcheck --claims "$f" --out "/tmp/r/$n.json" --passes 2 --effort medium || echo "exit=$? ($n)"
+          done
+          ls /tmp/r
+          python3 -m orchestrator.perplexity_factcheck --merge /tmp/r/*.json --out-dir /tmp/guide --title "Kempton Boxing Day 2026 guides (Beginner, Advanced, Pro)" || true
+          echo "=====BEGIN fact-check-sources.md====="
+          cat /tmp/guide/fact-check-sources.md
+          echo "=====END fact-check-sources.md====="
