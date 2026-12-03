@@ -8,14 +8,20 @@ import orchestrator.perplexity_factcheck as p
 KEY = "test-key-not-real"
 
 
-def resp(rows, urls=("https://example.org/a",), status="completed"):
+P1 = "https://www.racingpost.com/results/28/kempton/2019-12-26/1"
+P2 = "https://www.timeform.com/horse-racing/results/2019-12-26"
+NEWS = "https://www.horseandhound.co.uk/news/kempton-story"
+
+
+def resp(rows, urls=(P1, P2, NEWS), status="completed"):
     return {"object": "response", "status": status, "usage": {"cost": {"total_cost": 0.01}}, "output": [
         {"type": "search_results", "queries": ["q"], "results": [{"url": u, "title": "t"} for u in urls]},
         {"type": "message", "content": [{"type": "output_text", "text": json.dumps({"results": rows}), "annotations": []}]}]}
 
 
-def row(i, status="CONFIRMED", urls=("https://example.org/a",)):
-    return {"id": i, "status": status, "correction": "fix" if status == "WRONG" else "", "note": "", "source_urls": list(urls)}
+def row(i, status="CONFIRMED", urls=(P1,), supports=("claim",)):
+    return {"id": i, "status": status, "correction": "fix" if status == "WRONG" else "", "note": "",
+            "sources": [{"url": u, "supports": list(supports), "quote": "q"} for u in urls]}
 
 
 class Opener:
@@ -62,7 +68,7 @@ def test_payload_shape():
     pl = p.build_payload(p.normalise_claims(["Horse X won the 2019 race", {"id": "z", "text": "t"}]))
     assert pl["effort"] == "low" and pl["tools"] == [{"type": "web_search"}]
     assert pl["response_format"]["type"] == "json_schema" and pl["response_format"]["json_schema"]["name"] == "factcheck"
-    assert "c1: Horse X" in pl["input"] and "z: t" in pl["input"]
+    assert "c1 [fields needed: claim]: Horse X" in pl["input"] and "z [fields needed: claim]: t" in pl["input"]
     with pytest.raises(p.FactCheckError):
         p.build_payload([], "bogus")
 
@@ -77,7 +83,47 @@ def test_unsourced_confirm_is_downgraded():
     claims = p.normalise_claims(["a", "b"])
     r = p.parse_results(resp([row("c1"), row("c2", urls=("https://invented.example/x",))]), claims)
     assert [x["status"] for x in r] == ["CONFIRMED", "UNVERIFIED"]
-    assert r[1]["source_urls"] == []
+    assert r[1]["sources"] == []
+
+
+def test_source_quality():
+    assert p.source_quality(P1) == "PRIMARY" and p.source_quality(P2) == "PRIMARY"
+    assert p.source_quality("https://www.skysports.com/racing/results/full-result/1/kempton-park/26-12-2015/x") == "PRIMARY"
+    assert p.source_quality("https://www.bbc.co.uk/sport/horse-racing/race/p-1287923") == "PRIMARY"
+    assert p.source_quality("https://www.bbc.co.uk/sport/horse-racing/articles/c8jw") == "WEAK"
+    assert p.source_quality("https://www.skysports.com/racing/form-profiles/horse/812551/poker-school-ire") == "WEAK"
+    assert p.source_quality("https://www.racingpost.com/news/people/trainers/x") == "WEAK"
+    assert p.source_quality(NEWS) == "WEAK"
+    assert p.source_quality("https://evilracingpost.com/results/1") == "WEAK"
+
+
+FIELDS = ["winner", "jockey", "trainer", "SP"]
+
+
+def fclaim():
+    return [{"id": "r1", "text": "row", "fields": FIELDS}]
+
+
+def test_row_needs_primary_source_with_all_fields():
+    ok = p.parse_results(resp([row("r1", supports=FIELDS)]), fclaim())[0]
+    assert ok["status"] == "CONFIRMED" and ok["independent_primary"] == 1
+    two = p.parse_results(resp([row("r1", urls=(P1, P2), supports=FIELDS)]), fclaim())[0]
+    assert two["status"] == "CONFIRMED" and two["independent_primary"] == 2
+    part = p.parse_results(resp([row("r1", supports=["winner", "jockey"])]), fclaim())[0]
+    assert part["status"] == "WEAK" and "no single source states every required field" in part["note"]
+
+
+def test_news_only_passes_become_weak():
+    r = p.parse_results(resp([row("r1", urls=(NEWS,), supports=FIELDS)]), fclaim())[0]
+    assert r["status"] == "WEAK" and "no official results page" in r["note"]
+    assert r["sources"][0]["quality"] == "WEAK"
+    mixed = p.parse_results(resp([row("r1", urls=(NEWS, P1), supports=FIELDS)]), fclaim())[0]
+    assert mixed["status"] == "CONFIRMED"
+
+
+def test_horse_name_only_does_not_pass():
+    r = p.parse_results(resp([row("r1", urls=(P1,), supports=["winner"])]), fclaim())[0]
+    assert r["status"] == "WEAK"
 
 
 def test_missing_and_garbage_are_unverified():
@@ -89,8 +135,8 @@ def test_missing_and_garbage_are_unverified():
 
 
 def test_annotation_urls_count_as_sources():
-    r = resp([row("c1", urls=("https://cite.example/z",))], urls=())
-    r["output"][1]["content"][0]["annotations"] = [{"type": "url_citation", "url": "https://cite.example/z"}]
+    r = resp([row("c1", urls=(P1,))], urls=())
+    r["output"][1]["content"][0]["annotations"] = [{"type": "url_citation", "url": P1}]
     assert p.parse_results(r, p.normalise_claims(["a"]))[0]["status"] == "CONFIRMED"
 
 
@@ -155,27 +201,28 @@ def test_cli_report(tmp_path, monkeypatch, capsys):
     assert KEY not in out.read_text()
 
 
-def test_sources_md_lists_every_claim_status_and_all_urls(tmp_path, monkeypatch):
+def test_sources_md_weak_first_and_all_urls(tmp_path, monkeypatch):
     f = tmp_path / "c.json"
-    f.write_text(json.dumps(["a", "b", "c"]))
-    urls = ("https://s.example/1", "https://s.example/2")
-    monkeypatch.setattr(p, "post", lambda payload, key, **kw: (200, resp(
-        [row("c1", urls=urls), row("c2", "WRONG"), row("c3", urls=("https://invented.example/x",))], urls=urls + ("https://example.org/a",))))
+    f.write_text(json.dumps([{"id": "a", "text": "A", "fields": FIELDS}, {"id": "b", "text": "B", "fields": FIELDS},
+                             {"id": "c", "text": "C"}, {"id": "d", "text": "D"}]))
+    monkeypatch.setattr(p, "post", lambda payload, key, **kw: (200, resp([
+        row("a", urls=(P1, P2), supports=FIELDS), row("b", urls=(NEWS,), supports=FIELDS),
+        row("c", "WRONG"), row("d", urls=("https://invented.example/x",))])))
     out = tmp_path / "guide"
     assert p.main(["--claims", str(f), "--out-dir", str(out), "--title", "Test Guide", "--passes", "1"], env={p.KEY_ENV: KEY}) == 1
     md = (out / "fact-check-sources.md").read_text()
     assert (out / "report.json").exists() and "# Fact-check sources: Test Guide" in md
-    assert "## c1: PASS" in md and "## c2: FAIL" in md and "## c3: NOT VERIFIED" in md
-    assert "- Source: https://s.example/1" in md and "- Source: https://s.example/2" in md
-    assert "Correction: fix" in md and "Claims checked: 3" in md
-    assert "invented.example" not in md and KEY not in md
-    assert md.index("## c2") < md.index("## c1")   # problems first
+    assert md.index("WEAK SOURCE rows (1)") < md.index("## b: WEAK SOURCE") < md.index("FAIL / NOT VERIFIED rows (2)") < md.index("PASS rows (1)")
+    assert "## a: PASS" in md and "(2 independent sources)" in md and "## c: FAIL" in md and "## d: NOT VERIFIED" in md
+    assert f"- Source [PRIMARY] {P1}" in md and f"- Source [PRIMARY] {P2}" in md and f"- Source [WEAK] {NEWS}" in md
+    assert "states: winner, jockey, trainer, SP" in md and "invented.example" not in md and KEY not in md
 
 
 def test_merge_reports(tmp_path, monkeypatch):
     def rep(i):
         return {"passes": [{"pass": 1, "checked": 1}], "cost_usd": 0.01, "results": [
-            {"id": i, "text": "t", "status": "CONFIRMED", "correction": "", "note": "", "source_urls": ["https://s.example/" + i]}]}
+            {"id": i, "text": "t", "status": "CONFIRMED", "correction": "", "note": "", "fields": ["claim"], "independent_primary": 1,
+            "sources": [{"url": "https://s.example/" + i, "quality": "WEAK", "supports": ["claim"], "covers_all": True, "quote": ""}]}]}
     a, b = tmp_path / "a.json", tmp_path / "b.json"
     a.write_text(json.dumps(rep("x")))
     b.write_text(json.dumps(rep("y")))

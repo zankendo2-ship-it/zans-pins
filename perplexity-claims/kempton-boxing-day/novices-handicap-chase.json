@@ -1,46 +1,112 @@
 [
  {
   "id": "novices-handicap-chase-2015",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2015 was won by Full Shift, ridden by Barry Geraghty, trained by Nicky Henderson, at a starting price of 5/1."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2015 was won by Full Shift, ridden by Barry Geraghty, trained by Nicky Henderson, at a starting price of 5/1.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2016",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2016 was won by Poker School, ridden by Richard Johnson, trained by Ian Williams, at a starting price of 7/2."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2016 was won by Poker School, ridden by Richard Johnson, trained by Ian Williams, at a starting price of 7/2.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2017",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2017 was won by Hells Kitchen, ridden by Barry Geraghty, trained by Harry Fry, at a starting price of 9/2."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2017 was won by Hells Kitchen, ridden by Barry Geraghty, trained by Harry Fry, at a starting price of 9/2.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2018",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2018 was won by Glen Forsa, ridden by Jonathan Burke, trained by Mick Channon, at a starting price of 7/1."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2018 was won by Glen Forsa, ridden by Jonathan Burke, trained by Mick Channon, at a starting price of 7/1.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2019",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2019 was won by Commanche Red, ridden by Paddy Brennan, trained by Chris Gordon, at a starting price of 4/1."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2019 was won by Commanche Red, ridden by Paddy Brennan, trained by Chris Gordon, at a starting price of 4/1.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2020",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2020 was won by Killer Clown, ridden by Adam Wedge, trained by Emma Lavelle, at a starting price of 9/2."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2020 was won by Killer Clown, ridden by Adam Wedge, trained by Emma Lavelle, at a starting price of 9/2.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2021",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2021 was won by Jacamar, ridden by Danny Mullins, trained by Milton Harris, at a starting price of 11/1."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2021 was won by Jacamar, ridden by Danny Mullins, trained by Milton Harris, at a starting price of 11/1.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2022",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2022 was won by Balco Coastal, ridden by Nico de Boinville, trained by Nicky Henderson, at a starting price of 7/2."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2022 was won by Balco Coastal, ridden by Nico de Boinville, trained by Nicky Henderson, at a starting price of 7/2.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2023",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2023 was won by Blow Your Wad, ridden by Stan Sheppard, trained by Tom Lacey, at a starting price of 100/30."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2023 was won by Blow Your Wad, ridden by Stan Sheppard, trained by Tom Lacey, at a starting price of 100/30.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2024",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2024 was won by Leader In The Park, ridden by Ben Jones, trained by Ben Pauling, at a starting price of 5/1."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2024 was won by Leader In The Park, ridden by Ben Jones, trained by Ben Pauling, at a starting price of 5/1.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  },
  {
   "id": "novices-handicap-chase-2025",
-  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2025 was won by Barlovento, ridden by Sean Bowen, trained by Olly Murphy, at a starting price of 4/1."
+  "text": "The 2m4.5f novices' handicap chase at Kempton Park on Boxing Day (26 December) 2025 was won by Barlovento, ridden by Sean Bowen, trained by Olly Murphy, at a starting price of 4/1.",
+  "fields": [
+   "winner",
+   "jockey",
+   "trainer",
+   "SP"
+  ]
  }
 ]
