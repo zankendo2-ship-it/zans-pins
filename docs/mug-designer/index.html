@@ -236,14 +236,14 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
   const BODY = ['plain', 'hoops', 'stripes', 'spots', 'stars', 'diamonds', 'chevrons', 'quartered',
     'large_diamond', 'cross_belts', 'sash', 'braces', 'halved', 'checks',
     'hoop', 'stripe', 'diagonal', 'large_spots', 'star', 'disc', 'cross', 'cross_of_lorraine', 'diabolo',
-    'triple_diamond', 'epaulets', 'seams', 'chevron', 'collar', 'thirds'];
+    'triple_diamond', 'epaulets', 'seams', 'chevron', 'collar', 'thirds', 'v_sash'];
   const SLEEVES = ['plain', 'contrast', 'hoops', 'stripes', 'armlets', 'spots', 'stars', 'chevrons',
     'diamonds', 'checks', 'diagonal', 'cuffs', 'armlet_cuffs', 'large_spots'];
   const CAPS = ['plain', 'contrast', 'quartered', 'hoops', 'star', 'spots', 'stars',
     'checks', 'diamonds', 'stripes', 'halved', 'peak', 'diamond', 'large_spots', 'rings'];
   const ALLOVER = ['plain', 'hoops', 'stripes', 'spots', 'stars', 'diamonds', 'chevrons', 'checks', 'diagonal',
     'large_spots', 'quartered', 'hoop', 'stripe', 'halved', 'seams', 'braces', 'sash', 'cross_belts', 'large_diamond',
-    'triple_diamond', 'star', 'disc', 'spot_diag', 'cross', 'cross_of_lorraine', 'lorraine_big', 'chevron'];
+    'triple_diamond', 'star', 'disc', 'spot_diag', 'cross', 'cross_of_lorraine', 'lorraine_big', 'chevron', 'v_sash'];
   const NAMES = {
     plain: 'Plain', hoops: 'Hoops', stripes: 'Stripes', spots: 'Spots', stars: 'Stars', diamonds: 'Diamonds',
     chevrons: 'Chevrons', quartered: 'Quartered', large_diamond: 'Large diamonds', cross_belts: 'Cross belts',
@@ -252,7 +252,7 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
     hoop: 'Broad hoop', stripe: 'Broad stripes', large_spots: 'Large spots', disc: 'Big discs', spot_diag: 'Three big spots', cross: 'Crosses',
     cross_of_lorraine: 'Cross of Lorraine', lorraine_big: 'One big Cross of Lorraine', rings: 'Rings (target)', diabolo: 'Diabolo', triple_diamond: 'Triple diamonds', epaulets: 'Epaulets',
     seams: 'Seams', chevron: 'Broad chevrons', collar: 'Collar + hem', cuffs: 'Cuffs', armlet_cuffs: 'Armlet + cuffs',
-    peak: 'Second-colour peak', diamond: 'Diamond', thirds: 'Three-colour panels'
+    peak: 'Second-colour peak', diamond: 'Diamond', thirds: 'Three-colour panels', v_sash: 'One big V sash'
   };
 
   // ---------- name check (soft IP guard) ----------
@@ -435,6 +435,9 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
     } else if (pat === 'lorraine_big') { // Alex 22 Nov: ONE big chunky Cross of Lorraine per face; on a mug wrap one on each side of the mug, beside each name plate
       const wide = w > 1.8 * h, q = wide ? 0.78 : 1, top = y0 + (wide ? 0.17 : 0.1) * h, H = q * h;
       (wide ? [x0 + w * 0.27, x0 + w * 0.73] : [x0 + w / 2]).forEach(cx => { const u = 0.252 * H; s.push(`<rect x="${f1(cx - u / 2)}" y="${f1(top)}" width="${f1(u)}" height="${f1(3.41 * u)}" fill="${c2}"/><rect x="${f1(cx - 0.94 * u)}" y="${f1(top + 0.725 * u)}" width="${f1(1.88 * u)}" height="${f1(0.56 * u)}" fill="${c2}"/><rect x="${f1(cx - 1.17 * u)}" y="${f1(top + 2.16 * u)}" width="${f1(2.34 * u)}" height="${f1(0.61 * u)}" fill="${c2}"/>`); });
+    } else if (pat === 'v_sash') { // Alex 4 Dec 2026: ONE big V sash (same as the bauble designer)
+      const X = f => f1(x0 + f * w), Y = f => f1(y0 + f * h);
+      s.push(`<polygon points="${X(0)},${Y(0.263)} ${X(0.5)},${Y(0.707)} ${X(1)},${Y(0.263)} ${X(1)},${Y(0.465)} ${X(0.5)},${Y(0.909)} ${X(0)},${Y(0.465)}" fill="${c2}"/>`);
     } else if (pat === 'chevron') {
       const bh = 70 * scale, step = 380 * scale, dep = 120 * scale;
       for (let y = y0 + step / 3; y < y1 + step; y += step) {
@@ -475,6 +478,7 @@ input[type=text],input[type=number]{background:#FBF7F0;border:1.5px solid var(--
       else if (pat === 'triple_diamond') [-110, 20, 150].forEach(y => { inner += `<polygon points="0,${y - 58} 46,${y} 0,${y + 58} -46,${y}" fill="${c2}"/>`; });
       else if (pat === 'epaulets') inner += `<polygon points="-140,-230 -40,-230 -60,-160 -140,-150" fill="${c2}"/><polygon points="140,-230 40,-230 60,-160 140,-150" fill="${c2}"/>`;
       else if (pat === 'seams') inner += `<rect x="-140" y="-230" width="30" height="480" fill="${c2}"/><rect x="110" y="-230" width="30" height="480" fill="${c2}"/><path d="M-118,-205 L-52,-222 Q0,-182 52,-222 L118,-205" fill="none" stroke="${c2}" stroke-width="26"/>`;
+      else if (pat === 'v_sash') inner += `<polygon points="-140,-230 -78,-230 0,-57 78,-230 140,-230 0,99" fill="${c2}"/>`;
       else if (pat === 'chevron') inner += `<polygon points="-140,-60 0,60 140,-60 140,30 0,150 -140,30" fill="${c2}"/>`;
       else if (pat === 'collar') inner += `<path d="M-60,-232 Q0,-170 60,-232" fill="none" stroke="${c2}" stroke-width="40"/><rect x="-140" y="215" width="280" height="35" fill="${c2}"/>`;
       else if (pat === 'spot_diag') [[-62, -110], [0, 20], [62, 150]].forEach(([x, y]) => { inner += `<circle cx="${x}" cy="${y}" r="52" fill="${c2}"/>`; }); // three big spots (bauble jersey, Alex 6 Nov)
