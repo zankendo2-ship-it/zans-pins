@@ -37,3 +37,17 @@ A('life-in-the-uk-test-tracker','Life In The UK Test Revision Tracker','Chapter 
  pg('Weekly Revision',P_week(DAYS,'Revision this week'),'Weekly'),
  pg('Test Day Checklist',P_check('Tick before you leave home',14,True),'Test day')])
 PR['life-in-the-uk-test-tracker']['disc']=UKD
+A('gcse-revision-timetable','GCSE Revision Timetable','Weekly timetable, subject tracker and exam countdown',0.0,'pencil',[
+ pg('Exam Dates',P_table(['Subject','Paper','Date','Time','Done'],16,[1.6,1.2,1.1,.9,.7]),'Exams'),
+ pg('Weekly Timetable',P_table(['Time','Mon','Tue','Wed','Thu','Fri'],14,[1,1,1,1,1,1]),'Weekly'),
+ pg('Weekend Timetable',P_table(['Time','Saturday','Sunday'],14,[1,2,2]),'Weekend'),
+ pg('Subject Tracker',P_table(['Subject','Topic','Red','Amber','Green'],18,[1.6,2.4,.6,.7,.7]),'Subjects'),
+ pg('Past Paper Log',P_table(['Date','Subject','Paper','Mark','Next step'],16,[1,1.4,1,.8,2]),'Papers'),
+ pg('Exam Week Planner',P_week(DAYS,'Exam week'),'Exam week')])
+A('audiobook-listening-tracker','Audiobook Listening Tracker','Log every listen, rate it and plan your next one',0.07,'book',[
+ pg('Audiobook Log',P_table(['Title','Author','Narrator','Hours','Rating'],18,[2,1.5,1.3,.7,.8]),'Log'),
+ pg('Want To Listen',P_table(['Title','Author','Why I want it','Source'],18,[2,1.5,2,1]),'Wishlist'),
+ pg('Monthly Listening',P_table(['Month','Books finished','Hours','Favourite'],12,[1.4,1.2,.9,2.2]),'Monthly'),
+ pg('Reading Challenge',P_stars(8,7,'Colour a star each day you listen','Book'),'Challenge'),
+ pg('Favourites & Quotes',P_boxes([('My favourite audiobooks this year',4),('Narrators I love',3),('Lines I want to remember',4)]),'Favourites'),
+ pg('Credits & Subscriptions',P_table(['Month','Service','Credits used','Cost'],12,[1.2,1.6,1.2,1]),'Credits')])
