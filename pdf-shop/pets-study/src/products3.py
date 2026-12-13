@@ -37,7 +37,7 @@ A('life-in-the-uk-test-tracker','Life In The UK Test Revision Tracker','Chapter 
  pg('Weekly Revision',P_week(DAYS,'Revision this week'),'Weekly'),
  pg('Test Day Checklist',P_check('Tick before you leave home',14,True),'Test day')])
 PR['life-in-the-uk-test-tracker']['disc']=UKD
-A('gcse-revision-timetable','GCSE Revision Timetable','Weekly timetable, subject tracker and exam countdown',0.0,'pencil',[
+A('gcse-revision-timetable','GCSE Revision Timetable','Weekly timetable, subject tracker and exam countdown',0.72,'pencil',[
  pg('Exam Dates',P_table(['Subject','Paper','Date','Time','Done'],16,[1.6,1.2,1.1,.9,.7]),'Exams'),
  pg('Weekly Timetable',P_table(['Time','Mon','Tue','Wed','Thu','Fri'],14,[1,1,1,1,1,1]),'Weekly'),
  pg('Weekend Timetable',P_table(['Time','Saturday','Sunday'],14,[1,2,2]),'Weekend'),
