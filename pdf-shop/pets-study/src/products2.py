@@ -135,3 +135,59 @@ A('morning-routine-chart','Morning And Bedtime Routine Chart','Tick off each ste
   log('Weekly Tracker',['Step','Mon','Tue','Wed','Thu','Fri','Sat','Sun'],[2,.8,.8,.8,.8,.8,.8,.8],14,'Tracker')])
 
 PR['nursing-placement-log']['disc']='Not professional or clinical advice.'
+# ---- batch 3
+A('chicken-keeping-log','Chicken Keeping Log','Egg counts, health checks and coop cleaning',0.07 if False else 0.95,'heart',[
+  pg('Flock Details',P_boxes([('Breeds, names and hatch dates',4),('Coop and run details',3),('Vet and supplier contacts',2),('NOTES',2)]),'Flock'),
+  log('Daily Egg Count',['Date','Eggs','Weather','Notes'],[1.1,.9,1.2,3],22,'Eggs'),
+  log('Health Checks',['Date','Hen','Check','Action taken'],[1.1,1.4,2,2],16,'Health'),
+  log('Coop Cleaning',['Date','Bedding','Feeders','Deep clean','Notes'],[1.1,1,1,1,2.4],16,'Cleaning'),
+  log('Feed & Costs',['Date','Item','Amount','Cost'],[1.1,2.4,1,1],18,'Feed')])
+A('beekeeping-hive-log','Beekeeping Hive Log','Inspections, queens and honey harvests',0.12 if False else 0.13,'heart',[
+  pg('Apiary Details',P_boxes([('Apiary location and hive count',3),('Hive names and queen details',4),('Contacts and association number',2),('NOTES',2)]),'Apiary'),
+  log('Hive Inspections',['Date','Hive','Queen seen','Brood','Stores','Notes'],[1.1,.8,.9,.8,.8,2.4],16,'Inspect'),
+  log('Treatments & Feeding',['Date','Hive','What','Notes'],[1.1,.8,2,2.6],16,'Feeding'),
+  log('Honey Harvest',['Date','Hive','Jars','Weight'],[1.1,1,1,1],16,'Harvest')])
+A('pet-travel-checklist','Pet Travel Planner','Packing lists, documents and stops',0.46,'paw',[
+  pg('Trip Details',P_boxes([('Where, when and how we travel',3),('Pet-friendly places booked',3),('Vet and emergency contacts',2),('NOTES',2)]),'Trip'),
+  pg('Packing Checklist',P_check('Tick as you pack',16,True),'Packing'),
+  pg('Documents Checklist',P_check('Tick before you leave',14,True),'Papers'),
+  log('Journey Stops',['Time','Place','Water','Walk','Notes'],[.9,2,.8,.8,2.2],14,'Stops')])
+A('teacher-lesson-planner','Teacher Lesson Planner UK','Weekly plans, class lists and marking tracker',0.58 if False else 0.52,'pencil',[
+  log('Class List',['Pupil','Group','Notes'],[2.4,1,3],26,'Class'),
+  pg('Weekly Lesson Plan',P_table(['Lesson','Mon','Tue','Wed','Thu','Fri'],8,[1,1.4,1.4,1.4,1.4,1.4],rowh=50),'Lessons'),
+  log('Marking Tracker',['Class','Task','Set','Marked','Notes'],[1.2,2,.9,.9,1.6],18,'Marking'),
+  pg('Lesson Reflection',P_boxes([('What worked well',3),('What to change',3),('Follow-up for next week',2),('NOTES',2)]),'Reflect'),
+  week('Weekly To-Do')])
+A('tutor-session-log','Tutor Session Log','Students, sessions, progress and payments',0.75 if False else 0.28,'book',[
+  log('Student List',['Student','Subject','Day / time','Contact'],[1.6,1.4,1.4,2],14,'Students'),
+  log('Session Log',['Date','Student','Topic','Next step'],[1.1,1.4,2,2],18,'Sessions'),
+  log('Payments',['Date','Student','Sessions','Paid'],[1.1,1.8,1,1],16,'Payments'),
+  pg('Progress Notes',P_boxes([('Student and goal',2),('Progress so far',4),('Next steps',3),('NOTES',2)]),'Progress')])
+A('maths-revision-tracker','Maths Revision Tracker','Topic checklist and exam question log',0.62,'pencil',[
+  pg('Topics: Number & Algebra',P_check('Tick when confident',16,True),'Algebra'),
+  pg('Topics: Shape & Data',P_check('Tick when confident',16,True),'Shape'),
+  log('Question Log',['Date','Topic','Marks','Out of','Mistake made'],[1.1,1.8,.8,.8,2.2],18,'Questions'),
+  log('Formula Notes',['Formula','What it is for'],[2.4,3],16,'Formulas')])
+A('university-application-planner','University Application Planner','Choices, deadlines and personal statement',0.67,'book',[
+  log('Course Choices',['University','Course','Entry grades','Open day'],[2,2,1.2,1.2],10,'Choices'),
+  log('Deadlines',['Task','Due','Done'],[3,1.2,.8],18,'Deadlines'),
+  pg('Personal Statement Notes',P_boxes([('Why this subject',3),('Experience and skills',3),('Draft ideas',3),('NOTES',2)]),'Statement'),
+  pg('Checklist',P_check('Tick when done',14,True),'Checklist')])
+A('apprenticeship-log','Apprenticeship Learning Log','Hours, skills and review meetings',0.2 if False else 0.58,'pencil',[
+  pg('Apprenticeship Details',P_boxes([('Employer and role',2),('Training provider and tutor',2),('Goals',4),('NOTES',2)]),'Details'),
+  log('Off-the-Job Hours',['Date','Activity','Hours','Signed'],[1.1,2.6,.8,1.2],20,'Hours'),
+  log('Skills Checklist',['Skill','Learned','Practised','Signed off'],[3,1,1,1.2],18,'Skills'),
+  log('Review Meetings',['Date','Agreed targets','Next review'],[1.1,3,1.2],12,'Reviews')])
+A('kids-pocket-money-tracker','Kids Pocket Money Tracker','Save, spend and give',0.33,'star',[
+  pg('My Money Goal',P_boxes([('What I am saving for',3),('How much it costs',2),('How I will earn it',3),('NOTES',2)]),'Goal'),
+  log('Money In And Out',['Date','What','In','Out','Total'],[1.1,2.2,.9,.9,.9],20,'Money'),
+  pg('Savings Chart',P_stars(8,7,'Colour a star for each pound saved','Goal'),'Savings')])
+A('kids-visual-daily-schedule','Kids Visual Daily Schedule','Pictures and ticks for every part of the day',0.03,'clock',[
+  pg('Morning',P_check('Tick each step',10,True),'Morning'),
+  pg('After School',P_check('Tick each step',10,True),'After school'),
+  pg('Evening',P_check('Tick each step',10,True),'Evening'),
+  log('Weekly Tracker',['Step','Mon','Tue','Wed','Thu','Fri','Sat','Sun'],[2,.8,.8,.8,.8,.8,.8,.8],14,'Tracker')])
+A('bedtime-reading-chart','Bedtime Reading Chart','Stars for every story',0.78,'star',[
+  pg('Reading Stars',P_stars(8,7,'Colour a star for each story','Week'),'Stars'),
+  log('Stories We Read',['Date','Book','Favourite part'],[1.1,2.6,2.6],20,'Stories'),
+  log('Books To Read',['Title','Author','Read it'],[3,2,.8],20,'Wishlist')])

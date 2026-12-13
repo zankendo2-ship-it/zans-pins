@@ -3,7 +3,7 @@ def pal(dark,light,paper,tint,line,metal): return dict(dark=dark,light=light,pap
 PR={}
 def add(slug,title,tag,price,palette,pages,ic):
     PR[slug]=dict(slug=slug,title=title,tag=tag,price=price,icon=ic,pages=pages,**palette)
-    if any(k in slug for k in ('pet','dog','cat','horse','puppy','rabbit','guinea','hamster','bird','reptile','fish','kitten','foster','litter','senior')): PR[slug]['disc']='Not veterinary advice.'
+    if any(k in slug for k in ('chicken','pet','dog','cat','horse','puppy','rabbit','guinea','hamster','bird','reptile','fish','kitten','foster','litter','senior')): PR[slug]['disc']='Not veterinary advice.'
 DAYS=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']
 def pg(t,b,s=None): return dict(title=t,short=s or t.split(' & ')[0],body=b)
 # ---------- PETS
