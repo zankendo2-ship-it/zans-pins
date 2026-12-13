@@ -60,3 +60,45 @@ A('pet-first-aid-kit-emergency-planner','Pet First Aid Kit And Emergency Planner
  pg('Travel Emergency Plan',P_boxes([('Nearest vet at my destination',3),('What to pack for my pet',4),('NOTES',2)]),'Travel')])
 PR['pet-first-aid-kit-emergency-planner']['hue_fix']=1
 PR['pet-first-aid-kit-emergency-planner']['disc']='Not veterinary advice. In an emergency call a vet.'
+A('dog-vaccination-record-uk','Dog Vaccination And Vet Record','Jabs, worming, flea treatment and vet visits in one record',0.6,'paw',[
+ prof('Dog','Breed, colour, microchip number'),
+ log('Vaccinations',['Date','Vaccine','Vet','Next due'],[1.1,2.2,1.6,1.2],14,'Jabs'),
+ log('Worming & Flea Treatment',['Date','Product','Weight','Next due'],[1.1,2.2,.9,1.2],14,'Worming'),
+ log('Vet Visits',['Date','Reason','Vet','Cost'],[1.1,2.4,1.6,.9],14,'Vet visits'),
+ log('Weight Record',['Date','Weight','Notes'],[1.2,1,3.2],16,'Weight')])
+A('cat-vaccination-record-uk','Cat Vaccination And Vet Record','Jabs, worming, flea treatment and vet visits in one record',0.78,'paw',[
+ prof('Cat','Breed, colour, microchip number'),
+ log('Vaccinations',['Date','Vaccine','Vet','Next due'],[1.1,2.2,1.6,1.2],14,'Jabs'),
+ log('Worming & Flea Treatment',['Date','Product','Weight','Next due'],[1.1,2.2,.9,1.2],14,'Worming'),
+ log('Vet Visits',['Date','Reason','Vet','Cost'],[1.1,2.4,1.6,.9],14,'Vet visits'),
+ log('Weight Record',['Date','Weight','Notes'],[1.2,1,3.2],16,'Weight')])
+A('puppy-socialisation-checklist','Puppy Socialisation Checklist','Tick off new people, places, sounds and surfaces',0.35,'paw',[
+ pg('New People',P_checklist('Tick when your puppy has met them calmly',['Children','Adults with hats','People in uniform','Visitors at the door','Friendly dogs','Calm older dogs','Person with a pushchair','Person with a walking aid'],4),'People'),
+ pg('New Places',P_checklist('Tick when your puppy has visited',['Pet shop','Park','Cafe with outdoor seating','Vet waiting room','Car journey','Busy pavement','Friend\'s house','Woods or fields'],4),'Places'),
+ pg('Sounds & Surfaces',P_checklist('Tick when your puppy is relaxed',['Hoover','Doorbell','Traffic','Thunder recording','Hairdryer','Tiles','Grass','Gravel','Stairs'],4),'Sounds'),
+ log('Training Notes',['Date','What we practised','How it went'],[1.1,2.4,2.4],16,'Notes')])
+A('kids-screen-time-chart','Kids Screen Time Chart','Weekly screen time and offline activity tracker',0.55,'clock',[
+ pg('Screen Time Rules',P_boxes([('Our family screen time rules',4),('Offline activities we love',4),('NOTES',2)]),'Rules'),
+ pg('Weekly Tracker',P_table(['Day','Screen time','Offline fun','Star'],10,[1.2,1.3,2.4,.7]),'Weekly'),
+ pg('Offline Activity Stars',P_stars(8,7,'Colour a star for each offline activity','Activity'),'Stars'),
+ pg('Weekend Plans',P_week(['Saturday','Sunday'],'Weekend plans'),'Weekend')])
+A('kids-sleep-bedtime-chart','Kids Bedtime And Sleep Chart','Bedtime routine and sleep star chart',0.7,'star',[
+ pg('Bedtime Routine',P_check('Tick each step',12,True),'Routine'),
+ pg('Sleep Chart',P_table(['Day','Bedtime','Wake up','Stayed in bed','Star'],10,[1.2,1,1,1.2,.7]),'Sleep'),
+ pg('Good Sleeper Stars',P_stars(6,7,'Colour a star each night','Week'),'Stars')])
+A('kids-summer-holiday-planner','Kids Summer Holiday Planner','Activities, days out and a fun bucket list',0.15,'star',[
+ pg('Summer Bucket List',P_check('Tick each when done',16,True),'Bucket list'),
+ pg('Week By Week',P_table(['Week','Plans','Where','Cost'],12,[1,2.4,1.6,.8]),'Weeks'),
+ pg('Days Out Ideas',P_boxes([('Free days out near us',4),('Rainy day ideas',4),('NOTES',2)]),'Ideas'),
+ pg('Holiday Diary',P_table(['Date','What we did','Best bit'],14,[1.1,2.8,1.6]),'Diary')])
+A('kids-birthday-party-planner','Kids Birthday Party Planner','Guest list, budget, food and party day schedule',0.9,'star',[
+ pg('Party Details',P_boxes([('Date, time, venue and theme',3),('Invitations sent and RSVPs',4),('Party bag ideas',3)]),'Details'),
+ pg('Guest List',P_table(['Name','Parent phone','RSVP','Allergies'],16,[1.8,1.4,.7,1.4]),'Guests'),
+ pg('Budget',P_table(['Item','Planned','Actual'],14,[2.6,1,1]),'Budget'),
+ pg('Party Checklist',P_check('Tick before the day',16,True),'Checklist'),
+ pg('Day Schedule',P_table(['Time','Activity','Who'],14,[1,2.8,1.4]),'Schedule')])
+A('school-uniform-and-kit-checklist','Back To School Checklist And Planner','Uniform, kit, supplies and first-week plans',0.47,'pencil',[
+ pg('Uniform & Kit',P_checklist('Tick when bought and named',['School shirts','Trousers or skirt','Jumper or cardigan','Shoes','PE kit','Coat','Bag','Water bottle','Lunch box'],5),'Uniform'),
+ pg('Supplies',P_checklist('Tick when packed',['Pencil case','Pens and pencils','Ruler','Calculator','Glue stick','Exercise books','Scissors','Highlighters'],5),'Supplies'),
+ pg('First Week Plan',P_week(DAYS[:5],'First week'),'First week'),
+ pg('Term Dates & Notes',P_table(['Date','Event','Reminder'],14,[1.1,2.8,1.6]),'Dates')])
