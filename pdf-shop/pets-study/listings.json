@@ -1016,8 +1016,8 @@
    "pdf-shop/pets-study/pdf/phonics-tracker_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/phonics-tracker.jpg",
-  "ready": true,
-  "hold_reason": ""
+  "ready": false,
+  "hold_reason": "cover books show garbled text, redo pending"
  },
  {
   "slug": "spelling-test-log",
