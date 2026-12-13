@@ -1731,8 +1731,8 @@
    "pdf-shop/pets-study/pdf/kids-visual-daily-schedule_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-visual-daily-schedule.jpg",
-  "ready": false,
-  "hold_reason": "moon poster has a face on the cover; needs one redo",
+  "ready": true,
+  "hold_reason": "",
   "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-visual-daily-schedule.jpg"
  },
  {
