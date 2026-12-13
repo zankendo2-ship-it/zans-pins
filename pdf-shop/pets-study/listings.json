@@ -27,7 +27,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/ramadan-planner-student-2027.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/ramadan-planner-student-2027.jpg"
  },
  {
   "slug": "ramadan-planner-kids-2027",
@@ -57,7 +58,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/ramadan-planner-kids-2027.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/ramadan-planner-kids-2027.jpg"
  },
  {
   "slug": "ramadan-family-meal-planner-2027",
@@ -87,7 +89,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/ramadan-family-meal-planner-2027.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/ramadan-family-meal-planner-2027.jpg"
  },
  {
   "slug": "ramadan-quran-habit-tracker-2027",
@@ -117,7 +120,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/ramadan-quran-habit-tracker-2027.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/ramadan-quran-habit-tracker-2027.jpg"
  },
  {
   "slug": "gcse-revision-timetable",
@@ -147,7 +151,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/gcse-revision-timetable.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/gcse-revision-timetable.jpg"
  },
  {
   "slug": "gcse-revision-planner",
@@ -177,7 +182,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/gcse-revision-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/gcse-revision-planner.jpg"
  },
  {
   "slug": "audiobook-listening-tracker",
@@ -207,7 +213,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/audiobook-listening-tracker.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/audiobook-listening-tracker.jpg"
  },
  {
   "slug": "dog-care-log",
@@ -237,7 +244,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/dog-care-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/dog-care-log.jpg"
  },
  {
   "slug": "cat-care-log",
@@ -267,7 +275,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/cat-care-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/cat-care-log.jpg"
  },
  {
   "slug": "puppy-first-year",
@@ -297,7 +306,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/puppy-first-year.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/puppy-first-year.jpg"
  },
  {
   "slug": "pet-medication-tracker",
@@ -327,7 +337,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/pet-medication-tracker.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/pet-medication-tracker.jpg"
  },
  {
   "slug": "dog-training-log",
@@ -357,7 +368,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/dog-training-log.jpg",
   "ready": false,
-  "hold_reason": "cover flag: cover title over dog"
+  "hold_reason": "cover flag: cover title over dog",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/dog-training-log.jpg"
  },
  {
   "slug": "horse-care-log",
@@ -387,7 +399,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/horse-care-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/horse-care-log.jpg"
  },
  {
   "slug": "pet-sitter-sheets",
@@ -417,7 +430,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/pet-sitter-sheets.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/pet-sitter-sheets.jpg"
  },
  {
   "slug": "a-level-revision-planner",
@@ -447,7 +461,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/a-level-revision-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/a-level-revision-planner.jpg"
  },
  {
   "slug": "student-assignment-planner",
@@ -477,7 +492,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/student-assignment-planner.jpg",
   "ready": false,
-  "hold_reason": "cover flag: weak title contrast"
+  "hold_reason": "cover flag: weak title contrast",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/student-assignment-planner.jpg"
  },
  {
   "slug": "homeschool-planner",
@@ -507,7 +523,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/homeschool-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/homeschool-planner.jpg"
  },
  {
   "slug": "kids-reading-log",
@@ -537,7 +554,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-reading-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-reading-log.jpg"
  },
  {
   "slug": "times-tables-tracker",
@@ -567,7 +585,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/times-tables-tracker.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/times-tables-tracker.jpg"
  },
  {
   "slug": "rabbit-care-log",
@@ -597,7 +616,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/rabbit-care-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/rabbit-care-log.jpg"
  },
  {
   "slug": "guinea-pig-care-log",
@@ -627,7 +647,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/guinea-pig-care-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/guinea-pig-care-log.jpg"
  },
  {
   "slug": "hamster-care-log",
@@ -657,7 +678,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/hamster-care-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/hamster-care-log.jpg"
  },
  {
   "slug": "senior-dog-care-log",
@@ -687,7 +709,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/senior-dog-care-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/senior-dog-care-log.jpg"
  },
  {
   "slug": "kitten-first-year",
@@ -717,7 +740,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kitten-first-year.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kitten-first-year.jpg"
  },
  {
   "slug": "pet-expenses-tracker",
@@ -747,7 +771,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/pet-expenses-tracker.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/pet-expenses-tracker.jpg"
  },
  {
   "slug": "dog-walker-business-log",
@@ -777,7 +802,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/dog-walker-business-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/dog-walker-business-log.jpg"
  },
  {
   "slug": "dog-breeder-litter-record",
@@ -807,7 +833,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/dog-breeder-litter-record.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/dog-breeder-litter-record.jpg"
  },
  {
   "slug": "foster-rescue-pet-log",
@@ -837,7 +864,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/foster-rescue-pet-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/foster-rescue-pet-log.jpg"
  },
  {
   "slug": "bird-care-log",
@@ -867,7 +895,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/bird-care-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/bird-care-log.jpg"
  },
  {
   "slug": "reptile-care-log",
@@ -897,7 +926,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/reptile-care-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/reptile-care-log.jpg"
  },
  {
   "slug": "fish-tank-log",
@@ -927,7 +957,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/fish-tank-log.jpg",
   "ready": false,
-  "hold_reason": "cover flag: mismatched fonts"
+  "hold_reason": "cover flag: mismatched fonts",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/fish-tank-log.jpg"
  },
  {
   "slug": "year-6-sats-revision-planner",
@@ -957,7 +988,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/year-6-sats-revision-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/year-6-sats-revision-planner.jpg"
  },
  {
   "slug": "11-plus-revision-planner",
@@ -987,7 +1019,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/11-plus-revision-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/11-plus-revision-planner.jpg"
  },
  {
   "slug": "phonics-tracker",
@@ -1017,7 +1050,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/phonics-tracker.jpg",
   "ready": false,
-  "hold_reason": "cover books show garbled text, redo pending"
+  "hold_reason": "cover books show garbled text, redo pending",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/phonics-tracker.jpg"
  },
  {
   "slug": "spelling-test-log",
@@ -1047,7 +1081,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/spelling-test-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/spelling-test-log.jpg"
  },
  {
   "slug": "piano-practice-log",
@@ -1077,7 +1112,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/piano-practice-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/piano-practice-log.jpg"
  },
  {
   "slug": "dissertation-planner",
@@ -1107,7 +1143,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/dissertation-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/dissertation-planner.jpg"
  },
  {
   "slug": "nursing-placement-log",
@@ -1137,7 +1174,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/nursing-placement-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/nursing-placement-log.jpg"
  },
  {
   "slug": "driving-theory-test-planner",
@@ -1167,7 +1205,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/driving-theory-test-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/driving-theory-test-planner.jpg"
  },
  {
   "slug": "language-learning-tracker",
@@ -1197,7 +1236,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/language-learning-tracker.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/language-learning-tracker.jpg"
  },
  {
   "slug": "homework-planner-kids",
@@ -1227,7 +1267,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/homework-planner-kids.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/homework-planner-kids.jpg"
  },
  {
   "slug": "study-habit-tracker",
@@ -1257,7 +1298,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/study-habit-tracker.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/study-habit-tracker.jpg"
  },
  {
   "slug": "chore-chart-kids",
@@ -1287,7 +1329,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/chore-chart-kids.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/chore-chart-kids.jpg"
  },
  {
   "slug": "behaviour-reward-chart",
@@ -1317,7 +1360,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/behaviour-reward-chart.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/behaviour-reward-chart.jpg"
  },
  {
   "slug": "potty-training-chart",
@@ -1347,7 +1391,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/potty-training-chart.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/potty-training-chart.jpg"
  },
  {
   "slug": "morning-routine-chart",
@@ -1377,7 +1422,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/morning-routine-chart.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/morning-routine-chart.jpg"
  },
  {
   "slug": "chicken-keeping-log",
@@ -1407,7 +1453,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/chicken-keeping-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/chicken-keeping-log.jpg"
  },
  {
   "slug": "beekeeping-hive-log",
@@ -1437,7 +1484,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/beekeeping-hive-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/beekeeping-hive-log.jpg"
  },
  {
   "slug": "pet-travel-checklist",
@@ -1467,7 +1515,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/pet-travel-checklist.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/pet-travel-checklist.jpg"
  },
  {
   "slug": "teacher-lesson-planner",
@@ -1497,7 +1546,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/teacher-lesson-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/teacher-lesson-planner.jpg"
  },
  {
   "slug": "tutor-session-log",
@@ -1527,7 +1577,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/tutor-session-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/tutor-session-log.jpg"
  },
  {
   "slug": "maths-revision-tracker",
@@ -1557,7 +1608,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/maths-revision-tracker.jpg",
   "ready": false,
-  "hold_reason": "cover flag: title covers tablet"
+  "hold_reason": "cover flag: title covers tablet",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/maths-revision-tracker.jpg"
  },
  {
   "slug": "university-application-planner",
@@ -1587,7 +1639,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/university-application-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/university-application-planner.jpg"
  },
  {
   "slug": "apprenticeship-log",
@@ -1617,7 +1670,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/apprenticeship-log.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/apprenticeship-log.jpg"
  },
  {
   "slug": "kids-pocket-money-tracker",
@@ -1647,7 +1701,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-pocket-money-tracker.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-pocket-money-tracker.jpg"
  },
  {
   "slug": "kids-visual-daily-schedule",
@@ -1677,7 +1732,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-visual-daily-schedule.jpg",
   "ready": false,
-  "hold_reason": "cover failed proof (sun face), redo pending"
+  "hold_reason": "cover failed proof (sun face), redo pending",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-visual-daily-schedule.jpg"
  },
  {
   "slug": "bedtime-reading-chart",
@@ -1707,7 +1763,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/bedtime-reading-chart.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/bedtime-reading-chart.jpg"
  },
  {
   "slug": "life-in-the-uk-test-tracker",
@@ -1737,7 +1794,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/life-in-the-uk-test-tracker.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/life-in-the-uk-test-tracker.jpg"
  },
  {
   "slug": "pet-first-aid-kit-emergency-planner",
@@ -1767,7 +1825,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/pet-first-aid-kit-emergency-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/pet-first-aid-kit-emergency-planner.jpg"
  },
  {
   "slug": "dog-vaccination-record-uk",
@@ -1797,7 +1856,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/dog-vaccination-record-uk.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/dog-vaccination-record-uk.jpg"
  },
  {
   "slug": "cat-vaccination-record-uk",
@@ -1827,7 +1887,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/cat-vaccination-record-uk.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/cat-vaccination-record-uk.jpg"
  },
  {
   "slug": "puppy-socialisation-checklist",
@@ -1857,7 +1918,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/puppy-socialisation-checklist.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/puppy-socialisation-checklist.jpg"
  },
  {
   "slug": "kids-screen-time-chart",
@@ -1887,7 +1949,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-screen-time-chart.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-screen-time-chart.jpg"
  },
  {
   "slug": "kids-sleep-bedtime-chart",
@@ -1917,7 +1980,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-sleep-bedtime-chart.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-sleep-bedtime-chart.jpg"
  },
  {
   "slug": "kids-summer-holiday-planner",
@@ -1947,7 +2011,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-summer-holiday-planner.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-summer-holiday-planner.jpg"
  },
  {
   "slug": "kids-birthday-party-planner",
@@ -1977,7 +2042,8 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-birthday-party-planner.jpg",
   "ready": false,
-  "hold_reason": "cover flag: title touches pages"
+  "hold_reason": "cover flag: title touches pages",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-birthday-party-planner.jpg"
  },
  {
   "slug": "school-uniform-and-kit-checklist",
@@ -2007,6 +2073,7 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/school-uniform-and-kit-checklist.jpg",
   "ready": true,
-  "hold_reason": ""
+  "hold_reason": "",
+  "main_photo_square": "pdf-shop/pets-study/scene-covers-square/school-uniform-and-kit-checklist.jpg"
  }
 ]
