@@ -51,3 +51,12 @@ A('audiobook-listening-tracker','Audiobook Listening Tracker','Log every listen,
  pg('Reading Challenge',P_stars(8,7,'Colour a star for each session or chapter','Book'),'Challenge'),
  pg('Favourites & Quotes',P_boxes([('My favourite audiobooks this year',4),('Narrators I love',3),('Lines I want to remember',4)]),'Favourites'),
  pg('Credits & Subscriptions',P_table(['Month','Service','Credits used','Cost'],12,[1.2,1.6,1.2,1]),'Credits')])
+A('pet-first-aid-kit-emergency-planner','Pet First Aid Kit And Emergency Planner','Kit checklist, emergency contacts and incident log',0.92,'paw',[
+ pg('Emergency Contacts',P_boxes([('My vet: name, phone, address',3),('Out of hours / emergency vet',3),('Poison helpline and insurer details',3),('Trusted person who can help',2)]),'Contacts'),
+ pg('Pet Info Sheet',P_boxes([('Pet name, age, breed, microchip number',3),('Known allergies, conditions and current medication',4),('Food, routine and behaviour notes',3),('NOTES',2)]),'Pet info'),
+ pg('First Aid Kit Checklist',P_check('Tick each item when it is in your kit, add expiry dates',18,True),'Kit'),
+ pg('Kit Check Log',P_table(['Date checked','Items to replace','Expiry','Done'],14,[1.2,2.4,1.1,.7]),'Kit log'),
+ pg('Incident Log',P_table(['Date','What happened','Vet called?','Outcome'],14,[1,2.4,1,1.4]),'Incidents'),
+ pg('Travel Emergency Plan',P_boxes([('Nearest vet at my destination',3),('What to pack for my pet',4),('NOTES',2)]),'Travel')])
+PR['pet-first-aid-kit-emergency-planner']['hue_fix']=1
+PR['pet-first-aid-kit-emergency-planner']['disc']='Not veterinary advice. In an emergency call a vet.'
