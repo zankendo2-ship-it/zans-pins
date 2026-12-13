@@ -30,7 +30,7 @@ def build(fmt,out):
         c.drawImage(ir,0,ph,W,ih)
         # letter in sky
         t=f'{L}{L.lower()}'; fs=86; tw_=pdfmetrics.stringWidth(t,'J7',fs)
-        c.setFillColor(HexColor('#%02x%02x%02x'%tuple(int(v*0.45) for v in px))); c.setFont('J7',fs); c.drawString((W-tw_)/2+2.5,H-fs-28.5,t); c.setFillColor(white); c.drawString((W-tw_)/2,H-fs-26,t)
+        c.saveState(); c.setFillColor(HexColor('#%02x%02x%02x'%tuple(int(v*0.4) for v in px))); c.setFillAlpha(0.35); c.roundRect((W-tw_)/2-22,H-fs-44,tw_+44,fs+36,22,stroke=0,fill=1); c.restoreState(); c.setFillColor(HexColor('#%02x%02x%02x'%tuple(int(v*0.4) for v in px))); c.setFont('J7',fs); c.drawString((W-tw_)/2+2.5,H-fs-28.5,t); c.setFillColor(white); c.drawString((W-tw_)/2,H-fs-26,t)
         # word panel
         w=f'{L} is for {ANI[L]}'; f2=fit(c,w,'J7',30,W-60); tw2=pdfmetrics.stringWidth(w,'J7',f2)
         c.setFillColor(white); c.roundRect(W/2-tw2/2-22,ph/2-f2*0.9,tw2+44,f2*1.8,f2*0.9,stroke=0,fill=1)
