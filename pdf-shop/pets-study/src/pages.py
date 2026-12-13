@@ -81,3 +81,13 @@ def star_o(c,x,y,r,col):
         rr=r if i%2==0 else r*0.45; a=math.pi/2+i*math.pi/5
         (p.moveTo if i==0 else p.lineTo)(x+rr*math.cos(a),y+rr*math.sin(a))
     p.close(); c.setStrokeColor(HexColor(col)); c.setFillColor(white); c.setLineWidth(1.1); c.drawPath(p,stroke=1,fill=1)
+def P_checklist(label,names,blanks=4):
+    def body(s,y):
+        s.label(s.L,y-8,label); y-=24
+        for t in list(names)+['']*blanks:
+            s.check(s.L,y-2); s.c.setStrokeColor(s.col('line')); s.c.line(s.L+16,y-4,s.R,y-4)
+            if t:
+                s.c.setFillColor(s.col('dark')); s.c.setFont('J6',10); s.c.drawString(s.L+22,y-1,t)
+            y-=24
+        y-=6; s.notes(y,y-44)
+    return body
