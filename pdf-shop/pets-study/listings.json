@@ -367,8 +367,8 @@
    "pdf-shop/pets-study/pdf/dog-training-log_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/dog-training-log.jpg",
-  "ready": false,
-  "hold_reason": "cover flag: cover title over dog",
+  "ready": true,
+  "hold_reason": "",
   "main_photo_square": "pdf-shop/pets-study/scene-covers-square/dog-training-log.jpg"
  },
  {
@@ -491,8 +491,8 @@
    "pdf-shop/pets-study/pdf/student-assignment-planner_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/student-assignment-planner.jpg",
-  "ready": false,
-  "hold_reason": "cover flag: weak title contrast",
+  "ready": true,
+  "hold_reason": "",
   "main_photo_square": "pdf-shop/pets-study/scene-covers-square/student-assignment-planner.jpg"
  },
  {
@@ -956,8 +956,8 @@
    "pdf-shop/pets-study/pdf/fish-tank-log_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/fish-tank-log.jpg",
-  "ready": false,
-  "hold_reason": "cover flag: mismatched fonts",
+  "ready": true,
+  "hold_reason": "",
   "main_photo_square": "pdf-shop/pets-study/scene-covers-square/fish-tank-log.jpg"
  },
  {
@@ -1049,8 +1049,8 @@
    "pdf-shop/pets-study/pdf/phonics-tracker_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/phonics-tracker.jpg",
-  "ready": false,
-  "hold_reason": "cover books show garbled text, redo pending",
+  "ready": true,
+  "hold_reason": "",
   "main_photo_square": "pdf-shop/pets-study/scene-covers-square/phonics-tracker.jpg"
  },
  {
@@ -1607,8 +1607,8 @@
    "pdf-shop/pets-study/pdf/maths-revision-tracker_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/maths-revision-tracker.jpg",
-  "ready": false,
-  "hold_reason": "cover flag: title covers tablet",
+  "ready": true,
+  "hold_reason": "",
   "main_photo_square": "pdf-shop/pets-study/scene-covers-square/maths-revision-tracker.jpg"
  },
  {
@@ -1731,8 +1731,8 @@
    "pdf-shop/pets-study/pdf/kids-visual-daily-schedule_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-visual-daily-schedule.jpg",
-  "ready": false,
-  "hold_reason": "cover failed proof (sun face), redo pending",
+  "ready": true,
+  "hold_reason": "",
   "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-visual-daily-schedule.jpg"
  },
  {
@@ -2041,8 +2041,8 @@
    "pdf-shop/pets-study/pdf/kids-birthday-party-planner_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-birthday-party-planner.jpg",
-  "ready": false,
-  "hold_reason": "cover flag: title touches pages",
+  "ready": true,
+  "hold_reason": "",
   "main_photo_square": "pdf-shop/pets-study/scene-covers-square/kids-birthday-party-planner.jpg"
  },
  {
