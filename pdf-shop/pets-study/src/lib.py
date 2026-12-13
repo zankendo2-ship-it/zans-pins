@@ -15,10 +15,10 @@ SIZES={'A4':(595.28,841.89),'Letter':(612,792)}
 METALS=[('#A9713A','#E9C39A','#8A5726'),('#9AA0A6','#F2F4F5','#6E7378'),('#B8912A','#F7E08A','#8C6B14')]
 def metal_strip(c,x,y,w,h,m):
     dark,light,_=METALS[m]
-    n=40
+    n=240
     for i in range(n):
         t=i/(n-1); f=0.5-0.5*math.cos(t*2*math.pi*1.5)
-        c.setFillColor(mix(dark,light,f)); c.rect(x+w*i/n,y,w/n+0.6,h,stroke=0,fill=1)
+        c.setFillColor(mix(dark,light,f)); c.rect(x+w*i/n,y,w/n+0.3,h,stroke=0,fill=1)
 def mix(a,b,f):
     a=HexColor(a);b=HexColor(b)
     return HexColor('#%02x%02x%02x'%tuple(int(255*(a.rgb()[i]*(1-f)+b.rgb()[i]*f)) for i in range(3)))

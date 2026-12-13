@@ -136,13 +136,13 @@ A('morning-routine-chart','Morning And Bedtime Routine Chart','Tick off each ste
 
 PR['nursing-placement-log']['disc']='Not professional or clinical advice.'
 # ---- batch 3
-A('chicken-keeping-log','Chicken Keeping Log','Egg counts, health checks and coop cleaning',0.07 if False else 0.95,'heart',[
+A('chicken-keeping-log','Chicken Keeping Log','Egg counts, health checks and coop cleaning',0.07 if False else 0.38,'heart',[
   pg('Flock Details',P_boxes([('Breeds, names and hatch dates',4),('Coop and run details',3),('Vet and supplier contacts',2),('NOTES',2)]),'Flock'),
   log('Daily Egg Count',['Date','Eggs','Weather','Notes'],[1.1,.9,1.2,3],22,'Eggs'),
   log('Health Checks',['Date','Hen','Check','Action taken'],[1.1,1.4,2,2],16,'Health'),
   log('Coop Cleaning',['Date','Bedding','Feeders','Deep clean','Notes'],[1.1,1,1,1,2.4],16,'Cleaning'),
   log('Feed & Costs',['Date','Item','Amount','Cost'],[1.1,2.4,1,1],18,'Feed')])
-A('beekeeping-hive-log','Beekeeping Hive Log','Inspections, queens and honey harvests',0.12 if False else 0.13,'heart',[
+A('beekeeping-hive-log','Beekeeping Hive Log','Inspections, queens and honey harvests',0.12 if False else 0.58,'heart',[
   pg('Apiary Details',P_boxes([('Apiary location and hive count',3),('Hive names and queen details',4),('Contacts and association number',2),('NOTES',2)]),'Apiary'),
   log('Hive Inspections',['Date','Hive','Queen seen','Brood','Stores','Notes'],[1.1,.8,.9,.8,.8,2.4],16,'Inspect'),
   log('Treatments & Feeding',['Date','Hive','What','Notes'],[1.1,.8,2,2.6],16,'Feeding'),
@@ -173,7 +173,7 @@ A('university-application-planner','University Application Planner','Choices, de
   log('Deadlines',['Task','Due','Done'],[3,1.2,.8],18,'Deadlines'),
   pg('Personal Statement Notes',P_boxes([('Why this subject',3),('Experience and skills',3),('Draft ideas',3),('NOTES',2)]),'Statement'),
   pg('Checklist',P_check('Tick when done',14,True),'Checklist')])
-A('apprenticeship-log','Apprenticeship Learning Log','Hours, skills and review meetings',0.2 if False else 0.58,'pencil',[
+A('apprenticeship-log','Apprenticeship Learning Log','Hours, skills and review meetings',0.33,'pencil',[
   pg('Apprenticeship Details',P_boxes([('Employer and role',2),('Training provider and tutor',2),('Goals',4),('NOTES',2)]),'Details'),
   log('Off-the-Job Hours',['Date','Activity','Hours','Signed'],[1.1,2.6,.8,1.2],20,'Hours'),
   log('Skills Checklist',['Skill','Learned','Practised','Signed off'],[3,1,1,1.2],18,'Skills'),
@@ -182,7 +182,7 @@ A('kids-pocket-money-tracker','Kids Pocket Money Tracker','Save, spend and give'
   pg('My Money Goal',P_boxes([('What I am saving for',3),('How much it costs',2),('How I will earn it',3),('NOTES',2)]),'Goal'),
   log('Money In And Out',['Date','What','In','Out','Total'],[1.1,2.2,.9,.9,.9],20,'Money'),
   pg('Savings Chart',P_stars(8,7,'Colour a star for each pound saved','Goal'),'Savings')])
-A('kids-visual-daily-schedule','Kids Visual Daily Schedule','Pictures and ticks for every part of the day',0.03,'clock',[
+A('kids-visual-daily-schedule','Kids Visual Daily Schedule','Tick-off steps for every part of the day',0.92,'clock',[
   pg('Morning',P_check('Tick each step',10,True),'Morning'),
   pg('After School',P_check('Tick each step',10,True),'After school'),
   pg('Evening',P_check('Tick each step',10,True),'Evening'),
@@ -191,3 +191,5 @@ A('bedtime-reading-chart','Bedtime Reading Chart','Stars for every story',0.78,'
   pg('Reading Stars',P_stars(8,7,'Colour a star for each story','Week'),'Stars'),
   log('Stories We Read',['Date','Book','Favourite part'],[1.1,2.6,2.6],20,'Stories'),
   log('Books To Read',['Title','Author','Read it'],[3,2,.8],20,'Wishlist')])
+
+PR['university-application-planner']['disc']='Planning aid only. Check dates with each university.'

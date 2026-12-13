@@ -2,10 +2,10 @@ import sys,string,io
 sys.path.insert(0,'/tmp/gen')
 from lib import *
 from reportlab.lib.utils import ImageReader
-from PIL import Image
+from PIL import Image, ImageFilter
 ANI=dict(A='Alligator',B='Bunny',C='Cat',D='Dog',E='Elephant',F='Fox',G='Giraffe',H='Hippo',I='Iguana',J='Jaguar',K='Koala',L='Lion',M='Monkey',N='Narwhal',O='Owl',P='Penguin',Q='Quokka',R='Raccoon',S='Seal',T='Turtle',U='Unicorn',V='Vole',W='Whale',X='X-ray Fish',Y='Yak',Z='Zebra')
 def jpg(L):
-    im=Image.open('/tmp/gen/abc_I_fixed.png' if L=='I' else f'/tmp/ig/out/abc_{L}.png').convert('RGB'); b=io.BytesIO(); im.save(b,'JPEG',quality=86); b.seek(0)
+    im=Image.open((f'/tmp/gen/abc_{L}_fixed.png' if L in 'IKX' else f'/tmp/ig/out/abc_{L}.png')).convert('RGB'); big=im.resize((im.width*2,im.height*2),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.2,60,2)); b=io.BytesIO(); big.save(b,'JPEG',quality=82); b.seek(0)
     return im,ImageReader(b)
 def outl(c,x,y,t,font,size,fill,stroke,lw):
     c.setFont(font,size); c.setLineWidth(lw); c.setStrokeColor(stroke); c.setFillColor(fill)
@@ -30,7 +30,7 @@ def build(fmt,out):
         c.drawImage(ir,0,ph,W,ih)
         # letter in sky
         t=f'{L}{L.lower()}'; fs=86; tw_=pdfmetrics.stringWidth(t,'J7',fs)
-        outl(c,(W-tw_)/2,H-fs-26,t,'J7',fs,white,HexColor('#%02x%02x%02x'%tuple(int(v*0.5) for v in px)),6)
+        c.setFillColor(HexColor('#%02x%02x%02x'%tuple(int(v*0.45) for v in px))); c.setFont('J7',fs); c.drawString((W-tw_)/2+2.5,H-fs-28.5,t); c.setFillColor(white); c.drawString((W-tw_)/2,H-fs-26,t)
         # word panel
         w=f'{L} is for {ANI[L]}'; f2=fit(c,w,'J7',30,W-60); tw2=pdfmetrics.stringWidth(w,'J7',f2)
         c.setFillColor(white); c.roundRect(W/2-tw2/2-22,ph/2-f2*0.9,tw2+44,f2*1.8,f2*0.9,stroke=0,fill=1)
