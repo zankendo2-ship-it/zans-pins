@@ -357,7 +357,7 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/dog-training-log.jpg",
   "ready": false,
-  "hold_reason": "new cover awaiting proofreader pass"
+  "hold_reason": "cover flag: cover title over dog"
  },
  {
   "slug": "horse-care-log",
@@ -477,7 +477,7 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/student-assignment-planner.jpg",
   "ready": false,
-  "hold_reason": "new cover awaiting proofreader pass"
+  "hold_reason": "cover flag: weak title contrast"
  },
  {
   "slug": "homeschool-planner",
@@ -927,7 +927,7 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/fish-tank-log.jpg",
   "ready": false,
-  "hold_reason": "new cover awaiting proofreader pass"
+  "hold_reason": "cover flag: mismatched fonts"
  },
  {
   "slug": "year-6-sats-revision-planner",
@@ -1076,8 +1076,8 @@
    "pdf-shop/pets-study/pdf/piano-practice-log_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/piano-practice-log.jpg",
-  "ready": false,
-  "hold_reason": "new cover awaiting proofreader pass"
+  "ready": true,
+  "hold_reason": ""
  },
  {
   "slug": "dissertation-planner",
@@ -1557,7 +1557,7 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/maths-revision-tracker.jpg",
   "ready": false,
-  "hold_reason": "new cover awaiting proofreader pass"
+  "hold_reason": "cover flag: title covers tablet"
  },
  {
   "slug": "university-application-planner",
@@ -1916,8 +1916,8 @@
    "pdf-shop/pets-study/pdf/kids-sleep-bedtime-chart_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-sleep-bedtime-chart.jpg",
-  "ready": false,
-  "hold_reason": "new cover awaiting proofreader pass"
+  "ready": true,
+  "hold_reason": ""
  },
  {
   "slug": "kids-summer-holiday-planner",
@@ -1946,8 +1946,8 @@
    "pdf-shop/pets-study/pdf/kids-summer-holiday-planner_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-summer-holiday-planner.jpg",
-  "ready": false,
-  "hold_reason": "new cover awaiting proofreader pass"
+  "ready": true,
+  "hold_reason": ""
  },
  {
   "slug": "kids-birthday-party-planner",
@@ -1977,7 +1977,7 @@
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/kids-birthday-party-planner.jpg",
   "ready": false,
-  "hold_reason": "new cover awaiting proofreader pass"
+  "hold_reason": "cover flag: title touches pages"
  },
  {
   "slug": "school-uniform-and-kit-checklist",
@@ -2006,7 +2006,7 @@
    "pdf-shop/pets-study/pdf/school-uniform-and-kit-checklist_Letter.pdf"
   ],
   "main_photo": "pdf-shop/pets-study/scene-covers/school-uniform-and-kit-checklist.jpg",
-  "ready": false,
-  "hold_reason": "new cover awaiting proofreader pass"
+  "ready": true,
+  "hold_reason": ""
  }
 ]
