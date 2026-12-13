@@ -10,13 +10,13 @@ ram('ramadan-planner-student-2027','Ramadan 2027 Planner For Students','Study, w
  pg('Good Deeds',P_table(['Day','Good deed','Dua / reflection'],16,[.7,2.4,2.4]),'Deeds'),
  pg('Exam Countdown',P_boxes([('Exam dates and subjects',4),('Revision plan by week',4),('NOTES',2)]),'Exams'),
  pg('Eid Plans',P_boxes([('Eid day plans',3),('Gifts and cards list',3),('Thank you notes',2),('NOTES',2)]),'Eid')])
-ram('ramadan-planner-kids-2027','Ramadan Activity Chart For Kids','Stars, good deeds and fun for the whole month',0.1,[
+ram('ramadan-planner-kids-2027','Ramadan Activity Chart For Kids','Stars, good deeds and fun for the whole month',0.83,[
  pg('My Ramadan',P_boxes([('My name and my Ramadan goals',3),('What I am looking forward to',3),('My helping jobs at home',3),('NOTES',2)]),'My Ramadan'),
  pg('30 Day Star Chart',P_stars(6,7,'Colour a star each day you do it','Goal'),'Stars'),
  pg('Good Deeds Jar',P_table(['Day','My kind deed'],18,[.7,4.8]),'Kind deeds'),
  pg('Helping At Home',P_check('Tick each job when it is done',16,True),'Helping'),
  pg('Eid Countdown',P_boxes([('Days to Eid and what I will wear',3),('Eid cards I will make',3),('Eid wish list',3)]),'Eid')])
-ram('ramadan-family-meal-planner-2027','Ramadan Family Meal Planner','Suhoor and iftar plans with shopping list',0.02,[
+ram('ramadan-family-meal-planner-2027','Ramadan Family Meal Planner','Suhoor and iftar plans with shopping list',0.35,[
  pg('Meal Plan',P_table(['Day','Suhoor','Iftar','Notes'],16,[.7,1.8,2,1.6]),'Meals'),
  pg('Weekly Menu',P_week(DAYS,'Iftar this week'),'Weekly'),
  pg('Shopping List',P_check('Tick as you buy',18,True),'Shopping'),
@@ -28,7 +28,7 @@ ram('ramadan-quran-habit-tracker-2027','Ramadan Habit And Reflection Tracker','3
  pg('Daily Reflection',P_table(['Day','Today I am grateful for','What I learned'],18,[.7,2.4,2.4]),'Reflect'),
  pg('30 Day Overview',P_month(30),'30 days'),
  pg('Reading Log',P_table(['Date','What I read','Pages','Thoughts'],16,[1,2,.7,2],),'Reading')])
-UKD='Unofficial study aid, not affiliated with any government body.'
+UKD='Unofficial study aid. Not government affiliated.'
 A('life-in-the-uk-test-tracker','Life In The UK Test Revision Tracker','Chapter checklist, practice scores and test day plan',0.6,'book',[
  pg('Test Plan',P_boxes([('My test date, time and centre',3),('Documents to bring',3),('My revision plan',4),('NOTES',2)]),'Plan'),
  pg('Chapter Checklist',P_check('Tick each chapter when you feel confident',16,True),'Chapters'),
@@ -44,10 +44,10 @@ A('gcse-revision-timetable','GCSE Revision Timetable','Weekly timetable, subject
  pg('Subject Tracker',P_table(['Subject','Topic','Red','Amber','Green'],18,[1.6,2.4,.6,.7,.7]),'Subjects'),
  pg('Past Paper Log',P_table(['Date','Subject','Paper','Mark','Next step'],16,[1,1.4,1,.8,2]),'Papers'),
  pg('Exam Week Planner',P_week(DAYS,'Exam week'),'Exam week')])
-A('audiobook-listening-tracker','Audiobook Listening Tracker','Log every listen, rate it and plan your next one',0.07,'book',[
+A('audiobook-listening-tracker','Audiobook Listening Tracker','Log every listen, rate it and plan your next one',0.88,'book',[
  pg('Audiobook Log',P_table(['Title','Author','Narrator','Hours','Rating'],18,[2,1.5,1.3,.7,.8]),'Log'),
  pg('Want To Listen',P_table(['Title','Author','Why I want it','Source'],18,[2,1.5,2,1]),'Wishlist'),
  pg('Monthly Listening',P_table(['Month','Books finished','Hours','Favourite'],12,[1.4,1.2,.9,2.2]),'Monthly'),
- pg('Reading Challenge',P_stars(8,7,'Colour a star each day you listen','Book'),'Challenge'),
+ pg('Reading Challenge',P_stars(8,7,'Colour a star for each session or chapter','Book'),'Challenge'),
  pg('Favourites & Quotes',P_boxes([('My favourite audiobooks this year',4),('Narrators I love',3),('Lines I want to remember',4)]),'Favourites'),
  pg('Credits & Subscriptions',P_table(['Month','Service','Credits used','Cost'],12,[1.2,1.6,1.2,1]),'Credits')])
