@@ -12,7 +12,7 @@ def prof(ttl,extra): return pg(ttl+' Profile',P_boxes([('Name, age and key detai
 def log(t,heads,w,rows=16,short=None): return pg(t,P_table(heads,rows,w),short or t.split(' ')[0])
 def week(t='Weekly Plan'): return pg(t,P_week(D5 if False else DAYS),'Weekly')
 # ---- PETS
-for slug,name,tag,h in [('rabbit-care-log','Rabbit Care Log','Vet, diet and hutch cleaning tracker',0.08),('guinea-pig-care-log','Guinea Pig Care Log','Weight, food and cage clean tracker',0.12),('hamster-care-log','Hamster Care Log','Feeding, cage clean and health notes',0.62),('senior-dog-care-log','Senior Dog Care Log','Comfort, medication and mobility notes',0.75),('kitten-first-year','Kitten First Year Planner','Jabs, litter training and milestones',0.85)]:
+for slug,name,tag,h in [('rabbit-care-log','Rabbit Care Log','Vet, diet and hutch cleaning tracker',0.97),('guinea-pig-care-log','Guinea Pig Care Log','Weight, food and cage clean tracker',0.78),('hamster-care-log','Hamster Care Log','Feeding, cage clean and health notes',0.62),('senior-dog-care-log','Senior Dog Care Log','Comfort, medication and mobility notes',0.75),('kitten-first-year','Kitten First Year Planner','Jabs, litter training and milestones',0.85)]:
     kind=name.split(' Care')[0].split(' First')[0].split(' Tank')[0]
     A(slug,name,tag,h,'paw',[prof(kind,'Food, habitat and favourite things'),
       log('Vet Visits',['Date','Reason','Vet','Cost','Next visit'],[1.1,2.2,1.6,.9,1.2],14,'Vet'),
@@ -73,7 +73,7 @@ A('11-plus-revision-planner','11 Plus Revision Planner','Verbal, non-verbal, mat
   log('Topic Tracker',['Area','Topic','Learned','Practised','Secure'],[1.6,3,.8,.8,.8],22,'Topics'),
   log('Practice Papers',['Date','Paper','Mark','Out of','Time'],[1.2,2.2,.8,.8,.8],18,'Papers'),
   week('Weekly Plan')])
-A('phonics-tracker','Phonics Practice Tracker','Sounds, blends and tricky words',0.10,'book',[
+A('phonics-tracker','Phonics Practice Tracker','Sounds, blends and tricky words',0.48,'book',[
   pg('Sounds I Know',P_check('Tick each sound when secure',18,True),'Sounds'),
   log('Practice Log',['Date','Sound / word','Minutes','Notes'],[1.1,2.2,.9,2.4],18,'Practice'),
   log('Tricky Words',['Word','Date learned','Secure'],[2.4,1.4,1],20,'Words')])
@@ -107,7 +107,7 @@ A('language-learning-tracker','Language Learning Tracker','Vocab, practice minut
   log('Vocabulary List',['Word','Meaning','Example','Learned'],[1.6,1.8,2.2,.8],18,'Vocab'),
   log('Practice Log',['Date','What I did','Minutes','Notes'],[1.1,2.8,.9,2],18,'Practice'),
   pg('Streak Chart',P_stars(6,7,'Colour a star each day you practise','Week'),'Streak')])
-A('homework-planner-kids','Kids Homework Planner','Subjects, deadlines and ticks',0.15,'pencil',[
+A('homework-planner-kids','Kids Homework Planner','Subjects, deadlines and ticks',0.60,'pencil',[
   log('Weekly Homework',['Subject','Task','Set','Due','Done'],[1.6,2.6,.9,.9,.7],14,'Homework'),
   log('Test Reminders',['Subject','Test','Date','Revised'],[1.6,2.6,1.1,.9],12,'Tests'),
   week('Weekly Plan'),
@@ -117,7 +117,7 @@ A('study-habit-tracker','Study Habit Tracker','Focus sessions, breaks and wins',
   pg('Habit Streaks',P_stars(8,7,'Colour a star each day you do it','Habit'),'Habits'),
   pg('Weekly Review',P_boxes([('What went well',3),('What got in the way',3),('One thing to change',2),('NOTES',2)]),'Review')])
 # ---- KIDS CHARTS
-A('chore-chart-kids','Kids Chore Chart','Weekly jobs and star rewards',0.14,'star',[
+A('chore-chart-kids','Kids Chore Chart','Weekly jobs and star rewards',0.88,'star',[
   log('Weekly Chores',['Job','Mon','Tue','Wed','Thu','Fri','Sat','Sun'],[2,.8,.8,.8,.8,.8,.8,.8],14,'Chores'),
   pg('Star Chart',P_stars(8,7,'Colour a star for each job done','Job'),'Stars'),
   pg('Reward Ideas',P_boxes([('Rewards I am working towards',4),('Special treat list',4),('NOTES',2)]),'Rewards')])
@@ -125,7 +125,7 @@ A('behaviour-reward-chart','Behaviour Reward Chart','Little steps, big stars',0.
   pg('Goals',P_boxes([('My goal this week',3),('How I will do it',3),('My reward',2),('NOTES',2)]),'Goals'),
   pg('Star Chart',P_stars(6,7,'Colour a star each time','Goal'),'Stars'),
   pg('Star Chart 2',P_stars(6,7,'Colour a star each time','Goal'),'Stars 2')])
-A('potty-training-chart','Potty Training Chart','Stickers, dry days and progress notes',0.18,'star',[
+A('potty-training-chart','Potty Training Chart','Stickers, dry days and progress notes',0.40,'star',[
   pg('Sticker Chart',P_stars(8,7,'Colour a star each time you use the potty','Day'),'Stickers'),
   log('Daily Record',['Date','Dry','Potty','Accident','Notes'],[1.1,.8,.8,.9,2.6],20,'Record'),
   pg('Notes',P_boxes([('What is working',4),('What is hard',4),('NOTES',2)]),'Notes')])
@@ -133,3 +133,5 @@ A('morning-routine-chart','Morning And Bedtime Routine Chart','Tick off each ste
   pg('Morning Routine',P_check('Tick each step',12,True),'Morning'),
   pg('Bedtime Routine',P_check('Tick each step',12,True),'Bedtime'),
   log('Weekly Tracker',['Step','Mon','Tue','Wed','Thu','Fri','Sat','Sun'],[2,.8,.8,.8,.8,.8,.8,.8],14,'Tracker')])
+
+PR['nursing-placement-log']['disc']='Not professional or clinical advice.'

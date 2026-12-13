@@ -68,7 +68,7 @@ class Doc:
         # rotated pill title at bottom
         c.saveState(); c.translate(band/2,50); c.rotate(90)
         fs=fit(c,short.upper(),'J7',20,H*0.55); tw=pdfmetrics.stringWidth(short.upper(),'J7',fs)
-        c.setStrokeColor(white); c.setLineWidth(2); c.roundRect(-14,-band*0.26,tw+28,band*0.52,band*0.26,stroke=1,fill=0)
+        c.setStrokeColor(white); c.setLineWidth(2); c.roundRect(-14,-band*0.2,tw+28,band*0.4,band*0.2,stroke=1,fill=0)
         c.setFillColor(white); c.setFont('J7',fs); c.drawString(0,-fs*0.33,short.upper()); c.restoreState()
         L=band+22; R=W-26; s.L,s.R=L,R
         c.setFillColor(s.col('dark')); c.setFont('J6',9)
